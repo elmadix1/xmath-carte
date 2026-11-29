@@ -1,7 +1,84 @@
 {
-  "updated": "2026-11-28 22:42",
-  "total": 167,
+  "updated": "2026-11-29 13:58",
+  "total": 176,
   "offers": [
+    {
+      "id": 4712938,
+      "titre": "Professeur d'EPS- F/H - CASABLANCA - MAROC",
+      "etab": "",
+      "ville": "Casablanca",
+      "pays": "Maroc",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur d'éducation physique et sportive F/H",
+      "date": "29/11/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4712938-professeur-deps-fh-casablanca-maroc-20250-casablanca"
+    },
+    {
+      "id": 4712934,
+      "titre": "Professeur de technologie- F/H - CASABLANCA - MAROC",
+      "etab": "",
+      "ville": "Casablanca",
+      "pays": "Maroc",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur de technologie F/H",
+      "date": "29/11/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4712934-professeur-de-technologie-fh-casablanca-maroc-20250-casablanca"
+    },
+    {
+      "id": 4712932,
+      "titre": "Professeur d'histoire et géographie - F/H - CASABLANCA - MAROC",
+      "etab": "",
+      "ville": "Casablanca",
+      "pays": "Maroc",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur d'histoire géographie F/H",
+      "date": "29/11/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4712932-professeur-dhistoire-et-geographie-fh-casablanca-maroc-20250-casablanca"
+    },
+    {
+      "id": 4712930,
+      "titre": "Professeur de philosophie - F/H - CASABLANCA - MAROC",
+      "etab": "",
+      "ville": "Casablanca",
+      "pays": "Maroc",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur de philosophie F/H",
+      "date": "29/11/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4712930-professeur-de-philosophie-fh-casablanca-maroc-20250-casablanca"
+    },
+    {
+      "id": 4712924,
+      "titre": "PROFESSEUR DE LETTRES - F/H - LYCEE LEON L'AFRICAIN - RABAT - MAROC",
+      "etab": "",
+      "ville": "Rabat",
+      "pays": "Maroc",
+      "contrat": "Contrat permanent",
+      "discipline": "professeur de lettres modernes F/H",
+      "date": "29/11/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4712924-professeur-de-lettres-fh-lycee-leon-lafricain-rabat-maroc-rabat"
+    },
+    {
+      "id": 4712922,
+      "titre": "PROFESSEUR(E) D'ANGLAIS POUR LE LYCEE LEON L'AFRICAIN DE RABAT-MAROC",
+      "etab": "",
+      "ville": "Rabat",
+      "pays": "Maroc",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur d’anglais F/H",
+      "date": "29/11/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4712922-professeure-danglais-pour-le-lycee-leon-lafricain-de-rabat-maroc-rabat"
+    },
+    {
+      "id": 4712918,
+      "titre": "PROFESSEUR DE MATHS POUR LE LYCEE LEON L'AFRICAIN - F/H - RABAT - MAROC",
+      "etab": "",
+      "ville": "Rabat",
+      "pays": "Maroc",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur de mathématiques F/H",
+      "date": "29/11/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4712918-professeur-de-maths-pour-le-lycee-leon-lafricain-fh-rabat-maroc-rabat"
+    },
     {
       "id": 4712692,
       "titre": "Professeur des écoles F/H - VIÑA DEL MAR (CHILI)",
@@ -309,6 +386,17 @@
       "discipline": "Professeur d'éducation musicale F/H",
       "date": "24/11/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4706299-remplacement-professeur-de-musique-a-lecole-primaire-fh-munich-allemagne-81539-munchen"
+    },
+    {
+      "id": 4705949,
+      "titre": "Professeur d’histoire-géographie au secondaire F/H - OTTAWA - CANADA",
+      "etab": "",
+      "ville": "Ottawa",
+      "pays": "Canada",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur d'histoire géographie F/H",
+      "date": "24/11/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4705949-professeur-d-histoire-geographie-au-secondaire-fh-ottawa-canada-k1g-4a7-ottawa"
     },
     {
       "id": 4705941,
@@ -1772,6 +1860,17 @@
       "discipline": "Professeur de sciences de la vie et de la terre F/H",
       "date": "25/11/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4140109-professeur-de-svt-fh-lycee-balzac-le-caire-egypte-cairo"
+    },
+    {
+      "id": 4102357,
+      "titre": "Professeur des écoles - F/H - LE CAIRE - EGYPTE",
+      "etab": "",
+      "ville": "Cairo",
+      "pays": "Égypte",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur des écoles F/H",
+      "date": "29/11/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4102357-professeur-des-ecoles-fh-le-caire-egypte-cairo"
     },
     {
       "id": 4083445,
