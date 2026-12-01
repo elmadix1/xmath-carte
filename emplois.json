@@ -1,7 +1,95 @@
 {
-  "updated": "2026-11-30 16:32",
-  "total": 282,
+  "updated": "2026-12-01 07:32",
+  "total": 290,
   "offers": [
+    {
+      "id": 4715087,
+      "titre": "Professeur de SES",
+      "etab": "",
+      "ville": "Barton",
+      "pays": "",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur Sciences économiques et sociales F/H",
+      "date": "01/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4715087-professeur-de-ses-2600-barton"
+    },
+    {
+      "id": 4715083,
+      "titre": "Professeur d'EPS",
+      "etab": "",
+      "ville": "Barton",
+      "pays": "",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur d'éducation physique et sportive F/H",
+      "date": "01/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4715083-professeur-deps-2600-barton"
+    },
+    {
+      "id": 4715081,
+      "titre": "Professeur des écoles",
+      "etab": "",
+      "ville": "Barton",
+      "pays": "",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur des écoles F/H",
+      "date": "01/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4715081-professeur-des-ecoles-2600-barton"
+    },
+    {
+      "id": 4715047,
+      "titre": "Professeur(e) du Second Degré - Lettres Modernes F/H - Los Angeles, Etats-Unis",
+      "etab": "",
+      "ville": "Los Angeles",
+      "pays": "États-Unis",
+      "contrat": "Contrat temporaire",
+      "discipline": "professeur de lettres modernes F/H",
+      "date": "30/11/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4715047-professeure-du-second-degre-lettres-modernes-fh-los-angeles-etats-unis-90034-los-angeles"
+    },
+    {
+      "id": 4715035,
+      "titre": "Professeur(e) du Second Degré - Mathématiques F/H - LOS ANGELES – ETATS UNIS",
+      "etab": "",
+      "ville": "Los Angeles",
+      "pays": "États-Unis",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur de mathématiques F/H",
+      "date": "30/11/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4715035-professeure-du-second-degre-mathematiques-fh-los-angeles-etats-unis-90034-los-angeles"
+    },
+    {
+      "id": 4714977,
+      "titre": "Enseignant(e) polyvalent(e) histoire et lettres modernes, collège (H/F)",
+      "etab": "",
+      "ville": "San Diego",
+      "pays": "",
+      "contrat": "CDD terme fixe",
+      "discipline": "Professeur d'histoire géographie F/H",
+      "date": "30/11/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4714977-enseignante-polyvalente-histoire-et-lettres-modernes-college-hf-92037-san-diego"
+    },
+    {
+      "id": 4714867,
+      "titre": "Professeur d’éducation physique et sportive (EPS) (F/H) – OTTAWA, CANADA",
+      "etab": "",
+      "ville": "Ottawa",
+      "pays": "Canada",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur d'éducation physique et sportive F/H",
+      "date": "30/11/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4714867-professeur-d-education-physique-et-sportive-eps-fh-ottawa-canada-k1g-4a7-ottawa"
+    },
+    {
+      "id": 4714855,
+      "titre": "Professeur des écoles",
+      "etab": "",
+      "ville": "Princeton",
+      "pays": "",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur des écoles F/H",
+      "date": "30/11/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4714855-professeur-des-ecoles-08540-princeton"
+    },
     {
       "id": 4714187,
       "titre": "Professeur du Second Degré - Anglais - Stagiaire",
@@ -966,7 +1054,7 @@
       "ville": "Hong Kong Island",
       "pays": "",
       "contrat": "Contrat permanent",
-      "discipline": "Professeur de mathématiques F/H",
+      "discipline": "Professeur de physique chimie F/H",
       "date": "23/11/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4703875-professeur-de-physique-chimie-fh-hong-kong-hong-kong-island"
     },
