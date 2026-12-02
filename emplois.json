@@ -1,7 +1,238 @@
 {
-  "updated": "2026-12-01 07:32",
-  "total": 290,
+  "updated": "2026-12-02 14:20",
+  "total": 297,
   "offers": [
+    {
+      "id": 4718249,
+      "titre": "Professeur de lycée - Economie et gestion (STMG) F/H - MOKA - ILE MAURICE",
+      "etab": "",
+      "ville": "Moka",
+      "pays": "Île Maurice",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur du second degré F/H",
+      "date": "02/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4718249-professeur-de-lycee-economie-et-gestion-stmg-fh-moka-ile-maurice-moka"
+    },
+    {
+      "id": 4717381,
+      "titre": "Professeur du Second Degré - Lettres - Stagiaire",
+      "etab": "",
+      "ville": "Kinshasa",
+      "pays": "",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur du second degré F/H",
+      "date": "02/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4717381-professeur-du-second-degre-lettres-stagiaire-kinshasa"
+    },
+    {
+      "id": 4717375,
+      "titre": "Professeur du Second Degré - Histoire-géographie - Stagiaire",
+      "etab": "",
+      "ville": "Kinshasa",
+      "pays": "",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur du second degré F/H",
+      "date": "02/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4717375-professeur-du-second-degre-histoire-geographie-stagiaire-kinshasa"
+    },
+    {
+      "id": 4717373,
+      "titre": "Professeur(e) Français et Latin - EGD - Lycée Gustave Flaubert – Marsa - TUNISIE",
+      "etab": "",
+      "ville": "La Marsa",
+      "pays": "Tunisie",
+      "contrat": "CDD terme fixe",
+      "discipline": "professeur de lettres modernes F/H",
+      "date": "02/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4717373-professeure-francais-et-latin-egd-lycee-gustave-flaubert-marsa-tunisie-2078-la-marsa"
+    },
+    {
+      "id": 4717341,
+      "titre": "Infirmier scolaire F/H – BUCAREST - ROUMANIE",
+      "etab": "",
+      "ville": "București",
+      "pays": "Roumanie",
+      "contrat": "Contrat permanent",
+      "discipline": "Infirmier scolaire F/H",
+      "date": "02/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4717341-infirmier-scolaire-fh-bucarest-roumanie-015016-bucuresti"
+    },
+    {
+      "id": 4717311,
+      "titre": "Chargé(e) de communication - Lycée Français René Descartes Phnom Penh Cambodge",
+      "etab": "",
+      "ville": "Phnom Penh",
+      "pays": "Cambodge",
+      "contrat": "CDD terme fixe",
+      "discipline": "Chargé de communication F/H",
+      "date": "02/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4717311-chargee-de-communication-lycee-francais-rene-descartes-phnom-penh-cambodge-phnom-penh"
+    },
+    {
+      "id": 4717309,
+      "titre": "Professeur(e) d’espagnol – F/H – Rio de Janeiro (Brésil)",
+      "etab": "",
+      "ville": "Rio de Janeiro",
+      "pays": "Brésil",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur d’allemand F/H",
+      "date": "02/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4717309-professeure-d-espagnol-fh-rio-de-janeiro-bresil-rio-de-janeiro"
+    },
+    {
+      "id": 4717307,
+      "titre": "Director / Directora de Secundaria",
+      "etab": "",
+      "ville": "Pereira",
+      "pays": "",
+      "contrat": "CDD terme fixe",
+      "discipline": "Proviseur adjoint F/H",
+      "date": "02/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4717307-director-directora-de-secundaria-pereira"
+    },
+    {
+      "id": 4717299,
+      "titre": "Professeur de Lettres (littérature française) F/H - DALLAS - TEXAS - ETATS UNIS",
+      "etab": "",
+      "ville": "Dallas",
+      "pays": "États-Unis",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur du second degré F/H",
+      "date": "01/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4717299-professeur-de-lettres-litterature-francaise-fh-dallas-texas-etats-unis-75252-dallas"
+    },
+    {
+      "id": 4717297,
+      "titre": "Professeur du Second Degré Français / Philosophie F/H - DALLAS - ÉTATS-UNIS",
+      "etab": "",
+      "ville": "Dallas",
+      "pays": "États-Unis",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur de philosophie F/H",
+      "date": "01/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4717297-professeur-du-second-degre-francais-philosophie-fh-dallas-etats-unis-75252-dallas"
+    },
+    {
+      "id": 4717295,
+      "titre": "Professeur des écoles - F/H - DALLAS - ÉTATS-UNIS",
+      "etab": "",
+      "ville": "Dallas",
+      "pays": "États-Unis",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur des écoles F/H",
+      "date": "01/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4717295-professeur-des-ecoles-fh-dallas-etats-unis-75230-dallas"
+    },
+    {
+      "id": 4717241,
+      "titre": "Professeur des écoles F/H",
+      "etab": "",
+      "ville": "Miami",
+      "pays": "",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur des écoles F/H",
+      "date": "01/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4717241-professeur-des-ecoles-fh-33143-miami"
+    },
+    {
+      "id": 4717147,
+      "titre": "Professeur du Second Degré - Mathématiques F/H",
+      "etab": "",
+      "ville": "Envigado",
+      "pays": "",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur de mathématiques F/H",
+      "date": "01/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4717147-professeur-du-second-degre-mathematiques-fh-055427-envigado"
+    },
+    {
+      "id": 4716801,
+      "titre": "Professeur d'Espagnol",
+      "etab": "",
+      "ville": "Serrekunda",
+      "pays": "",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur d’espagnol F/H",
+      "date": "01/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4716801-professeur-despagnol-serrekunda"
+    },
+    {
+      "id": 4716767,
+      "titre": "Professeur d'EPS remplaçant",
+      "etab": "",
+      "ville": "Serrekunda",
+      "pays": "",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur d'éducation physique et sportive F/H",
+      "date": "01/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4716767-professeur-deps-remplacant-serrekunda"
+    },
+    {
+      "id": 4716741,
+      "titre": "Professeur de sciences (SVT-Physique-Chimie) remplaçant",
+      "etab": "",
+      "ville": "Serrekunda",
+      "pays": "",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur de sciences de la vie et de la terre F/H",
+      "date": "01/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4716741-professeur-de-sciences-svt-physique-chimie-remplacant-serrekunda"
+    },
+    {
+      "id": 4716701,
+      "titre": "Professeur d'Histoire/Géographie remplaçant",
+      "etab": "",
+      "ville": "Serrekunda",
+      "pays": "",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur d'histoire géographie F/H",
+      "date": "01/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4716701-professeur-dhistoiregeographie-remplacant-serrekunda"
+    },
+    {
+      "id": 4716687,
+      "titre": "Professeur de Français remplaçant",
+      "etab": "",
+      "ville": "Serrekunda",
+      "pays": "",
+      "contrat": "Contrat temporaire",
+      "discipline": "professeur de lettres modernes F/H",
+      "date": "01/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4716687-professeur-de-francais-remplacant-serrekunda"
+    },
+    {
+      "id": 4716633,
+      "titre": "Professeur de mathématiques remplaçant",
+      "etab": "",
+      "ville": "Serrekunda",
+      "pays": "",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur de mathématiques F/H",
+      "date": "01/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4716633-professeur-de-mathematiques-remplacant-serrekunda"
+    },
+    {
+      "id": 4716611,
+      "titre": "Professeur d'anglais remplaçant sur missions ponctuelles",
+      "etab": "",
+      "ville": "Serrekunda",
+      "pays": "",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur d’anglais F/H",
+      "date": "01/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4716611-professeur-danglais-remplacant-sur-missions-ponctuelles-serrekunda"
+    },
+    {
+      "id": 4716253,
+      "titre": "Professeur(e) d’alemand – F/H – Rio de Janeiro (Brésil)",
+      "etab": "",
+      "ville": "Rio de Janeiro",
+      "pays": "Brésil",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur d’allemand F/H",
+      "date": "01/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4716253-professeure-d-alemand-fh-rio-de-janeiro-bresil-rio-de-janeiro"
+    },
     {
       "id": 4715087,
       "titre": "Professeur de SES",
@@ -133,17 +364,6 @@
       "discipline": "Professeur de sciences de la vie et de la terre F/H",
       "date": "30/11/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4713066-professeur-de-svt-college-lycee-fh-addis-abeba-ethiopie-addis-abeba"
-    },
-    {
-      "id": 4712990,
-      "titre": "Professeur de Lettres F/H au Lycée des Mascareignes - MOKA - MAURICE",
-      "etab": "",
-      "ville": "Moka",
-      "pays": "",
-      "contrat": "CDD terme fixe",
-      "discipline": "professeur de lettres modernes F/H",
-      "date": "30/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4712990-professeur-de-lettres-fh-au-lycee-des-mascareignes-moka-maurice-moka"
     },
     {
       "id": 4712984,
@@ -600,12 +820,12 @@
       "id": 4710087,
       "titre": "PROFESSEUR(E) DES ÉCOLES",
       "etab": "",
-      "ville": "Αγλαντζιά",
+      "ville": "Limassol",
       "pays": "",
       "contrat": "Contrat permanent",
       "discipline": "Professeur des écoles F/H",
       "date": "26/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4710087-professeure-des-ecoles-2121-%CE%B1%CE%B3%CE%BB%CE%B1%CE%BD%CF%84%CE%B6%CE%B9%CE%B1"
+      "url": "https://talents.aefe.fr/fr/annonce/4710087-professeure-des-ecoles-limassol"
     },
     {
       "id": 4710029,
@@ -1002,17 +1222,6 @@
       "discipline": "Secrétaire / assistant F/H",
       "date": "23/11/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4705755-assistant-de-direction-ecole-primaire-fh-abidjan-cote-divoire-bp-157-abidjan"
-    },
-    {
-      "id": 4705387,
-      "titre": "Assistant d'Éducation F/H - MADRID - ESPAGNE",
-      "etab": "",
-      "ville": "Alcobendas",
-      "pays": "Espagne",
-      "contrat": "Contrat permanent",
-      "discipline": "Assistant d'éducation F/H",
-      "date": "23/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4705387-assistant-deducation-fh-madrid-espagne-28109-alcobendas"
     },
     {
       "id": 4704793,
@@ -1554,72 +1763,6 @@
       "url": "https://talents.aefe.fr/fr/annonce/4695059-professeur-des-ecoles-fh-groupe-scolaire-jacques-chirac-rabat-maroc-rabat"
     },
     {
-      "id": 4694761,
-      "titre": "Professeur(e) SVT - EGD - Lycée Gustave Flaubert – Marsa - TUNISIE",
-      "etab": "",
-      "ville": "La Marsa",
-      "pays": "Tunisie",
-      "contrat": "Contrat temporaire",
-      "discipline": "Professeur de sciences de la vie et de la terre F/H",
-      "date": "16/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4694761-professeure-svt-egd-lycee-gustave-flaubert-marsa-tunisie-2078-la-marsa"
-    },
-    {
-      "id": 4694745,
-      "titre": "Professeur(e) Physiques Chimie - EGD - Lycée Gustave Flaubert – Marsa - TUNISIE",
-      "etab": "",
-      "ville": "La Marsa",
-      "pays": "Tunisie",
-      "contrat": "Contrat temporaire",
-      "discipline": "Professeur de physique chimie F/H",
-      "date": "16/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4694745-professeure-physiques-chimie-egd-lycee-gustave-flaubert-marsa-tunisie-2078-la-marsa"
-    },
-    {
-      "id": 4694685,
-      "titre": "Professeur(e) Mathématiques - EGD - Lycée Gustave Flaubert – Marsa - TUNISIE",
-      "etab": "",
-      "ville": "La Marsa",
-      "pays": "Tunisie",
-      "contrat": "Contrat permanent",
-      "discipline": "Professeur de mathématiques F/H",
-      "date": "16/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4694685-professeure-mathematiques-egd-lycee-gustave-flaubert-marsa-tunisie-2078-la-marsa"
-    },
-    {
-      "id": 4694657,
-      "titre": "Professeur(e) d’Histoire Géo - EGD - Lycée Gustave Flaubert – Marsa - TUNISIE",
-      "etab": "",
-      "ville": "La Marsa",
-      "pays": "Tunisie",
-      "contrat": "Contrat temporaire",
-      "discipline": "Professeur d'histoire géographie F/H",
-      "date": "16/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4694657-professeure-d-histoire-geo-egd-lycee-gustave-flaubert-marsa-tunisie-2078-la-marsa"
-    },
-    {
-      "id": 4694633,
-      "titre": "Professeur(e) Anglais - EGD - Lycée Gustave Flaubert – Marsa - TUNISIE",
-      "etab": "",
-      "ville": "La Marsa",
-      "pays": "Tunisie",
-      "contrat": "Contrat temporaire",
-      "discipline": "Professeur d’anglais F/H",
-      "date": "16/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4694633-professeure-anglais-egd-lycee-gustave-flaubert-marsa-tunisie-2078-la-marsa"
-    },
-    {
-      "id": 4694615,
-      "titre": "Professeur(e) Lettres Modernes - EGD - Lycée Gustave Flaubert – Marsa - TUNISIE",
-      "etab": "",
-      "ville": "La Marsa",
-      "pays": "Tunisie",
-      "contrat": "Contrat temporaire",
-      "discipline": "professeur de lettres modernes F/H",
-      "date": "16/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4694615-professeure-lettres-modernes-egd-lycee-gustave-flaubert-marsa-tunisie-2078-la-marsa"
-    },
-    {
       "id": 4694531,
       "titre": "Professeur des écoles F/H - BISSAU - GUINEE BISSAU",
       "etab": "",
@@ -1772,17 +1915,6 @@
       "discipline": "Professeur d'histoire géographie F/H",
       "date": "11/11/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4688661-professeur-du-second-degre-dhistoire-geographie-fh-tunis-tunisie-tunis"
-    },
-    {
-      "id": 4688647,
-      "titre": "Professeur de Mathématiques F/H au lycée Descartes - RABAT - MAROC",
-      "etab": "",
-      "ville": "Rabat",
-      "pays": "Maroc",
-      "contrat": "Contrat temporaire",
-      "discipline": "Professeur de mathématiques F/H",
-      "date": "11/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4688647-professeur-de-mathematiques-fh-au-lycee-descartes-rabat-maroc-rabat"
     },
     {
       "id": 4688537,
@@ -2377,61 +2509,6 @@
       "discipline": "Professeur d'éducation physique et sportive F/H",
       "date": "29/10/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4669421-professeur-du-second-degre-eps-fh-casablanca-maroc-casablanca"
-    },
-    {
-      "id": 4667317,
-      "titre": "Professeur du Second Degré F/H - Titulaire du MEN - RIYAD - ARABIE SAOUDITE",
-      "etab": "",
-      "ville": "Riyadh",
-      "pays": "Arabie Saoudite",
-      "contrat": "Contrat temporaire",
-      "discipline": "Professeur d’espagnol F/H",
-      "date": "28/10/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4667317-professeur-du-second-degre-fh-titulaire-du-men-riyad-arabie-saoudite-13317-riyadh"
-    },
-    {
-      "id": 4667301,
-      "titre": "Professeur du Second Degré Philosophie F/H - RIYAD - ARABIE SAOUDITE",
-      "etab": "",
-      "ville": "Riyadh",
-      "pays": "Arabie Saoudite",
-      "contrat": "Contrat permanent",
-      "discipline": "Professeur de philosophie F/H",
-      "date": "28/10/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4667301-professeur-du-second-degre-philosophie-fh-riyad-arabie-saoudite-13317-riyadh"
-    },
-    {
-      "id": 4667275,
-      "titre": "Professeur du Second Degré Physique Chimie F/H - RIYAD - ARABIE SAOUDITE",
-      "etab": "",
-      "ville": "Riyadh",
-      "pays": "Arabie Saoudite",
-      "contrat": "Contrat permanent",
-      "discipline": "Professeur de physique chimie F/H",
-      "date": "28/10/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4667275-professeur-du-second-degre-physique-chimie-fh-riyad-arabie-saoudite-13317-riyadh"
-    },
-    {
-      "id": 4667227,
-      "titre": "Professeur du Second Degré - Lettres Modernes F/H - RIYAD - ARABIE SAOUDITE",
-      "etab": "",
-      "ville": "Riyadh",
-      "pays": "Arabie Saoudite",
-      "contrat": "Contrat permanent",
-      "discipline": "professeur de lettres modernes F/H",
-      "date": "28/10/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4667227-professeur-du-second-degre-lettres-modernes-fh-riyad-arabie-saoudite-13317-riyadh"
-    },
-    {
-      "id": 4667191,
-      "titre": "Professeur des écoles F/H - RIYAD - ARABIE SAOUDITE",
-      "etab": "",
-      "ville": "Riyadh",
-      "pays": "Arabie Saoudite",
-      "contrat": "Contrat temporaire",
-      "discipline": "Professeur des écoles F/H",
-      "date": "28/10/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4667191-professeur-des-ecoles-fh-riyad-arabie-saoudite-13317-riyadh"
     },
     {
       "id": 4666499,

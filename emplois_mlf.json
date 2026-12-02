@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-01 07:32",
-  "total": 211,
+  "updated": "2026-12-02 14:20",
+  "total": 213,
   "source": "MLF Monde",
   "offers": [
     {
@@ -814,6 +814,20 @@
       "date_prise": "01/09/2027",
       "source": "MLF",
       "url": "https://recrutement.mlfmonde.org/3844_offre-emploi-conseillerere-pedagogique-susceptible-detre-vacant.html"
+    },
+    {
+      "id": 3967,
+      "titre": "Professeur d'Education Physique et Sportive",
+      "etab": "",
+      "ville": "Lubumbashi",
+      "pays": "République Démocratique du Congo",
+      "contrat": "",
+      "discipline": "",
+      "date": "02/12/2026",
+      "date_limite": "18/12/2026",
+      "date_prise": "06/01/2027",
+      "source": "MLF",
+      "url": "https://recrutement.mlfmonde.org/3967_offre-emploi-professeur-deducation-physique-et-sportive.html"
     },
     {
       "id": 3903,
@@ -1962,6 +1976,20 @@
       "date_prise": "01/09/2027",
       "source": "MLF",
       "url": "https://recrutement.mlfmonde.org/3831_offre-emploi-professeur-e-des-ecoles-enseignante-darabe-langue-seconde.html"
+    },
+    {
+      "id": 3966,
+      "titre": "Poste de professeur de physique chimie",
+      "etab": "",
+      "ville": "Lubumbashi",
+      "pays": "République Démocratique du Congo",
+      "contrat": "",
+      "discipline": "",
+      "date": "02/12/2026",
+      "date_limite": "29/01/2027",
+      "date_prise": "01/09/2027",
+      "source": "MLF",
+      "url": "https://recrutement.mlfmonde.org/3966_offre-emploi-poste-de-professeur-de-physique-chimie.html"
     },
     {
       "id": 3804,
