@@ -1,7 +1,172 @@
 {
-  "updated": "2026-12-02 14:20",
-  "total": 297,
+  "updated": "2026-12-03 18:39",
+  "total": 310,
   "offers": [
+    {
+      "id": 4720907,
+      "titre": "Professeur du Second Degré - SVT F/H - MADRID - ESPAGNE",
+      "etab": "",
+      "ville": "Madrid",
+      "pays": "Espagne",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur de sciences de la vie et de la terre F/H",
+      "date": "03/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4720907-professeur-du-second-degre-svt-fh-madrid-espagne-28043-madrid"
+    },
+    {
+      "id": 4720479,
+      "titre": "Assistant d'Éducation - F/H - Barcelone - Espagne",
+      "etab": "",
+      "ville": "Barcelona",
+      "pays": "Espagne",
+      "contrat": "Contrat permanent",
+      "discipline": "Assistant d'éducation F/H",
+      "date": "03/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4720479-assistant-deducation-fh-barcelone-espagne-08034-barcelona"
+    },
+    {
+      "id": 4720457,
+      "titre": "Professeur lettres-philosophie F/H - Enseignant titulaire - NEW YORK - USA",
+      "etab": "",
+      "ville": "New York",
+      "pays": "",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur de philosophie F/H",
+      "date": "03/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4720457-professeur-lettres-philosophie-fh-enseignant-titulaire-new-york-usa-10021-new-york"
+    },
+    {
+      "id": 4720391,
+      "titre": "Professeur du Second Degré - ANGLAIS - ALEXANDRIE - ÉGYPTE",
+      "etab": "",
+      "ville": "Alexandria",
+      "pays": "Égypte",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur d’anglais F/H",
+      "date": "03/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4720391-professeur-du-second-degre-anglais-alexandrie-egypte-alexandria"
+    },
+    {
+      "id": 4720027,
+      "titre": "Professeur du Second Degré - Sciences Physiques et Chimie F/H - MADRID - ESPAGNE",
+      "etab": "",
+      "ville": "Madrid",
+      "pays": "Espagne",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur de physique chimie F/H",
+      "date": "03/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4720027-professeur-du-second-degre-sciences-physiques-et-chimie-fh-madrid-espagne-28043-madrid"
+    },
+    {
+      "id": 4719445,
+      "titre": "Assistant d'Éducation - F/H - KUALA LUMPUR - MALAISIE",
+      "etab": "",
+      "ville": "Kuala Lumpur",
+      "pays": "Malaisie",
+      "contrat": "Contrat temporaire",
+      "discipline": "Assistant d'éducation F/H",
+      "date": "03/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4719445-assistant-deducation-fh-kuala-lumpur-malaisie-kuala-lumpur"
+    },
+    {
+      "id": 4719433,
+      "titre": "Professeur d’arts plastiques (F/H) – OTTAWA, CANADA",
+      "etab": "",
+      "ville": "Ottawa",
+      "pays": "Canada",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur d’arts plastiques F/H",
+      "date": "03/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4719433-professeur-d-arts-plastiques-fh-ottawa-canada-k1g-4a7-ottawa"
+    },
+    {
+      "id": 4719431,
+      "titre": "Professeur de musique et d’éducation musicale (F/H) – OTTAWA, CANADA",
+      "etab": "",
+      "ville": "Ottawa",
+      "pays": "Canada",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur d'éducation musicale F/H",
+      "date": "03/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4719431-professeur-de-musique-et-d-education-musicale-fh-ottawa-canada-k1g-4a7-ottawa"
+    },
+    {
+      "id": 4719425,
+      "titre": "Professeur de philosophie (F/H) – OTTAWA, CANADA",
+      "etab": "",
+      "ville": "Ottawa",
+      "pays": "Canada",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur de philosophie F/H",
+      "date": "03/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4719425-professeur-de-philosophie-fh-ottawa-canada-k1g-4a7-ottawa"
+    },
+    {
+      "id": 4719421,
+      "titre": "Professeur d’espagnol au secondaire (F/H) – OTTAWA, CANADA",
+      "etab": "",
+      "ville": "Ottawa",
+      "pays": "Canada",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur d’espagnol F/H",
+      "date": "03/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4719421-professeur-d-espagnol-au-secondaire-fh-ottawa-canada-k1g-4a7-ottawa"
+    },
+    {
+      "id": 4719419,
+      "titre": "Professeur(e) de Science de la Vie et de la Terre au collège et lycée",
+      "etab": "",
+      "ville": "San Francisco",
+      "pays": "",
+      "contrat": "CDD terme fixe",
+      "discipline": "Professeur de sciences de la vie et de la terre F/H",
+      "date": "03/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4719419-professeure-de-science-de-la-vie-et-de-la-terre-au-college-et-lycee-94102-san-francisco"
+    },
+    {
+      "id": 4719413,
+      "titre": "Responsable informatique - Shanghai - Chine",
+      "etab": "",
+      "ville": "Shanghai",
+      "pays": "Chine",
+      "contrat": "Contrat permanent",
+      "discipline": "Chargé du service numérique F/H",
+      "date": "03/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4719413-responsable-informatique-shanghai-chine-shanghai"
+    },
+    {
+      "id": 4719411,
+      "titre": "Directeur / Directrice des opérations - Shanghai - Chine",
+      "etab": "",
+      "ville": "Shanghai",
+      "pays": "Chine",
+      "contrat": "Contrat permanent",
+      "discipline": "Gestionnaire matériel F/H",
+      "date": "03/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4719411-directeur-directrice-des-operations-shanghai-chine-shanghai"
+    },
+    {
+      "id": 4719409,
+      "titre": "Directeur(trice) Administratif(ive) et Financier(ère) - Shanghai - CHINE",
+      "etab": "",
+      "ville": "Shanghai",
+      "pays": "Chine",
+      "contrat": "Contrat permanent",
+      "discipline": "Directeur Administratif et Financier F/H",
+      "date": "03/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4719409-directeurtrice-administratifive-et-financierere-shanghai-chine-shanghai"
+    },
+    {
+      "id": 4719359,
+      "titre": "Professeur des écoles F/H",
+      "etab": "",
+      "ville": "Freeport",
+      "pays": "",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur des écoles F/H",
+      "date": "02/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4719359-professeur-des-ecoles-fh-04032-freeport"
+    },
     {
       "id": 4718249,
       "titre": "Professeur de lycée - Economie et gestion (STMG) F/H - MOKA - ILE MAURICE",
@@ -2597,28 +2762,6 @@
       "discipline": "Professeur des écoles F/H",
       "date": "22/10/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4659263-professeur-des-ecoles-primaire-fh-jersey-city-etats-unis-07302-jersey-city"
-    },
-    {
-      "id": 4656669,
-      "titre": "Professeur du Second Degré Mathématiques F/H - LA PAZ - BOLIVIE",
-      "etab": "",
-      "ville": "La Paz",
-      "pays": "Bolivie",
-      "contrat": "Contrat permanent",
-      "discipline": "Professeur de mathématiques F/H",
-      "date": "21/10/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4656669-professeur-du-second-degre-mathematiques-fh-la-paz-bolivie-la-paz"
-    },
-    {
-      "id": 4656123,
-      "titre": "Direction technique études espagnoles et catalanes F/H - BARCELONE - ESPAGNE",
-      "etab": "",
-      "ville": "Barcelona",
-      "pays": "Espagne",
-      "contrat": "Contrat permanent",
-      "discipline": "Professeur d’espagnol F/H",
-      "date": "21/10/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4656123-direction-technique-etudes-espagnoles-et-catalanes-fh-barcelone-espagne-08034-barcelona"
     },
     {
       "id": 4655873,

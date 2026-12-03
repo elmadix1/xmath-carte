@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-02 14:20",
-  "total": 213,
+  "updated": "2026-12-03 18:39",
+  "total": 214,
   "source": "MLF Monde",
   "offers": [
     {
@@ -1416,6 +1416,20 @@
       "date_prise": "01/09/2027",
       "source": "MLF",
       "url": "https://recrutement.mlfmonde.org/3961_offre-emploi-recrutement-dun-professeur-de-lettreshistoire-susceptible-detre-vacant.html"
+    },
+    {
+      "id": 3968,
+      "titre": "2 PROFESSEUR DES ÉCOLES cycle 1 et cycle 2/3",
+      "etab": "",
+      "ville": "South Freeport",
+      "pays": "États-Unis",
+      "contrat": "",
+      "discipline": "",
+      "date": "03/12/2026",
+      "date_limite": "15/01/2027",
+      "date_prise": "26/08/2027",
+      "source": "MLF",
+      "url": "https://recrutement.mlfmonde.org/3968_offre-emploi-2-professeur-des-ecoles-cycle-1-et-cycle-23.html"
     },
     {
       "id": 3761,
