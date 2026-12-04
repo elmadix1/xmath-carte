@@ -1,7 +1,150 @@
 {
-  "updated": "2026-12-03 18:39",
-  "total": 310,
+  "updated": "2026-12-04 14:03",
+  "total": 338,
   "offers": [
+    {
+      "id": 4722553,
+      "titre": "Professeur de la langue ARABE (H/F) 2026/2027 au lycée Descartes -Rabat-Maroc",
+      "etab": "",
+      "ville": "Rabat",
+      "pays": "Maroc",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur d’arabe F/H",
+      "date": "04/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4722553-professeur-de-la-langue-arabe-hf-20262027-au-lycee-descartes-rabat-maroc-rabat"
+    },
+    {
+      "id": 4721445,
+      "titre": "Professeur de Lettres Modernes ou Classiques",
+      "etab": "",
+      "ville": "Abidjan",
+      "pays": "",
+      "contrat": "CDD terme fixe",
+      "discipline": "Professeur de lettres classiques F/H",
+      "date": "04/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4721445-professeur-de-lettres-modernes-ou-classiques-bp-157-abidjan"
+    },
+    {
+      "id": 4721401,
+      "titre": "Professeur de lycée - Philosophie F/H - MOKA - ILE MAURICE",
+      "etab": "",
+      "ville": "Moka",
+      "pays": "Île Maurice",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur de philosophie F/H",
+      "date": "04/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4721401-professeur-de-lycee-philosophie-fh-moka-ile-maurice-moka"
+    },
+    {
+      "id": 4721399,
+      "titre": "[POSTE SUSCEPTIBLE D'ÊTRE VACANT] Psychologue/Conseiller(ère) au Secondaire",
+      "etab": "",
+      "ville": "Singapore",
+      "pays": "",
+      "contrat": "CDD terme fixe",
+      "discipline": "Psychologue scolaire F/H",
+      "date": "04/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4721399-poste-susceptible-detre-vacant-psychologueconseillerere-au-secondaire-singapore"
+    },
+    {
+      "id": 4721397,
+      "titre": "[POSTE SUSCEPTIBLE D'ÊTRE VACANT] Conseiller(ère) en soutien psychologique",
+      "etab": "",
+      "ville": "Singapore",
+      "pays": "",
+      "contrat": "CDD terme fixe",
+      "discipline": "Assistant d'éducation F/H",
+      "date": "04/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4721397-poste-susceptible-detre-vacant-conseillerere-en-soutien-psychologique-singapore"
+    },
+    {
+      "id": 4721395,
+      "titre": "[POSTE SUSCEPTIBLE D'ÊTRE VACANT] Professeur(e) de SES",
+      "etab": "",
+      "ville": "Singapore",
+      "pays": "",
+      "contrat": "CDD terme fixe",
+      "discipline": "Assistant d'éducation F/H",
+      "date": "04/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4721395-poste-susceptible-detre-vacant-professeure-de-ses-singapore"
+    },
+    {
+      "id": 4721393,
+      "titre": "[POSTE CONFIRMÉ] AESH - AVS collectif (ASEM DAIS)",
+      "etab": "",
+      "ville": "Singapore",
+      "pays": "",
+      "contrat": "CDD terme fixe",
+      "discipline": "Assistant d'éducation F/H",
+      "date": "04/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4721393-poste-confirme-aesh-avs-collectif-asem-dais-singapore"
+    },
+    {
+      "id": 4721391,
+      "titre": "[POSTE SUSCEPTIBLE D'ÊTRE VACANT] Enseignant(e) spécialisé(e) francophone",
+      "etab": "",
+      "ville": "Singapore",
+      "pays": "",
+      "contrat": "CDD terme fixe",
+      "discipline": "Professeur des écoles F/H",
+      "date": "04/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4721391-poste-susceptible-detre-vacant-enseignante-specialisee-francophone-singapore"
+    },
+    {
+      "id": 4721389,
+      "titre": "Professeur de lycée - SVT F/H - MOKA - ILE MAURICE",
+      "etab": "",
+      "ville": "Moka",
+      "pays": "Île Maurice",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur de sciences de la vie et de la terre F/H",
+      "date": "04/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4721389-professeur-de-lycee-svt-fh-moka-ile-maurice-moka"
+    },
+    {
+      "id": 4721387,
+      "titre": "[POSTE SUSCEPTIBLE D'ÊTRE VACANT] Professeur(e) de mandarin",
+      "etab": "",
+      "ville": "Singapore",
+      "pays": "",
+      "contrat": "CDD terme fixe",
+      "discipline": "Professeur des écoles F/H",
+      "date": "04/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4721387-poste-susceptible-detre-vacant-professeure-de-mandarin-singapore"
+    },
+    {
+      "id": 4721385,
+      "titre": "Professeur des écoles - F/H - KIRKLAND - SEATTLE - ETATS UNIS",
+      "etab": "",
+      "ville": "Kirkland",
+      "pays": "États-Unis",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur des écoles F/H",
+      "date": "04/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4721385-professeur-des-ecoles-fh-kirkland-seattle-etats-unis-98034-kirkland"
+    },
+    {
+      "id": 4721337,
+      "titre": "Agent-chef (F/H)",
+      "etab": "",
+      "ville": "Asuncion",
+      "pays": "",
+      "contrat": "Contrat permanent",
+      "discipline": "Chargé de maintenance et d’entretien F/H",
+      "date": "03/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4721337-agent-chef-fh-asuncion"
+    },
+    {
+      "id": 4721307,
+      "titre": "Professeur d'espagnol primaire (F/H)",
+      "etab": "",
+      "ville": "Asuncion",
+      "pays": "",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur d’espagnol F/H",
+      "date": "03/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4721307-professeur-despagnol-primaire-fh-asuncion"
+    },
     {
       "id": 4720907,
       "titre": "Professeur du Second Degré - SVT F/H - MADRID - ESPAGNE",
@@ -12,6 +155,248 @@
       "discipline": "Professeur de sciences de la vie et de la terre F/H",
       "date": "03/12/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4720907-professeur-du-second-degre-svt-fh-madrid-espagne-28043-madrid"
+    },
+    {
+      "id": 4720801,
+      "titre": "[POSTE CONFIRMÉ] Enseignant(e) référent(e) GAIN",
+      "etab": "",
+      "ville": "Singapore",
+      "pays": "",
+      "contrat": "CDD terme fixe",
+      "discipline": "Professeur des écoles F/H",
+      "date": "03/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4720801-poste-confirme-enseignante-referente-gain-singapore"
+    },
+    {
+      "id": 4720793,
+      "titre": "[POSTE SUSCEPTIBLE D'ÊTRE VACANT] Enseignant(e) coordinateur(trice) DAIS",
+      "etab": "",
+      "ville": "Singapore",
+      "pays": "",
+      "contrat": "CDD terme fixe",
+      "discipline": "Assistant d'éducation F/H",
+      "date": "03/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4720793-poste-susceptible-detre-vacant-enseignante-coordinateurtrice-dais-singapore"
+    },
+    {
+      "id": 4720775,
+      "titre": "[POSTE SUSCEPTIBLE D'ÊTRE VACANT] Psychologue/Conseiller(e) scolaire au Primaire",
+      "etab": "",
+      "ville": "Singapore",
+      "pays": "",
+      "contrat": "Contrat permanent",
+      "discipline": "Psychologue scolaire F/H",
+      "date": "03/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4720775-poste-susceptible-detre-vacant-psychologueconseillere-scolaire-au-primaire-singapore"
+    },
+    {
+      "id": 4720767,
+      "titre": "[POSTE CONFIRMÉ] Enseignant(e) spécialisé(e) anglophone",
+      "etab": "",
+      "ville": "Singapore",
+      "pays": "",
+      "contrat": "CDD terme fixe",
+      "discipline": "Professeur des écoles F/H",
+      "date": "03/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4720767-poste-confirme-enseignante-specialisee-anglophone-singapore"
+    },
+    {
+      "id": 4720745,
+      "titre": "[POSTE SUSCEPTIBLE D'ÊTRE VACANT] Professeur(e) de SVT",
+      "etab": "",
+      "ville": "Singapore",
+      "pays": "",
+      "contrat": "CDD terme fixe",
+      "discipline": "Professeur de sciences de la vie et de la terre F/H",
+      "date": "03/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4720745-poste-susceptible-detre-vacant-professeure-de-svt-singapore"
+    },
+    {
+      "id": 4720733,
+      "titre": "[POSTE SUSCEPTIBLE D'ÊTRE VACANT] Professeur(e) de littérature anglaise",
+      "etab": "",
+      "ville": "Singapore",
+      "pays": "",
+      "contrat": "CDD terme fixe",
+      "discipline": "Professeur d’anglais F/H",
+      "date": "03/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4720733-poste-susceptible-detre-vacant-professeure-de-litterature-anglaise-singapore"
+    },
+    {
+      "id": 4720727,
+      "titre": "[POSTE SUSCEPTIBLE D'ÊTRE VACANT] Professeur(e) d'anglais",
+      "etab": "",
+      "ville": "Singapore",
+      "pays": "",
+      "contrat": "CDD terme fixe",
+      "discipline": "Professeur d’anglais F/H",
+      "date": "03/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4720727-poste-susceptible-detre-vacant-professeure-danglais-singapore"
+    },
+    {
+      "id": 4720709,
+      "titre": "[POSTE SUSCEPTIBLE D'ÊTRE VACANT] Professeur(e) de lettres",
+      "etab": "",
+      "ville": "Singapore",
+      "pays": "",
+      "contrat": "CDD terme fixe",
+      "discipline": "Professeur de lettres classiques F/H",
+      "date": "03/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4720709-poste-susceptible-detre-vacant-professeure-de-lettres-singapore"
+    },
+    {
+      "id": 4720693,
+      "titre": "[POSTE SUSCEPTIBLE D'ÊTRE VACANT] Enseignant(e) spécialisé(e)",
+      "etab": "",
+      "ville": "Singapore",
+      "pays": "",
+      "contrat": "CDD terme fixe",
+      "discipline": "Professeur du second degré F/H",
+      "date": "03/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4720693-poste-susceptible-detre-vacant-enseignante-specialisee-singapore"
+    },
+    {
+      "id": 4720673,
+      "titre": "[POSTE CONFIRMÉ] Professeur(e) de technologie",
+      "etab": "",
+      "ville": "Singapore",
+      "pays": "",
+      "contrat": "CDD terme fixe",
+      "discipline": "Professeur de technologie F/H",
+      "date": "03/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4720673-poste-confirme-professeure-de-technologie-singapore"
+    },
+    {
+      "id": 4720667,
+      "titre": "[POSTE SUSCEPTIBLE D'ÊTRE VACANT] Enseignant(e) de musique en anglais",
+      "etab": "",
+      "ville": "Singapore",
+      "pays": "",
+      "contrat": "CDD terme fixe",
+      "discipline": "Professeur d'éducation musicale F/H",
+      "date": "03/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4720667-poste-susceptible-detre-vacant-enseignante-de-musique-en-anglais-singapore"
+    },
+    {
+      "id": 4720651,
+      "titre": "[POSTE SUSCEPTIBLE D'ÊTRE VACANT] Professeur(e) d'allemand",
+      "etab": "",
+      "ville": "Singapore",
+      "pays": "",
+      "contrat": "CDD terme fixe",
+      "discipline": "Professeur d’allemand F/H",
+      "date": "03/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4720651-poste-susceptible-detre-vacant-professeure-dallemand-singapore"
+    },
+    {
+      "id": 4720647,
+      "titre": "[POSTE SUSCEPTIBLE D'ÊTRE VACANT] Professeur(e) de mandarin",
+      "etab": "",
+      "ville": "Singapore",
+      "pays": "",
+      "contrat": "CDD terme fixe",
+      "discipline": "Professeur de chinois F/H",
+      "date": "03/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4720647-poste-susceptible-detre-vacant-professeure-de-mandarin-singapore"
+    },
+    {
+      "id": 4720637,
+      "titre": "[POSTE CONFIRMÉ] Professeur(e) d'histoire-géographie en anglais",
+      "etab": "",
+      "ville": "Singapore",
+      "pays": "",
+      "contrat": "CDD terme fixe",
+      "discipline": "Professeur d'histoire géographie F/H",
+      "date": "03/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4720637-poste-confirme-professeure-dhistoire-geographie-en-anglais-singapore"
+    },
+    {
+      "id": 4720617,
+      "titre": "[POSTE SUSCEPTIBLE D'ÊTRE VACANT] Professeur(e) d'histoire-géographie",
+      "etab": "",
+      "ville": "Singapore",
+      "pays": "",
+      "contrat": "CDD terme fixe",
+      "discipline": "Professeur d'histoire géographie F/H",
+      "date": "03/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4720617-poste-susceptible-detre-vacant-professeure-dhistoire-geographie-singapore"
+    },
+    {
+      "id": 4720587,
+      "titre": "[POSTE SUSCEPTIBLE D'ÊTRE VACANT] Professeur(e) de mathématiques",
+      "etab": "",
+      "ville": "Singapore",
+      "pays": "",
+      "contrat": "CDD terme fixe",
+      "discipline": "Professeur de mathématiques F/H",
+      "date": "03/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4720587-poste-susceptible-detre-vacant-professeure-de-mathematiques-singapore"
+    },
+    {
+      "id": 4720577,
+      "titre": "[POSTE SUSCEPTIBLE D'ÊTRE VACANT] Professeur(e) d'éducation musicale",
+      "etab": "",
+      "ville": "Singapore",
+      "pays": "",
+      "contrat": "CDD terme fixe",
+      "discipline": "Professeur d'éducation musicale F/H",
+      "date": "03/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4720577-poste-susceptible-detre-vacant-professeure-deducation-musicale-singapore"
+    },
+    {
+      "id": 4720563,
+      "titre": "[POSTE SUSCEPTIBLE D'ÊTRE VACANT] Professeur(e) de philosophie",
+      "etab": "",
+      "ville": "Singapore",
+      "pays": "",
+      "contrat": "CDD terme fixe",
+      "discipline": "Professeur de philosophie F/H",
+      "date": "03/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4720563-poste-susceptible-detre-vacant-professeure-de-philosophie-singapore"
+    },
+    {
+      "id": 4720545,
+      "titre": "[POSTE SUSCEPTIBLE D'ÊTRE VACANT] Enseignant(e) d'EPS en mandarin",
+      "etab": "",
+      "ville": "Singapore",
+      "pays": "",
+      "contrat": "CDD terme fixe",
+      "discipline": "Professeur d'éducation physique et sportive F/H",
+      "date": "03/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4720545-poste-susceptible-detre-vacant-enseignante-deps-en-mandarin-singapore"
+    },
+    {
+      "id": 4720519,
+      "titre": "[POSTE SUSCEPTIBLE D'ÊTRE VACANT] Professeur(e) de physique-chimie",
+      "etab": "",
+      "ville": "Singapore",
+      "pays": "",
+      "contrat": "CDD terme fixe",
+      "discipline": "Professeur de physique chimie F/H",
+      "date": "03/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4720519-poste-susceptible-detre-vacant-professeure-de-physique-chimie-singapore"
+    },
+    {
+      "id": 4720503,
+      "titre": "[POSTE SUSCEPTIBLE D'ÊTRE VACANT] Professeur(e) d'espagnol",
+      "etab": "",
+      "ville": "Singapore",
+      "pays": "",
+      "contrat": "CDD terme fixe",
+      "discipline": "Professeur d’espagnol F/H",
+      "date": "03/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4720503-poste-susceptible-detre-vacant-professeure-despagnol-singapore"
+    },
+    {
+      "id": 4720499,
+      "titre": "[POSTE SUSCEPTIBLE D'ÊTRE VACANT] Professeur(e) des écoles anglophone",
+      "etab": "",
+      "ville": "Singapore",
+      "pays": "",
+      "contrat": "CDD terme fixe",
+      "discipline": "Professeur des écoles F/H",
+      "date": "03/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4720499-poste-susceptible-detre-vacant-professeure-des-ecoles-anglophone-singapore"
     },
     {
       "id": 4720479,
@@ -25,6 +410,28 @@
       "url": "https://talents.aefe.fr/fr/annonce/4720479-assistant-deducation-fh-barcelone-espagne-08034-barcelona"
     },
     {
+      "id": 4720477,
+      "titre": "[POSTE SUSCEPTIBLE D'ÊTRE VACANT] Professeur(e) des écoles francophone",
+      "etab": "",
+      "ville": "Singapore",
+      "pays": "",
+      "contrat": "CDD terme fixe",
+      "discipline": "Professeur des écoles F/H",
+      "date": "03/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4720477-poste-susceptible-detre-vacant-professeure-des-ecoles-francophone-singapore"
+    },
+    {
+      "id": 4720461,
+      "titre": "[POSTE SUSCEPTIBLE D'ÊTRE VACANT] Conseiller(ère) d'orientation scolaire",
+      "etab": "",
+      "ville": "Singapore",
+      "pays": "",
+      "contrat": "CDD terme fixe",
+      "discipline": "Professeur du second degré F/H",
+      "date": "03/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4720461-poste-susceptible-detre-vacant-conseillerere-dorientation-scolaire-singapore"
+    },
+    {
       "id": 4720457,
       "titre": "Professeur lettres-philosophie F/H - Enseignant titulaire - NEW YORK - USA",
       "etab": "",
@@ -36,6 +443,17 @@
       "url": "https://talents.aefe.fr/fr/annonce/4720457-professeur-lettres-philosophie-fh-enseignant-titulaire-new-york-usa-10021-new-york"
     },
     {
+      "id": 4720405,
+      "titre": "[POSTE SUSCEPTIBLE D'ÊTRE VACANT] Conseiller(ère) principal(e) d'éducation - CPE",
+      "etab": "",
+      "ville": "Singapore",
+      "pays": "",
+      "contrat": "CDD terme fixe",
+      "discipline": "Conseiller principal d'éducation F/H",
+      "date": "03/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4720405-poste-susceptible-detre-vacant-conseillerere-principale-deducation-cpe-singapore"
+    },
+    {
       "id": 4720391,
       "titre": "Professeur du Second Degré - ANGLAIS - ALEXANDRIE - ÉGYPTE",
       "etab": "",
@@ -45,6 +463,17 @@
       "discipline": "Professeur d’anglais F/H",
       "date": "03/12/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4720391-professeur-du-second-degre-anglais-alexandrie-egypte-alexandria"
+    },
+    {
+      "id": 4720125,
+      "titre": "[POSTE CONFIRMÉ] Professeur(e) documentaliste",
+      "etab": "",
+      "ville": "Singapore",
+      "pays": "",
+      "contrat": "CDD terme fixe",
+      "discipline": "Professeur documentaliste F/H",
+      "date": "03/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4720125-poste-confirme-professeure-documentaliste-singapore"
     },
     {
       "id": 4720027,
@@ -309,83 +738,6 @@
       "discipline": "Professeur de mathématiques F/H",
       "date": "01/12/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4717147-professeur-du-second-degre-mathematiques-fh-055427-envigado"
-    },
-    {
-      "id": 4716801,
-      "titre": "Professeur d'Espagnol",
-      "etab": "",
-      "ville": "Serrekunda",
-      "pays": "",
-      "contrat": "Contrat temporaire",
-      "discipline": "Professeur d’espagnol F/H",
-      "date": "01/12/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4716801-professeur-despagnol-serrekunda"
-    },
-    {
-      "id": 4716767,
-      "titre": "Professeur d'EPS remplaçant",
-      "etab": "",
-      "ville": "Serrekunda",
-      "pays": "",
-      "contrat": "Contrat temporaire",
-      "discipline": "Professeur d'éducation physique et sportive F/H",
-      "date": "01/12/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4716767-professeur-deps-remplacant-serrekunda"
-    },
-    {
-      "id": 4716741,
-      "titre": "Professeur de sciences (SVT-Physique-Chimie) remplaçant",
-      "etab": "",
-      "ville": "Serrekunda",
-      "pays": "",
-      "contrat": "Contrat temporaire",
-      "discipline": "Professeur de sciences de la vie et de la terre F/H",
-      "date": "01/12/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4716741-professeur-de-sciences-svt-physique-chimie-remplacant-serrekunda"
-    },
-    {
-      "id": 4716701,
-      "titre": "Professeur d'Histoire/Géographie remplaçant",
-      "etab": "",
-      "ville": "Serrekunda",
-      "pays": "",
-      "contrat": "Contrat temporaire",
-      "discipline": "Professeur d'histoire géographie F/H",
-      "date": "01/12/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4716701-professeur-dhistoiregeographie-remplacant-serrekunda"
-    },
-    {
-      "id": 4716687,
-      "titre": "Professeur de Français remplaçant",
-      "etab": "",
-      "ville": "Serrekunda",
-      "pays": "",
-      "contrat": "Contrat temporaire",
-      "discipline": "professeur de lettres modernes F/H",
-      "date": "01/12/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4716687-professeur-de-francais-remplacant-serrekunda"
-    },
-    {
-      "id": 4716633,
-      "titre": "Professeur de mathématiques remplaçant",
-      "etab": "",
-      "ville": "Serrekunda",
-      "pays": "",
-      "contrat": "Contrat temporaire",
-      "discipline": "Professeur de mathématiques F/H",
-      "date": "01/12/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4716633-professeur-de-mathematiques-remplacant-serrekunda"
-    },
-    {
-      "id": 4716611,
-      "titre": "Professeur d'anglais remplaçant sur missions ponctuelles",
-      "etab": "",
-      "ville": "Serrekunda",
-      "pays": "",
-      "contrat": "Contrat temporaire",
-      "discipline": "Professeur d’anglais F/H",
-      "date": "01/12/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4716611-professeur-danglais-remplacant-sur-missions-ponctuelles-serrekunda"
     },
     {
       "id": 4716253,
@@ -994,40 +1346,40 @@
     },
     {
       "id": 4710029,
-      "titre": "PROFESSEUR / PROFESSEURE D’HISTOIRE-GÉOGRAPHIE",
+      "titre": "Professeur d'Histoire-géographie F/H -",
       "etab": "",
       "ville": "Αγλαντζιά",
       "pays": "",
       "contrat": "Contrat permanent",
       "discipline": "Professeur d'histoire géographie F/H",
       "date": "26/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4710029-professeur-professeure-d-histoire-geographie-2121-%CE%B1%CE%B3%CE%BB%CE%B1%CE%BD%CF%84%CE%B6%CE%B9%CE%B1"
+      "url": "https://talents.aefe.fr/fr/annonce/4710029-professeur-dhistoire-geographie-fh-2121-%CE%B1%CE%B3%CE%BB%CE%B1%CE%BD%CF%84%CE%B6%CE%B9%CE%B1"
     },
     {
       "id": 4710023,
-      "titre": "PROFESSEUR / PROFESSEURE DE PHYSIQUE-CHIMIE",
+      "titre": "Professeur de Physique-Chimie F/H - NICOSIE - CHYPRE",
       "etab": "",
       "ville": "Αγλαντζιά",
-      "pays": "",
+      "pays": "Chypre",
       "contrat": "Contrat permanent",
       "discipline": "Professeur de physique chimie F/H",
       "date": "26/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4710023-professeur-professeure-de-physique-chimie-2121-%CE%B1%CE%B3%CE%BB%CE%B1%CE%BD%CF%84%CE%B6%CE%B9%CE%B1"
+      "url": "https://talents.aefe.fr/fr/annonce/4710023-professeur-de-physique-chimie-fh-nicosie-chypre-2121-%CE%B1%CE%B3%CE%BB%CE%B1%CE%BD%CF%84%CE%B6%CE%B9%CE%B1"
     },
     {
       "id": 4709429,
-      "titre": "Technicien de laboratoire",
+      "titre": "Technicien de laboratoire F/H - ABIDJAN - COTE D'IVOIRE",
       "etab": "",
       "ville": "Abidjan",
-      "pays": "",
+      "pays": "Côte d'Ivoire",
       "contrat": "Contrat temporaire",
       "discipline": "Aide de laboratoire F/H",
       "date": "25/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4709429-technicien-de-laboratoire-bp-157-abidjan"
+      "url": "https://talents.aefe.fr/fr/annonce/4709429-technicien-de-laboratoire-fh-abidjan-cote-divoire-bp-157-abidjan"
     },
     {
       "id": 4709401,
-      "titre": "Professeur d’anglais au secondaire (F/H) – OTTAWA, CANADA",
+      "titre": "Professeur d’anglais au secondaire (F/H) – OTTAWA - CANADA",
       "etab": "",
       "ville": "Ottawa",
       "pays": "Canada",
@@ -1038,25 +1390,25 @@
     },
     {
       "id": 4709239,
-      "titre": "PROVISEUR(E) ADJOINT(E)-ETABLISSEMENT LIBERTE BAMAKO- A COMPTER DE JANVIER 2027",
+      "titre": "Proviseur adjoint F/H - à compter de janvier 2027 - BAMAKO - MALI",
       "etab": "",
       "ville": "Bamako",
-      "pays": "",
+      "pays": "Mali",
       "contrat": "CDD terme fixe",
       "discipline": "Proviseur adjoint F/H",
       "date": "25/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4709239-proviseure-adjointe-etablissement-liberte-bamako-a-compter-de-janvier-2027-bamako"
+      "url": "https://talents.aefe.fr/fr/annonce/4709239-proviseur-adjoint-fh-a-compter-de-janvier-2027-bamako-mali-bamako"
     },
     {
       "id": 4708973,
-      "titre": "Professeur du Second Degré - Mathématiques F/H",
+      "titre": "Professeur du Second Degré de Mathématiques F/H - ZAKIA - MEXIQUE",
       "etab": "",
       "ville": "Zakia",
-      "pays": "",
+      "pays": "Mexique",
       "contrat": "Contrat permanent",
       "discipline": "Professeur de mathématiques F/H",
       "date": "25/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4708973-professeur-du-second-degre-mathematiques-fh-76269-zakia"
+      "url": "https://talents.aefe.fr/fr/annonce/4708973-professeur-du-second-degre-de-mathematiques-fh-zakia-mexique-76269-zakia"
     },
     {
       "id": 4708729,
@@ -1071,7 +1423,7 @@
     },
     {
       "id": 4708401,
-      "titre": "Professeur de Lettres Remplaçant F/H - Lycée PMF - Tunis - Tunisie",
+      "titre": "Professeur de Lettres remplaçant F/H - Lycée PMF - TUNIS - TUNISIE",
       "etab": "",
       "ville": "Tunis",
       "pays": "Tunisie",
@@ -1082,14 +1434,14 @@
     },
     {
       "id": 4707957,
-      "titre": "Professeur de collège en mathématiques - sciences - technologie",
+      "titre": "Professeur de collège en mathématiques-sciences-technologie F/H - TAIWAN",
       "etab": "",
       "ville": "Taipei City",
-      "pays": "",
+      "pays": "Taiwan",
       "contrat": "Contrat permanent",
       "discipline": "Professeur de mathématiques F/H",
       "date": "25/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4707957-professeur-de-college-en-mathematiques-sciences-technologie-taipei-city"
+      "url": "https://talents.aefe.fr/fr/annonce/4707957-professeur-de-college-en-mathematiques-sciences-technologie-fh-taiwan-taipei-city"
     },
     {
       "id": 4707593,
@@ -1181,14 +1533,14 @@
     },
     {
       "id": 4706837,
-      "titre": "Profeseur des écoles spécialisé / Responsable du Pôle accompagnement F/H -MAROC",
+      "titre": "Profeseur des écoles spécialisé/Responsable du Pôle accompagnement F/H - MAROC",
       "etab": "",
       "ville": "Casablanca",
       "pays": "Maroc",
       "contrat": "Contrat permanent",
       "discipline": "Professeur des écoles F/H",
       "date": "24/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4706837-profeseur-des-ecoles-specialise-responsable-du-pole-accompagnement-fh-maroc-20250-casablanca"
+      "url": "https://talents.aefe.fr/fr/annonce/4706837-profeseur-des-ecoles-specialiseresponsable-du-pole-accompagnement-fh-maroc-20250-casablanca"
     },
     {
       "id": 4706763,
@@ -1387,17 +1739,6 @@
       "discipline": "Secrétaire / assistant F/H",
       "date": "23/11/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4705755-assistant-de-direction-ecole-primaire-fh-abidjan-cote-divoire-bp-157-abidjan"
-    },
-    {
-      "id": 4704793,
-      "titre": "Assistant d'éducation - F/H - KINSHASA - RDC",
-      "etab": "",
-      "ville": "Kinshasa",
-      "pays": "",
-      "contrat": "Contrat temporaire",
-      "discipline": "Assistant d'éducation F/H",
-      "date": "23/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4704793-assistant-deducation-fh-kinshasa-rdc-kinshasa"
     },
     {
       "id": 4704311,
@@ -2256,17 +2597,6 @@
       "discipline": "Professeur des écoles F/H",
       "date": "06/11/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4682737-professeur-des-ecoles-fh-envigado-colombie-055427-envigado"
-    },
-    {
-      "id": 4682617,
-      "titre": "Enseignants qualifiés F/H - 1er degré - CDD Temps plein - LONDRES - ROYAUME-UNI",
-      "etab": "",
-      "ville": "England",
-      "pays": "Royaume-Uni",
-      "contrat": "CDD terme fixe",
-      "discipline": "Professeur des écoles F/H",
-      "date": "06/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4682617-enseignants-qualifies-fh-1er-degre-cdd-temps-plein-londres-royaume-uni-greater-london"
     },
     {
       "id": 4682215,
@@ -3149,17 +3479,6 @@
       "url": "https://talents.aefe.fr/fr/annonce/4632587-professeur-de-mathematiques-fh-tunis-tunisie-2037-tunis"
     },
     {
-      "id": 4631311,
-      "titre": "Professeur documentaliste - F/H - TUNIS - TUNISIE",
-      "etab": "",
-      "ville": "Tunis",
-      "pays": "Tunisie",
-      "contrat": "Contrat permanent",
-      "discipline": "Professeur documentaliste F/H",
-      "date": "05/10/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4631311-professeur-documentaliste-fh-tunis-tunisie-2037-tunis"
-    },
-    {
       "id": 4630975,
       "titre": "Professeur des écoles - F/H - TUNIS - TUNISIE",
       "etab": "",
@@ -3180,17 +3499,6 @@
       "discipline": "Secrétaire / assistant F/H",
       "date": "30/11/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4630041-assistant-de-gestion-budgetaire-irf-zeco-a-mi-temps-fh-munich-allemagne-81373-munchen"
-    },
-    {
-      "id": 4629973,
-      "titre": "Professeur des écoles F/H - BISSAU - GUINEEE BISSAU",
-      "etab": "",
-      "ville": "Bissau",
-      "pays": "Guinée",
-      "contrat": "CDD sans terme fixe",
-      "discipline": "Professeur des écoles F/H",
-      "date": "04/10/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4629973-professeur-des-ecoles-fh-bissau-guineee-bissau-bissau"
     },
     {
       "id": 4623465,
@@ -3259,6 +3567,17 @@
       "url": "https://talents.aefe.fr/fr/annonce/4460811-professeur-dh-g-emc-ses-fh-krong-siem-reap-cambodge-krong-siem-reap"
     },
     {
+      "id": 4434919,
+      "titre": "Professeur du Second Degré - Mathématiques/SNT - F/H - TIRANA - ALBANIE",
+      "etab": "",
+      "ville": "Lundër 1",
+      "pays": "Albanie",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur de mathématiques F/H",
+      "date": "04/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4434919-professeur-du-second-degre-mathematiquessnt-fh-tirana-albanie-lunder-1"
+    },
+    {
       "id": 4396003,
       "titre": "Professeur Documentaliste - F/H - RIO DE JANEIRO - BRESIL",
       "etab": "",
@@ -3312,17 +3631,6 @@
       "discipline": "Professeur de sciences de la vie et de la terre F/H",
       "date": "25/11/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4140109-professeur-de-svt-fh-lycee-balzac-le-caire-egypte-cairo"
-    },
-    {
-      "id": 4102357,
-      "titre": "Professeur des écoles - F/H - LE CAIRE - EGYPTE",
-      "etab": "",
-      "ville": "Cairo",
-      "pays": "Égypte",
-      "contrat": "Contrat temporaire",
-      "discipline": "Professeur des écoles F/H",
-      "date": "29/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4102357-professeur-des-ecoles-fh-le-caire-egypte-cairo"
     },
     {
       "id": 4083445,
