@@ -1,7 +1,29 @@
 {
-  "updated": "2026-12-04 14:03",
-  "total": 338,
+  "updated": "2026-12-04 23:42",
+  "total": 340,
   "offers": [
+    {
+      "id": 4723815,
+      "titre": "Assistant d'Éducation - F/H - ASUNCION - PARAGUAY",
+      "etab": "",
+      "ville": "Asuncion",
+      "pays": "Paraguay",
+      "contrat": "Contrat permanent",
+      "discipline": "Assistant d'éducation F/H",
+      "date": "04/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4723815-assistant-deducation-fh-asuncion-paraguay-asuncion"
+    },
+    {
+      "id": 4723603,
+      "titre": "Professeur(e) d'Histoire-Géographie – Collège (6e, 5e, 4e)",
+      "etab": "",
+      "ville": "Austin",
+      "pays": "",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur d'histoire géographie F/H",
+      "date": "04/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4723603-professeure-dhistoire-geographie-college-6e-5e-4e-78727-austin"
+    },
     {
       "id": 4722553,
       "titre": "Professeur de la langue ARABE (H/F) 2026/2027 au lycée Descartes -Rabat-Maroc",
@@ -1071,168 +1093,168 @@
     },
     {
       "id": 4710425,
-      "titre": "Conseiller principal / Conseillère principale d’éducation (CPE)",
+      "titre": "Conseiller principal d’éducation F/H - NICOSIE - CHYPRE",
       "etab": "",
       "ville": "Αγλαντζιά",
-      "pays": "",
+      "pays": "Chypre",
       "contrat": "Contrat permanent",
       "discipline": "Conseiller principal d'éducation F/H",
       "date": "26/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4710425-conseiller-principal-conseillere-principale-d-education-cpe-2121-%CE%B1%CE%B3%CE%BB%CE%B1%CE%BD%CF%84%CE%B6%CE%B9%CE%B1"
+      "url": "https://talents.aefe.fr/fr/annonce/4710425-conseiller-principal-d-education-fh-nicosie-chypre-2121-%CE%B1%CE%B3%CE%BB%CE%B1%CE%BD%CF%84%CE%B6%CE%B9%CE%B1"
     },
     {
       "id": 4710423,
-      "titre": "Professeur d'Allemand",
+      "titre": "Professeur d'Allemand F/H - DUBAI - EMIRATS ARABES UNIS",
       "etab": "",
       "ville": "Dubai",
-      "pays": "",
+      "pays": "Émirats Arabes Unis",
       "contrat": "Contrat permanent",
       "discipline": "Professeur d’allemand F/H",
       "date": "26/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4710423-professeur-dallemand-dubai"
+      "url": "https://talents.aefe.fr/fr/annonce/4710423-professeur-dallemand-fh-dubai-emirats-arabes-unis-dubai"
     },
     {
       "id": 4710419,
-      "titre": "Professeur d'Anglais",
+      "titre": "Professeur d'Anglais F/H - DUBAI - EMIRATS ARABES UNIS",
       "etab": "",
       "ville": "Dubai",
-      "pays": "",
+      "pays": "Émirats Arabes Unis",
       "contrat": "Contrat permanent",
       "discipline": "Professeur d’anglais F/H",
       "date": "26/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4710419-professeur-danglais-dubai"
+      "url": "https://talents.aefe.fr/fr/annonce/4710419-professeur-danglais-fh-dubai-emirats-arabes-unis-dubai"
     },
     {
       "id": 4710415,
-      "titre": "Professeur d'Arabe",
+      "titre": "Professeur d'Arabe F/H - DUBAI - EMIRATS ARABES UNIS",
       "etab": "",
       "ville": "Dubai",
-      "pays": "",
+      "pays": "Émirats Arabes Unis",
       "contrat": "Contrat permanent",
       "discipline": "Professeur d’arabe F/H",
       "date": "26/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4710415-professeur-darabe-dubai"
+      "url": "https://talents.aefe.fr/fr/annonce/4710415-professeur-darabe-fh-dubai-emirats-arabes-unis-dubai"
     },
     {
       "id": 4710413,
-      "titre": "Professeur d'éducation musicale",
+      "titre": "Professeur d'éducation musicale F/H - DUBAI - EMIRATS ARABES UNIS",
       "etab": "",
       "ville": "Dubai",
-      "pays": "",
+      "pays": "Émirats Arabes Unis",
       "contrat": "Contrat permanent",
       "discipline": "Professeur d'éducation musicale F/H",
       "date": "26/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4710413-professeur-deducation-musicale-dubai"
+      "url": "https://talents.aefe.fr/fr/annonce/4710413-professeur-deducation-musicale-fh-dubai-emirats-arabes-unis-dubai"
     },
     {
       "id": 4710411,
-      "titre": "Professeur d'espagnol",
+      "titre": "Professeur d'espagnol F/H - DUBAI - EMIRATS ARABES UNIS",
       "etab": "",
       "ville": "Dubai",
-      "pays": "",
+      "pays": "Émirats Arabes Unis",
       "contrat": "Contrat permanent",
       "discipline": "Professeur d’espagnol F/H",
       "date": "26/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4710411-professeur-despagnol-dubai"
+      "url": "https://talents.aefe.fr/fr/annonce/4710411-professeur-despagnol-fh-dubai-emirats-arabes-unis-dubai"
     },
     {
       "id": 4710399,
-      "titre": "Enseignant(e) en FLESCO",
+      "titre": "Enseignant en FLESCO F/H - DUBAI - EMIRATS ARABES UNIS",
       "etab": "",
       "ville": "Dubai",
-      "pays": "",
+      "pays": "Émirats Arabes Unis",
       "contrat": "Contrat permanent",
       "discipline": "Professeur des écoles F/H",
       "date": "26/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4710399-enseignante-en-flesco-dubai"
+      "url": "https://talents.aefe.fr/fr/annonce/4710399-enseignant-en-flesco-fh-dubai-emirats-arabes-unis-dubai"
     },
     {
       "id": 4710395,
-      "titre": "Professeur du Second Degré - Lettres Modernes F/H",
+      "titre": "Professeur du Second Degré de Lettres Modernes F/H - DUBAI - EMIRATS ARABES UNIS",
       "etab": "",
       "ville": "Dubai",
-      "pays": "",
+      "pays": "Émirats Arabes Unis",
       "contrat": "Contrat permanent",
       "discipline": "professeur de lettres modernes F/H",
       "date": "26/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4710395-professeur-du-second-degre-lettres-modernes-fh-dubai"
+      "url": "https://talents.aefe.fr/fr/annonce/4710395-professeur-du-second-degre-de-lettres-modernes-fh-dubai-emirats-arabes-unis-dubai"
     },
     {
       "id": 4710393,
-      "titre": "Professeur du Second Degré - Mathématiques F/H",
+      "titre": "Professeur du Second Degré - Mathématiques F/H - DUBAI - EMIRATS ARABES UNIS",
       "etab": "",
       "ville": "Dubai",
-      "pays": "",
+      "pays": "Émirats Arabes Unis",
       "contrat": "Contrat permanent",
       "discipline": "Professeur de mathématiques F/H",
       "date": "26/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4710393-professeur-du-second-degre-mathematiques-fh-dubai"
+      "url": "https://talents.aefe.fr/fr/annonce/4710393-professeur-du-second-degre-mathematiques-fh-dubai-emirats-arabes-unis-dubai"
     },
     {
       "id": 4710389,
-      "titre": "Professeur du Second Degré - Philosophie F/H",
+      "titre": "Professeur du Second Degré - Philosophie F/H - DUBAI - EMIRATS ARABES UNIS",
       "etab": "",
       "ville": "Dubai",
-      "pays": "",
+      "pays": "Émirats Arabes Unis",
       "contrat": "Contrat permanent",
       "discipline": "Professeur de philosophie F/H",
       "date": "26/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4710389-professeur-du-second-degre-philosophie-fh-dubai"
+      "url": "https://talents.aefe.fr/fr/annonce/4710389-professeur-du-second-degre-philosophie-fh-dubai-emirats-arabes-unis-dubai"
     },
     {
       "id": 4710385,
-      "titre": "Professeur des écoles F/H",
+      "titre": "Professeur des écoles F/H - DUBAI - EMIRATS ARABES UNIS",
       "etab": "",
       "ville": "Dubai",
-      "pays": "",
+      "pays": "Émirats Arabes Unis",
       "contrat": "Contrat temporaire",
       "discipline": "Professeur des écoles F/H",
       "date": "26/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4710385-professeur-des-ecoles-fh-dubai"
+      "url": "https://talents.aefe.fr/fr/annonce/4710385-professeur-des-ecoles-fh-dubai-emirats-arabes-unis-dubai"
     },
     {
       "id": 4710381,
-      "titre": "Professeur du Second Degré - Sciences de la Vie et de la Terre F/H",
+      "titre": "Professeur du Second Degré Sciences de la Vie et de la Terre F/H - DUBAI - EAU",
       "etab": "",
       "ville": "Dubai",
-      "pays": "",
+      "pays": "Émirats Arabes Unis",
       "contrat": "Contrat permanent",
       "discipline": "Professeur de sciences de la vie et de la terre F/H",
       "date": "26/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4710381-professeur-du-second-degre-sciences-de-la-vie-et-de-la-terre-fh-dubai"
+      "url": "https://talents.aefe.fr/fr/annonce/4710381-professeur-du-second-degre-sciences-de-la-vie-et-de-la-terre-fh-dubai-eau-dubai"
     },
     {
       "id": 4710371,
-      "titre": "Personnel Ressources Information & Orientation (PRIO)",
+      "titre": "Personnel Ressources Information & Orientation F/H - DUBAI - EMIRATS ARABES UNIS",
       "etab": "",
       "ville": "Dubai",
-      "pays": "",
+      "pays": "Émirats Arabes Unis",
       "contrat": "Contrat permanent",
       "discipline": "Responsable pédagogique",
       "date": "26/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4710371-personnel-ressources-information-orientation-prio-dubai"
+      "url": "https://talents.aefe.fr/fr/annonce/4710371-personnel-ressources-information-orientation-fh-dubai-emirats-arabes-unis-dubai"
     },
     {
       "id": 4710363,
-      "titre": "Proviseur(e) adjoint(e) / Directeur-Directrice du secondaire",
+      "titre": "Proviseur adjoint / Directeur du secondaire F/H - DUBAI - EMIRATS ARABES UNIS",
       "etab": "",
       "ville": "Dubai",
-      "pays": "",
+      "pays": "Émirats Arabes Unis",
       "contrat": "Contrat permanent",
       "discipline": "Proviseur adjoint F/H",
       "date": "26/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4710363-proviseure-adjointe-directeur-directrice-du-secondaire-dubai"
+      "url": "https://talents.aefe.fr/fr/annonce/4710363-proviseur-adjoint-directeur-du-secondaire-fh-dubai-emirats-arabes-unis-dubai"
     },
     {
       "id": 4710355,
-      "titre": "Responsable Pôle Inclusion",
+      "titre": "Responsable Pôle Inclusion F/H - DUBAI - EMIRATS ARABES UNIS",
       "etab": "",
       "ville": "Dubai",
-      "pays": "",
+      "pays": "Émirats Arabes Unis",
       "contrat": "Contrat permanent",
       "discipline": "Responsable pédagogique",
       "date": "26/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4710355-responsable-pole-inclusion-dubai"
+      "url": "https://talents.aefe.fr/fr/annonce/4710355-responsable-pole-inclusion-fh-dubai-emirats-arabes-unis-dubai"
     },
     {
       "id": 4710313,
@@ -1247,18 +1269,18 @@
     },
     {
       "id": 4710309,
-      "titre": "PROFESSEUR DES ECOLES pour le GSRD de Tunis",
+      "titre": "Professeur des écoles F/H - TUNIS - TUNISIE",
       "etab": "",
       "ville": "Tunis",
-      "pays": "",
+      "pays": "Tunisie",
       "contrat": "Contrat temporaire",
       "discipline": "Professeur des écoles F/H",
       "date": "26/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4710309-professeur-des-ecoles-pour-le-gsrd-de-tunis-2037-tunis"
+      "url": "https://talents.aefe.fr/fr/annonce/4710309-professeur-des-ecoles-fh-tunis-tunisie-2037-tunis"
     },
     {
       "id": 4710301,
-      "titre": "PROFESSEUR DE PHYSIQUE-CHIMIE - F/H - TUNIS - TUNISIE",
+      "titre": "Professeur de Physique-Chimie - F/H - TUNIS - TUNISIE",
       "etab": "",
       "ville": "Tunis",
       "pays": "Tunisie",
@@ -1280,25 +1302,25 @@
     },
     {
       "id": 4710265,
-      "titre": "PROFESSEUR D'HISTOIRE ET GEOGRAPHIE - F/H - TUNIS - TUNISIE",
+      "titre": "Professeur d'HIstoire-Géographie - F/H - TUNIS - TUNISIE",
       "etab": "",
       "ville": "Tunis",
       "pays": "Tunisie",
       "contrat": "Contrat temporaire",
       "discipline": "Professeur d'histoire géographie F/H",
       "date": "26/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4710265-professeur-dhistoire-et-geographie-fh-tunis-tunisie-1053-tunis"
+      "url": "https://talents.aefe.fr/fr/annonce/4710265-professeur-dhistoire-geographie-fh-tunis-tunisie-1053-tunis"
     },
     {
       "id": 4710253,
-      "titre": "Professeur du Second Degré - Technologie/SNT - F/H - TUNIS - TUNISIE",
+      "titre": "Professeur du Second Degré de Technologie/SNT - F/H - TUNIS - TUNISIE",
       "etab": "",
       "ville": "Tunis",
       "pays": "Tunisie",
       "contrat": "Contrat temporaire",
       "discipline": "Professeur de technologie F/H",
       "date": "26/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4710253-professeur-du-second-degre-technologiesnt-fh-tunis-tunisie-1053-tunis"
+      "url": "https://talents.aefe.fr/fr/annonce/4710253-professeur-du-second-degre-de-technologiesnt-fh-tunis-tunisie-1053-tunis"
     },
     {
       "id": 4710247,
@@ -1313,47 +1335,47 @@
     },
     {
       "id": 4710185,
-      "titre": "Responsable Marketing & Communication",
+      "titre": "Responsable Marketing & Communication F/H - NICOSIE - CHYPRE",
       "etab": "",
       "ville": "Αγλαντζιά",
-      "pays": "",
+      "pays": "Chypre",
       "contrat": "Contrat permanent",
       "discipline": "Chargé de communication F/H",
       "date": "26/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4710185-responsable-marketing-communication-2121-%CE%B1%CE%B3%CE%BB%CE%B1%CE%BD%CF%84%CE%B6%CE%B9%CE%B1"
+      "url": "https://talents.aefe.fr/fr/annonce/4710185-responsable-marketing-communication-fh-nicosie-chypre-2121-%CE%B1%CE%B3%CE%BB%CE%B1%CE%BD%CF%84%CE%B6%CE%B9%CE%B1"
     },
     {
       "id": 4710127,
-      "titre": "Agent spécialisé des écoles maternelles - ASEM - Limassol",
+      "titre": "Agent spécialisé des écoles maternelles ASEM F/H - AGLANTSIA - CHYPRE",
       "etab": "",
       "ville": "Αγλαντζιά",
-      "pays": "",
+      "pays": "Chypre",
       "contrat": "Contrat permanent",
       "discipline": "Assistant d'éducation F/H",
       "date": "26/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4710127-agent-specialise-des-ecoles-maternelles-asem-limassol-2121-%CE%B1%CE%B3%CE%BB%CE%B1%CE%BD%CF%84%CE%B6%CE%B9%CE%B1"
+      "url": "https://talents.aefe.fr/fr/annonce/4710127-agent-specialise-des-ecoles-maternelles-asem-fh-aglantsia-chypre-2121-%CE%B1%CE%B3%CE%BB%CE%B1%CE%BD%CF%84%CE%B6%CE%B9%CE%B1"
     },
     {
       "id": 4710087,
-      "titre": "PROFESSEUR(E) DES ÉCOLES",
+      "titre": "Professeur des écoles F/H - NICOSIE - CHYPRE",
       "etab": "",
       "ville": "Limassol",
-      "pays": "",
+      "pays": "Chypre",
       "contrat": "Contrat permanent",
       "discipline": "Professeur des écoles F/H",
       "date": "26/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4710087-professeure-des-ecoles-limassol"
+      "url": "https://talents.aefe.fr/fr/annonce/4710087-professeur-des-ecoles-fh-nicosie-chypre-limassol"
     },
     {
       "id": 4710029,
-      "titre": "Professeur d'Histoire-géographie F/H -",
+      "titre": "Professeur d'Histoire-géographie F/H - NICOSIE - CHYPRE",
       "etab": "",
       "ville": "Αγλαντζιά",
-      "pays": "",
+      "pays": "Chypre",
       "contrat": "Contrat permanent",
       "discipline": "Professeur d'histoire géographie F/H",
       "date": "26/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4710029-professeur-dhistoire-geographie-fh-2121-%CE%B1%CE%B3%CE%BB%CE%B1%CE%BD%CF%84%CE%B6%CE%B9%CE%B1"
+      "url": "https://talents.aefe.fr/fr/annonce/4710029-professeur-dhistoire-geographie-fh-nicosie-chypre-2121-%CE%B1%CE%B3%CE%BB%CE%B1%CE%BD%CF%84%CE%B6%CE%B9%CE%B1"
     },
     {
       "id": 4710023,
@@ -1937,17 +1959,6 @@
       "discipline": "Professeur des écoles F/H",
       "date": "19/11/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4700441-primary-english-teacher-enseignant-anglais-primaire-fh-amsterdam-pays-bas-1077-me-amsterdam"
-    },
-    {
-      "id": 4700193,
-      "titre": "Secrétaire école primaire et responsable périscolaire F/H - BAMAKO - MALI",
-      "etab": "",
-      "ville": "Bamako",
-      "pays": "Mali",
-      "contrat": "CDD terme fixe",
-      "discipline": "Secrétaire / assistant F/H",
-      "date": "19/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4700193-secretaire-ecole-primaire-et-responsable-periscolaire-fh-bamako-mali-bamako"
     },
     {
       "id": 4698705,
@@ -3543,6 +3554,17 @@
       "discipline": "Professeur des écoles F/H",
       "date": "09/11/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4584639-referent-du-pole-ebep-fh-lycee-guebre-mariam-addis-abeba-ethiopie-addis-abeba"
+    },
+    {
+      "id": 4526903,
+      "titre": "Professeur de Sciences Numériques et Technologie F/H - TEGUCIGALPA - HONDURAS",
+      "etab": "",
+      "ville": "Tegucigalpa",
+      "pays": "Honduras",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur de Sciences Numériques et Technologie F/H",
+      "date": "04/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4526903-professeur-de-sciences-numeriques-et-technologie-fh-tegucigalpa-honduras-tegucigalpa"
     },
     {
       "id": 4515063,
