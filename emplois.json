@@ -1,7 +1,95 @@
 {
-  "updated": "2026-12-06 23:05",
-  "total": 333,
+  "updated": "2026-12-07 16:40",
+  "total": 339,
   "offers": [
+    {
+      "id": 4725969,
+      "titre": "Candidatures spontanées – Enseignant(e)s tous niveaux (Maternelle à Terminale) e",
+      "etab": "",
+      "ville": "Calgary",
+      "pays": "Émirats Arabes Unis",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur des écoles F/H",
+      "date": "07/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4725969-candidatures-spontanees-enseignantes-tous-niveaux-maternelle-a-terminale-e-t2t-6g2-calgary"
+    },
+    {
+      "id": 4725565,
+      "titre": "Assistant de gestion budgétaire - IRF ZECO à mi-temps - F/H - MUNICH - ALLEMAGNE",
+      "etab": "",
+      "ville": "München",
+      "pays": "Allemagne",
+      "contrat": "Contrat temporaire",
+      "discipline": "Secrétaire / assistant F/H",
+      "date": "07/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4725565-assistant-de-gestion-budgetaire-irf-zeco-a-mi-temps-fh-munich-allemagne-81373-munchen"
+    },
+    {
+      "id": 4725087,
+      "titre": "Professeur de lycée - Sciences physiques F/H - MOKA - ILE MAURICE",
+      "etab": "",
+      "ville": "Moka",
+      "pays": "Île Maurice",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur de physique chimie F/H",
+      "date": "07/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4725087-professeur-de-lycee-sciences-physiques-fh-moka-ile-maurice-moka"
+    },
+    {
+      "id": 4724247,
+      "titre": "Professeur(e) d'anglais - BCIS Phuket, Thaïlande",
+      "etab": "",
+      "ville": "Chalong",
+      "pays": "Thaïlande",
+      "contrat": "CDD terme fixe",
+      "discipline": "Professeur d’anglais F/H",
+      "date": "07/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4724247-professeure-danglais-bcis-phuket-thailande-83130-chalong"
+    },
+    {
+      "id": 4724243,
+      "titre": "Proviseur(e) - BCIS Phuket, Thaïlande",
+      "etab": "",
+      "ville": "Chalong",
+      "pays": "Thaïlande",
+      "contrat": "CDD terme fixe",
+      "discipline": "Proviseur F/H",
+      "date": "07/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4724243-proviseure-bcis-phuket-thailande-83130-chalong"
+    },
+    {
+      "id": 4724241,
+      "titre": "Professeur(e) d'histoire géographie [Susceptible d'être vacant] - BCIS Phuket",
+      "etab": "",
+      "ville": "Chalong",
+      "pays": "",
+      "contrat": "CDD terme fixe",
+      "discipline": "Professeur d'histoire géographie F/H",
+      "date": "07/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4724241-professeure-dhistoire-geographie-susceptible-detre-vacant-bcis-phuket-83130-chalong"
+    },
+    {
+      "id": 4724239,
+      "titre": "Professeur(e) de physique-chimie - BCIS Phuket, Thaïlande",
+      "etab": "",
+      "ville": "Chalong",
+      "pays": "Thaïlande",
+      "contrat": "CDD terme fixe",
+      "discipline": "Professeur de physique chimie F/H",
+      "date": "07/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4724239-professeure-de-physique-chimie-bcis-phuket-thailande-83130-chalong"
+    },
+    {
+      "id": 4724237,
+      "titre": "Professeur des écoles F/H - BCIS Phuket, Thaïlande",
+      "etab": "",
+      "ville": "Chalong",
+      "pays": "Thaïlande",
+      "contrat": "CDD terme fixe",
+      "discipline": "Professeur des écoles F/H",
+      "date": "07/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4724237-professeur-des-ecoles-fh-bcis-phuket-thailande-83130-chalong"
+    },
     {
       "id": 4723815,
       "titre": "Assistant d'Éducation - F/H - ASUNCION - PARAGUAY",
@@ -862,25 +950,25 @@
     },
     {
       "id": 4714187,
-      "titre": "Professeur du Second Degré - Anglais - Stagiaire",
+      "titre": "Professeur du Second Degré d'Anglais F/H - Stagiaire - KINSHASA - RDC",
       "etab": "",
       "ville": "Kinshasa",
       "pays": "",
       "contrat": "Contrat temporaire",
       "discipline": "Professeur du second degré F/H",
       "date": "30/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4714187-professeur-du-second-degre-anglais-stagiaire-kinshasa"
+      "url": "https://talents.aefe.fr/fr/annonce/4714187-professeur-du-second-degre-danglais-fh-stagiaire-kinshasa-rdc-kinshasa"
     },
     {
       "id": 4714171,
-      "titre": "Enseignante maternelle",
+      "titre": "Enseignant maternelle F/H - ABIDJAN - COTE D'IVOIRE",
       "etab": "",
       "ville": "Abidjan",
-      "pays": "",
+      "pays": "Côte d'Ivoire",
       "contrat": "CDD terme fixe",
       "discipline": "Professeur des écoles F/H",
       "date": "30/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4714171-enseignante-maternelle-abidjan"
+      "url": "https://talents.aefe.fr/fr/annonce/4714171-enseignant-maternelle-fh-abidjan-cote-divoire-abidjan"
     },
     {
       "id": 4713261,
@@ -906,18 +994,18 @@
     },
     {
       "id": 4712984,
-      "titre": "Professeur du Second Degré - Mathématiques F/H",
+      "titre": "Professeur du Second Degré de Mathématiques F/H - TIABAYA - PEROU",
       "etab": "",
       "ville": "Tiabaya",
-      "pays": "",
+      "pays": "Pérou",
       "contrat": "Contrat temporaire",
       "discipline": "Professeur de mathématiques F/H",
       "date": "29/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4712984-professeur-du-second-degre-mathematiques-fh-tiabaya"
+      "url": "https://talents.aefe.fr/fr/annonce/4712984-professeur-du-second-degre-de-mathematiques-fh-tiabaya-perou-tiabaya"
     },
     {
       "id": 4712938,
-      "titre": "Professeur d'EPS- F/H - CASABLANCA - MAROC",
+      "titre": "Professeur d'EPS - F/H - CASABLANCA - MAROC",
       "etab": "",
       "ville": "Casablanca",
       "pays": "Maroc",
@@ -928,7 +1016,7 @@
     },
     {
       "id": 4712934,
-      "titre": "Professeur de technologie- F/H - CASABLANCA - MAROC",
+      "titre": "Professeur de technologie - F/H - CASABLANCA - MAROC",
       "etab": "",
       "ville": "Casablanca",
       "pays": "Maroc",
@@ -939,7 +1027,7 @@
     },
     {
       "id": 4712932,
-      "titre": "Professeur d'histoire et géographie - F/H - CASABLANCA - MAROC",
+      "titre": "Professeur d'Histoire et géographie - F/H - CASABLANCA - MAROC",
       "etab": "",
       "ville": "Casablanca",
       "pays": "Maroc",
@@ -961,7 +1049,7 @@
     },
     {
       "id": 4712924,
-      "titre": "PROFESSEUR DE LETTRES - F/H - LYCEE LEON L'AFRICAIN - RABAT - MAROC",
+      "titre": "Professeur de Lettres - F/H - Lycée Léon l'Africain - RABAT - MAROC",
       "etab": "",
       "ville": "Rabat",
       "pays": "Maroc",
@@ -972,29 +1060,29 @@
     },
     {
       "id": 4712922,
-      "titre": "PROFESSEUR(E) D'ANGLAIS POUR LE LYCEE LEON L'AFRICAIN DE RABAT-MAROC",
+      "titre": "Professeur d'anglais F/H - Lycée Léon l'Africain - RABAT - MAROC",
       "etab": "",
       "ville": "Rabat",
       "pays": "Maroc",
       "contrat": "Contrat permanent",
       "discipline": "Professeur d’anglais F/H",
       "date": "29/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4712922-professeure-danglais-pour-le-lycee-leon-lafricain-de-rabat-maroc-rabat"
+      "url": "https://talents.aefe.fr/fr/annonce/4712922-professeur-danglais-fh-lycee-leon-lafricain-rabat-maroc-rabat"
     },
     {
       "id": 4712918,
-      "titre": "PROFESSEUR DE MATHS POUR LE LYCEE LEON L'AFRICAIN - F/H - RABAT - MAROC",
+      "titre": "Professeur de Mathématiques F/H - Lycée Léon l'Africain - RABAT - MAROC",
       "etab": "",
       "ville": "Rabat",
       "pays": "Maroc",
       "contrat": "Contrat permanent",
       "discipline": "Professeur de mathématiques F/H",
       "date": "29/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4712918-professeur-de-maths-pour-le-lycee-leon-lafricain-fh-rabat-maroc-rabat"
+      "url": "https://talents.aefe.fr/fr/annonce/4712918-professeur-de-mathematiques-fh-lycee-leon-lafricain-rabat-maroc-rabat"
     },
     {
       "id": 4712692,
-      "titre": "Professeur des écoles F/H - VIÑA DEL MAR (CHILI)",
+      "titre": "Professeur des écoles F/H - VIÑA DEL MAR - CHILI",
       "etab": "",
       "ville": "Viña del Mar",
       "pays": "Chili",
@@ -1005,51 +1093,51 @@
     },
     {
       "id": 4712690,
-      "titre": "Professeur du Second Degré - Physique Chimie F/H - VIÑA DEL MAR (CHILI)",
+      "titre": "Professeur du Second Degré de Physique Chimie F/H - VIÑA DEL MAR - CHILI",
       "etab": "",
       "ville": "Viña del Mar",
       "pays": "Chili",
       "contrat": "Contrat permanent",
       "discipline": "Professeur de physique chimie F/H",
       "date": "28/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4712690-professeur-du-second-degre-physique-chimie-fh-vina-del-mar-chili-vina-del-mar"
+      "url": "https://talents.aefe.fr/fr/annonce/4712690-professeur-du-second-degre-de-physique-chimie-fh-vina-del-mar-chili-vina-del-mar"
     },
     {
       "id": 4711918,
-      "titre": "Gestionnaire administratif et financier H/F- S.E.C - Lycée Descartes-Rabat-Maroc",
+      "titre": "Gestionnaire administratif et financier H/F - RABAT - MAROC",
       "etab": "",
       "ville": "Rabat",
       "pays": "Maroc",
       "contrat": "Contrat temporaire",
       "discipline": "Gestionnaire matériel F/H",
       "date": "27/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4711918-gestionnaire-administratif-et-financier-hf-s-e-c-lycee-descartes-rabat-maroc-rabat"
+      "url": "https://talents.aefe.fr/fr/annonce/4711918-gestionnaire-administratif-et-financier-hf-rabat-maroc-rabat"
     },
     {
       "id": 4711370,
-      "titre": "ASSISTANT(E) DE DIRECTION BILINGUE F/H",
+      "titre": "Assistant de direction bilingue FR-EN F/H - ACCRA - GHANA",
       "etab": "",
       "ville": "Accra",
-      "pays": "",
+      "pays": "Ghana",
       "contrat": "Contrat permanent",
       "discipline": "Secrétaire / assistant F/H",
       "date": "27/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4711370-assistante-de-direction-bilingue-fh-accra"
+      "url": "https://talents.aefe.fr/fr/annonce/4711370-assistant-de-direction-bilingue-fr-en-fh-accra-ghana-accra"
     },
     {
       "id": 4710811,
-      "titre": "Professeur des écoles F/H",
+      "titre": "Professeur des écoles F/H - SEOUL - COREE DU SUD",
       "etab": "",
       "ville": "Seoul",
-      "pays": "",
+      "pays": "Corée du Sud",
       "contrat": "CDD terme fixe",
       "discipline": "Professeur des écoles F/H",
       "date": "27/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4710811-professeur-des-ecoles-fh-seoul"
+      "url": "https://talents.aefe.fr/fr/annonce/4710811-professeur-des-ecoles-fh-seoul-coree-du-sud-seoul"
     },
     {
       "id": 4710769,
-      "titre": "PROFESSEUR DE SCIENCES DE L'INGENIEUR - F/H - TUNIS - TUNISIE",
+      "titre": "Professeur de sciences de l'ingénieur - F/H - TUNIS - TUNISIE",
       "etab": "",
       "ville": "Tunis",
       "pays": "Tunisie",
@@ -1060,7 +1148,7 @@
     },
     {
       "id": 4710761,
-      "titre": "Professeur de philosophie - F/H -TUNIS-TUNISIE",
+      "titre": "Professeur de philosophie - F/H - TUNIS - TUNISIE",
       "etab": "",
       "ville": "Tunis",
       "pays": "Tunisie",
@@ -1464,17 +1552,6 @@
       "discipline": "Professeur des écoles F/H",
       "date": "24/11/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4707593-professeur-des-ecoles-fh-dubai-dubai"
-    },
-    {
-      "id": 4707585,
-      "titre": "URGENT Professeur des écoles vacataire F/H - Remplaçant - RABAT/KENITRA - MAROC",
-      "etab": "",
-      "ville": "Rabat",
-      "pays": "Maroc",
-      "contrat": "Contrat temporaire",
-      "discipline": "Professeur des écoles F/H",
-      "date": "24/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4707585-urgent-professeur-des-ecoles-vacataire-fh-remplacant-rabatkenitra-maroc-rabat"
     },
     {
       "id": 4707519,
@@ -3622,17 +3699,6 @@
       "url": "https://talents.aefe.fr/fr/annonce/4041779-surveillant-des-etudes-temps-partiel-fh-munich-allemagne-81539-munchen"
     },
     {
-      "id": 4020099,
-      "titre": "Surveillant de la pause méridienne - temps partiel - F/H - MUNICH - ALLEMAGNE",
-      "etab": "",
-      "ville": "München",
-      "pays": "Allemagne",
-      "contrat": "Contrat temporaire",
-      "discipline": "Agent du périscolaire F/H",
-      "date": "30/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4020099-surveillant-de-la-pause-meridienne-temps-partiel-fh-munich-allemagne-81539-munchen"
-    },
-    {
       "id": 3799657,
       "titre": "Assistant maternel - personnel parlant allemand - F/H - MUNICH - ALLEMAGNE",
       "etab": "",
@@ -3656,14 +3722,14 @@
     },
     {
       "id": 3344499,
-      "titre": "Professeur du Second Degré (H/F) d'histoire géographie / HGGSP",
+      "titre": "Professeur du Second Degré d'histoire géographie HGGSP H/F - GUANGZHOU",
       "etab": "",
       "ville": "Guangzhou",
       "pays": "",
       "contrat": "Contrat temporaire",
       "discipline": "Professeur d'histoire géographie F/H",
       "date": "30/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/3344499-professeur-du-second-degre-hf-dhistoire-geographie-hggsp-guangzhou"
+      "url": "https://talents.aefe.fr/fr/annonce/3344499-professeur-du-second-degre-dhistoire-geographie-hggsp-hf-guangzhou-guangzhou"
     }
   ]
 }
