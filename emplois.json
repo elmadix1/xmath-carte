@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-07 16:40",
-  "total": 339,
+  "updated": "2026-12-08 05:35",
+  "total": 337,
   "offers": [
+    {
+      "id": 4726113,
+      "titre": "Enseignant(e) référent(e) ERSEH",
+      "etab": "",
+      "ville": "Conakry",
+      "pays": "",
+      "contrat": "CDD terme fixe",
+      "discipline": "Psychologue scolaire F/H",
+      "date": "07/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4726113-enseignante-referente-erseh-conakry"
+    },
     {
       "id": 4725969,
       "titre": "Candidatures spontanées – Enseignant(e)s tous niveaux (Maternelle à Terminale) e",
@@ -895,58 +906,58 @@
     },
     {
       "id": 4715047,
-      "titre": "Professeur(e) du Second Degré - Lettres Modernes F/H - Los Angeles, Etats-Unis",
+      "titre": "Professeur du Second Degré de Lettres Modernes F/H - LOS ANGELES - ETATS UNIS",
       "etab": "",
       "ville": "Los Angeles",
       "pays": "États-Unis",
       "contrat": "Contrat temporaire",
       "discipline": "professeur de lettres modernes F/H",
       "date": "30/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4715047-professeure-du-second-degre-lettres-modernes-fh-los-angeles-etats-unis-90034-los-angeles"
+      "url": "https://talents.aefe.fr/fr/annonce/4715047-professeur-du-second-degre-de-lettres-modernes-fh-los-angeles-etats-unis-90034-los-angeles"
     },
     {
       "id": 4715035,
-      "titre": "Professeur(e) du Second Degré - Mathématiques F/H - LOS ANGELES – ETATS UNIS",
+      "titre": "Professeur du Second Degré de Mathématiques F/H - LOS ANGELES – ETATS UNIS",
       "etab": "",
       "ville": "Los Angeles",
       "pays": "États-Unis",
       "contrat": "Contrat temporaire",
       "discipline": "Professeur de mathématiques F/H",
       "date": "30/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4715035-professeure-du-second-degre-mathematiques-fh-los-angeles-etats-unis-90034-los-angeles"
+      "url": "https://talents.aefe.fr/fr/annonce/4715035-professeur-du-second-degre-de-mathematiques-fh-los-angeles-etats-unis-90034-los-angeles"
     },
     {
       "id": 4714977,
-      "titre": "Enseignant(e) polyvalent(e) histoire et lettres modernes, collège (H/F)",
+      "titre": "Enseignant d'Histoire et de Lettres modernes au collège H/F - SAN DIEGO - USA",
       "etab": "",
       "ville": "San Diego",
       "pays": "",
       "contrat": "CDD terme fixe",
       "discipline": "Professeur d'histoire géographie F/H",
       "date": "30/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4714977-enseignante-polyvalente-histoire-et-lettres-modernes-college-hf-92037-san-diego"
+      "url": "https://talents.aefe.fr/fr/annonce/4714977-enseignant-dhistoire-et-de-lettres-modernes-au-college-hf-san-diego-usa-92037-san-diego"
     },
     {
       "id": 4714867,
-      "titre": "Professeur d’éducation physique et sportive (EPS) (F/H) – OTTAWA, CANADA",
+      "titre": "Professeur d’éducation physique et sportive F/H - OTTAWA - CANADA",
       "etab": "",
       "ville": "Ottawa",
       "pays": "Canada",
       "contrat": "Contrat permanent",
       "discipline": "Professeur d'éducation physique et sportive F/H",
       "date": "30/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4714867-professeur-d-education-physique-et-sportive-eps-fh-ottawa-canada-k1g-4a7-ottawa"
+      "url": "https://talents.aefe.fr/fr/annonce/4714867-professeur-d-education-physique-et-sportive-fh-ottawa-canada-k1g-4a7-ottawa"
     },
     {
       "id": 4714855,
-      "titre": "Professeur des écoles",
+      "titre": "Professeur des écoles F/H - PRINCETON - ETATS UNIS",
       "etab": "",
       "ville": "Princeton",
-      "pays": "",
+      "pays": "États-Unis",
       "contrat": "Contrat temporaire",
       "discipline": "Professeur des écoles F/H",
       "date": "30/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4714855-professeur-des-ecoles-08540-princeton"
+      "url": "https://talents.aefe.fr/fr/annonce/4714855-professeur-des-ecoles-fh-princeton-etats-unis-08540-princeton"
     },
     {
       "id": 4714187,
@@ -1090,17 +1101,6 @@
       "discipline": "Professeur des écoles F/H",
       "date": "28/11/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4712692-professeur-des-ecoles-fh-vina-del-mar-chili-vina-del-mar"
-    },
-    {
-      "id": 4712690,
-      "titre": "Professeur du Second Degré de Physique Chimie F/H - VIÑA DEL MAR - CHILI",
-      "etab": "",
-      "ville": "Viña del Mar",
-      "pays": "Chili",
-      "contrat": "Contrat permanent",
-      "discipline": "Professeur de physique chimie F/H",
-      "date": "28/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4712690-professeur-du-second-degre-de-physique-chimie-fh-vina-del-mar-chili-vina-del-mar"
     },
     {
       "id": 4711918,
@@ -2157,17 +2157,6 @@
       "discipline": "Professeur des écoles F/H",
       "date": "17/11/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4697631-enseignant-specialise-fh-washington-d-c-bethesda-etats-unis-20814-bethesda"
-    },
-    {
-      "id": 4696831,
-      "titre": "Professeur des écoles - F/H - NADOR - MAROC",
-      "etab": "",
-      "ville": "Nador",
-      "pays": "Maroc",
-      "contrat": "Contrat permanent",
-      "discipline": "Professeur des écoles F/H",
-      "date": "17/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4696831-professeur-des-ecoles-fh-nador-maroc-nador"
     },
     {
       "id": 4696823,
@@ -3477,17 +3466,6 @@
       "discipline": "Professeur des écoles F/H",
       "date": "09/10/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4640367-professeur-des-ecoles-fh-conakry-guinee-conakry"
-    },
-    {
-      "id": 4638241,
-      "titre": "Professeur des écoles F/H - CASABLANCA - MAROC",
-      "etab": "",
-      "ville": "Casablanca",
-      "pays": "Maroc",
-      "contrat": "Contrat permanent",
-      "discipline": "Professeur des écoles F/H",
-      "date": "08/10/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4638241-professeur-des-ecoles-fh-casablanca-maroc-casablanca"
     },
     {
       "id": 4630975,
