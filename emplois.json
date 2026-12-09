@@ -1,10 +1,241 @@
 {
-  "updated": "2026-12-09 02:19",
-  "total": 349,
+  "updated": "2026-12-09 18:44",
+  "total": 370,
   "offers": [
     {
+      "id": 4729757,
+      "titre": "MAURITANIE - EGD - LFTM - Professeur du Second Degré d'histoire géographie F/H",
+      "etab": "",
+      "ville": "Nouakchott",
+      "pays": "Mauritanie",
+      "contrat": "CDD terme fixe",
+      "discipline": "Professeur d'histoire géographie F/H",
+      "date": "09/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4729757-mauritanie-egd-lftm-professeur-du-second-degre-dhistoire-geographie-fh-nouakchott"
+    },
+    {
+      "id": 4729253,
+      "titre": "Professeur de Sciences Physiques et Chimie - F/H - LISBONNE - PORTUGAL",
+      "etab": "",
+      "ville": "Lisboa",
+      "pays": "Portugal",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur de physique chimie F/H",
+      "date": "09/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4729253-professeur-de-sciences-physiques-et-chimie-fh-lisbonne-portugal-1350-164-lisboa"
+    },
+    {
+      "id": 4729107,
+      "titre": "Professeur de lettres-histoire-géographie, cycle 3 F/G",
+      "etab": "",
+      "ville": "Almaty",
+      "pays": "",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur d'histoire géographie F/H",
+      "date": "09/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4729107-professeur-de-lettres-histoire-geographie-cycle-3-fg-almaty"
+    },
+    {
+      "id": 4729101,
+      "titre": "Lycée Descartes - Rabat - Conseiller Principal d'Éducation F/H",
+      "etab": "",
+      "ville": "Rabat",
+      "pays": "",
+      "contrat": "Contrat temporaire",
+      "discipline": "Conseiller principal d'éducation F/H",
+      "date": "09/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4729101-lycee-descartes-rabat-conseiller-principal-deducation-fh-rabat"
+    },
+    {
+      "id": 4729093,
+      "titre": "Professeur de mathématiques-sciences, cycle 3",
+      "etab": "",
+      "ville": "Almaty",
+      "pays": "",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur de mathématiques F/H",
+      "date": "09/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4729093-professeur-de-mathematiques-sciences-cycle-3-almaty"
+    },
+    {
+      "id": 4729081,
+      "titre": "Professeur des écoles F/H - Elémentaire (cycle 2)",
+      "etab": "",
+      "ville": "Almaty",
+      "pays": "",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur des écoles F/H",
+      "date": "09/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4729081-professeur-des-ecoles-fh-elementaire-cycle-2-almaty"
+    },
+    {
+      "id": 4728987,
+      "titre": "Professeur du Second Degré ESPAGNOL",
+      "etab": "",
+      "ville": "Madrid",
+      "pays": "",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur du second degré F/H",
+      "date": "09/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4728987-professeur-du-second-degre-espagnol-28002-madrid"
+    },
+    {
+      "id": 4728965,
+      "titre": "Professeur des écoles F/H - Grande section et coordination du cycle 1",
+      "etab": "",
+      "ville": "Almaty",
+      "pays": "",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur des écoles F/H",
+      "date": "09/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4728965-professeur-des-ecoles-fh-grande-section-et-coordination-du-cycle-1-almaty"
+    },
+    {
+      "id": 4728931,
+      "titre": "Professeur du Second Degré d'histoire géographie-français F/H",
+      "etab": "",
+      "ville": "Sant Pere de Ribes",
+      "pays": "",
+      "contrat": "CDD terme fixe",
+      "discipline": "Professeur d'histoire géographie F/H",
+      "date": "09/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4728931-professeur-du-second-degre-dhistoire-geographie-francais-fh-08810-sant-pere-de-ribes"
+    },
+    {
+      "id": 4728813,
+      "titre": "Infirmier Scolaire F/H",
+      "etab": "",
+      "ville": "Dakar",
+      "pays": "",
+      "contrat": "Contrat permanent",
+      "discipline": "Infirmier scolaire F/H",
+      "date": "09/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4728813-infirmier-scolaire-fh-dakar"
+    },
+    {
+      "id": 4728415,
+      "titre": "Professeur d’histoire-géographie - F/H - BUCAREST - ROUMANIE",
+      "etab": "",
+      "ville": "București",
+      "pays": "Roumanie",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur d'histoire géographie F/H",
+      "date": "09/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4728415-professeur-d-histoire-geographie-fh-bucarest-roumanie-015016-bucuresti"
+    },
+    {
+      "id": 4728395,
+      "titre": "Professeur de littérature américaine - F/H - BUCAREST - ROUMANIE",
+      "etab": "",
+      "ville": "București",
+      "pays": "Roumanie",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur d’anglais américain F/H",
+      "date": "09/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4728395-professeur-de-litterature-americaine-fh-bucarest-roumanie-015016-bucuresti"
+    },
+    {
+      "id": 4728385,
+      "titre": "Professeur des écoles - F/H – BUCAREST - ROUMANIE",
+      "etab": "",
+      "ville": "București",
+      "pays": "Roumanie",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur des écoles F/H",
+      "date": "09/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4728385-professeur-des-ecoles-fh-bucarest-roumanie-015016-bucuresti"
+    },
+    {
+      "id": 4728349,
+      "titre": "Assistant d'Éducation (Surveillant scolaire) - F/H - HO-CHI MINH-VILLE - VIETNAM",
+      "etab": "",
+      "ville": "Hồ Chí Minh",
+      "pays": "Vietnam",
+      "contrat": "Contrat temporaire",
+      "discipline": "Assistant d'éducation F/H",
+      "date": "09/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4728349-assistant-deducation-surveillant-scolaire-fh-ho-chi-minh-ville-vietnam-ho-chi-minh"
+    },
+    {
+      "id": 4728347,
+      "titre": "Professeur 2nd degré - SES - F/H - HO-CHI MINH-VILLE - VIETNAM",
+      "etab": "",
+      "ville": "Hồ Chí Minh",
+      "pays": "Vietnam",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur Sciences économiques et sociales F/H",
+      "date": "09/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4728347-professeur-2nd-degre-ses-fh-ho-chi-minh-ville-vietnam-ho-chi-minh"
+    },
+    {
+      "id": 4728345,
+      "titre": "Professeur 2nd degré - Education Musicale - F/H - HO-CHI MINH-VILLE - VIETNAM",
+      "etab": "",
+      "ville": "Hồ Chí Minh",
+      "pays": "Vietnam",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur d'éducation musicale F/H",
+      "date": "09/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4728345-professeur-2nd-degre-education-musicale-fh-ho-chi-minh-ville-vietnam-ho-chi-minh"
+    },
+    {
+      "id": 4728343,
+      "titre": "Professeur 2nd degré - Lettres Classiques - F/H - HO-CHI MINH-VILLE - VIETNAM",
+      "etab": "",
+      "ville": "Hồ Chí Minh",
+      "pays": "Vietnam",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur de lettres classiques F/H",
+      "date": "09/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4728343-professeur-2nd-degre-lettres-classiques-fh-ho-chi-minh-ville-vietnam-ho-chi-minh"
+    },
+    {
+      "id": 4728341,
+      "titre": "Professeur 2nd degré - Lettres Modernes - F/H - HO-CHI MINH-VILLE - VIETNAM",
+      "etab": "",
+      "ville": "Hồ Chí Minh",
+      "pays": "Vietnam",
+      "contrat": "Contrat temporaire",
+      "discipline": "professeur de lettres modernes F/H",
+      "date": "09/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4728341-professeur-2nd-degre-lettres-modernes-fh-ho-chi-minh-ville-vietnam-ho-chi-minh"
+    },
+    {
+      "id": 4728337,
+      "titre": "Professeur(e) 2nd degré - Espagnol (F/H) - HO-CHI-MINH-VILLE - VIETNAM",
+      "etab": "",
+      "ville": "Hồ Chí Minh",
+      "pays": "Vietnam",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur d’espagnol F/H",
+      "date": "09/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4728337-professeure-2nd-degre-espagnol-fh-ho-chi-minh-ville-vietnam-ho-chi-minh"
+    },
+    {
+      "id": 4728333,
+      "titre": "Professeur(e) 2nd degré d'histoire géographie F/H - HO-CHI-MINH-VILLE - VIETNAM",
+      "etab": "",
+      "ville": "Hồ Chí Minh",
+      "pays": "Vietnam",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur d'histoire géographie F/H",
+      "date": "09/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4728333-professeure-2nd-degre-dhistoire-geographie-fh-ho-chi-minh-ville-vietnam-ho-chi-minh"
+    },
+    {
+      "id": 4728331,
+      "titre": "Professeur(e) 2nd degré - Anglais F/H - HO-CHI-MINH-VILLE - VIETNAM",
+      "etab": "",
+      "ville": "Hồ Chí Minh",
+      "pays": "Vietnam",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur d’anglais F/H",
+      "date": "09/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4728331-professeure-2nd-degre-anglais-fh-ho-chi-minh-ville-vietnam-ho-chi-minh"
+    },
+    {
       "id": 4728327,
-      "titre": "Professeur(e) 1er degré - Anglais F/H - HO-CHI MINH-VILLE - VIETNAM",
+      "titre": "Professeur(e) 1er degré - Anglais F/H - HO-CHI-MINH-VILLE - VIETNAM",
       "etab": "",
       "ville": "Hồ Chí Minh",
       "pays": "Vietnam",
@@ -15,7 +246,7 @@
     },
     {
       "id": 4728325,
-      "titre": "Professeur(e) 2nd degré - Arts plastiques - F/H - HO-CHI MINH-VILLE - VIETNAM",
+      "titre": "Professeur(e) 2nd degré - Arts plastiques - F/H - HO-CHI-MINH-VILLE - VIETNAM",
       "etab": "",
       "ville": "Hồ Chí Minh",
       "pays": "Vietnam",
@@ -26,7 +257,7 @@
     },
     {
       "id": 4728323,
-      "titre": "Professeur(e) des écoles F/H - HO-CHI MINH-VILLE - VIETNAM",
+      "titre": "Professeur(e) des écoles F/H - HO-CHI-MINH-VILLE - VIETNAM",
       "etab": "",
       "ville": "Hồ Chí Minh",
       "pays": "Vietnam",
@@ -180,14 +411,14 @@
     },
     {
       "id": 4726247,
-      "titre": "Enseignnat(e) Titulaire de classe élémentaire",
+      "titre": "Enseignant(e) Titulaire de classe élémentaire",
       "etab": "",
       "ville": "Tamarin",
       "pays": "",
-      "contrat": "CDD terme fixe",
-      "discipline": "Professeur des écoles F/H",
+      "contrat": "",
+      "discipline": "",
       "date": "08/12/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4726247-enseignnate-titulaire-de-classe-elementaire-tamarin"
+      "url": "https://talents.aefe.fr/fr/annonce/4726247-enseignante-titulaire-de-classe-elementaire-tamarin"
     },
     {
       "id": 4726113,
@@ -916,6 +1147,28 @@
       "url": "https://talents.aefe.fr/fr/annonce/4718249-professeur-de-lycee-economie-et-gestion-stmg-fh-moka-ile-maurice-moka"
     },
     {
+      "id": 4717381,
+      "titre": "Professeur du Second Degré - Lettres - Stagiaire",
+      "etab": "",
+      "ville": "Kinshasa",
+      "pays": "",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur du second degré F/H",
+      "date": "09/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4717381-professeur-du-second-degre-lettres-stagiaire-kinshasa"
+    },
+    {
+      "id": 4717375,
+      "titre": "Professeur du Second Degré - Histoire-géographie - Stagiaire",
+      "etab": "",
+      "ville": "Kinshasa",
+      "pays": "",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur du second degré F/H",
+      "date": "09/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4717375-professeur-du-second-degre-histoire-geographie-stagiaire-kinshasa"
+    },
+    {
       "id": 4717373,
       "titre": "Professeur(e) Français et Latin - EGD - Lycée Gustave Flaubert – Marsa - TUNISIE",
       "etab": "",
@@ -1125,15 +1378,15 @@
       "url": "https://talents.aefe.fr/fr/annonce/4714855-professeur-des-ecoles-fh-princeton-etats-unis-08540-princeton"
     },
     {
-      "id": 4713261,
-      "titre": "Remplacement professeur d'anglais au Second Degré - F/H - MUNICH - ALLEMAGNE",
+      "id": 4714187,
+      "titre": "Professeur du Second Degré d'Anglais F/H - Stagiaire - KINSHASA - RDC",
       "etab": "",
-      "ville": "München",
-      "pays": "Allemagne",
+      "ville": "Kinshasa",
+      "pays": "",
       "contrat": "Contrat temporaire",
       "discipline": "Professeur du second degré F/H",
-      "date": "30/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4713261-remplacement-professeur-danglais-au-second-degre-fh-munich-allemagne-81373-munchen"
+      "date": "09/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4714187-professeur-du-second-degre-danglais-fh-stagiaire-kinshasa-rdc-kinshasa"
     },
     {
       "id": 4713066,
@@ -2071,17 +2324,6 @@
       "url": "https://talents.aefe.fr/fr/annonce/4703863-enseignant-flsco-en-filiere-francaise-fh-hong-kong-hong-kong-island"
     },
     {
-      "id": 4703791,
-      "titre": "Professeur des écoles F/H - LE CAIRE - EGYPTE",
-      "etab": "",
-      "ville": "Cairo",
-      "pays": "Égypte",
-      "contrat": "Contrat temporaire",
-      "discipline": "Professeur des écoles F/H",
-      "date": "22/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4703791-professeur-des-ecoles-fh-le-caire-egypte-cairo"
-    },
-    {
       "id": 4702617,
       "titre": "Professeur des écoles F/H en maternelle - LAS TERRENAS - REPUBLIQUE DOMINICAINE",
       "etab": "",
@@ -2564,17 +2806,6 @@
       "discipline": "Conseiller principal d'éducation F/H",
       "date": "12/11/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4690465-cpeconseiller-dorientation-psychologue-fh-bamako-mali-bamako"
-    },
-    {
-      "id": 4689123,
-      "titre": "Professeur du Second Degré - Mathématiques F/H - KINSHASA - RDC",
-      "etab": "",
-      "ville": "Kinshasa",
-      "pays": "",
-      "contrat": "Contrat temporaire",
-      "discipline": "Professeur de mathématiques F/H",
-      "date": "12/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4689123-professeur-du-second-degre-mathematiques-fh-kinshasa-rdc-kinshasa"
     },
     {
       "id": 4689053,
@@ -3832,14 +4063,14 @@
     },
     {
       "id": 3344499,
-      "titre": "Professeur du Second Degré d'histoire géographie HGGSP H/F - GUANGZHOU",
+      "titre": "Professeur du Second Degré d'histoire géographie HGGSP H/F - GUANGZHOU - CHINE",
       "etab": "",
       "ville": "Guangzhou",
-      "pays": "",
+      "pays": "Chine",
       "contrat": "Contrat temporaire",
       "discipline": "Professeur d'histoire géographie F/H",
       "date": "30/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/3344499-professeur-du-second-degre-dhistoire-geographie-hggsp-hf-guangzhou-guangzhou"
+      "url": "https://talents.aefe.fr/fr/annonce/3344499-professeur-du-second-degre-dhistoire-geographie-hggsp-hf-guangzhou-chine-guangzhou"
     }
   ]
 }
