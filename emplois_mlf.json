@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08 05:35",
-  "total": 214,
+  "updated": "2026-12-09 02:19",
+  "total": 216,
   "source": "MLF Monde",
   "offers": [
     {
@@ -2188,6 +2188,20 @@
       "url": "https://recrutement.mlfmonde.org/3935_offre-emploi-recrutement-professeur-des-ecoles-ps-msgs-cp-cm2.html"
     },
     {
+      "id": 3969,
+      "titre": "Poste de professeur d'anglais",
+      "etab": "",
+      "ville": "Lubumbashi",
+      "pays": "République Démocratique du Congo",
+      "contrat": "",
+      "discipline": "",
+      "date": "04/12/2026",
+      "date_limite": "05/02/2027",
+      "date_prise": "01/09/2027",
+      "source": "MLF",
+      "url": "https://recrutement.mlfmonde.org/3969_offre-emploi-poste-de-professeur-danglais.html"
+    },
+    {
       "id": 3936,
       "titre": "Professeur (e) certifié (e) en mathématiques",
       "etab": "",
@@ -2424,6 +2438,20 @@
       "date_prise": "01/09/2027",
       "source": "MLF",
       "url": "https://recrutement.mlfmonde.org/3884_offre-emploi-directeurrice-decole-au-lycee-francais-international-moliere-saragosse.html"
+    },
+    {
+      "id": 3916,
+      "titre": "Professeur des écoles",
+      "etab": "",
+      "ville": "Alger",
+      "pays": "Algérie",
+      "contrat": "",
+      "discipline": "",
+      "date": "11/11/2026",
+      "date_limite": "28/02/2027",
+      "date_prise": "01/09/2027",
+      "source": "MLF",
+      "url": "https://recrutement.mlfmonde.org/3916_offre-emploi-professeur-des-ecoles.html"
     },
     {
       "id": 3965,

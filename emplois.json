@@ -1,7 +1,194 @@
 {
-  "updated": "2026-12-08 05:35",
-  "total": 337,
+  "updated": "2026-12-09 02:19",
+  "total": 349,
   "offers": [
+    {
+      "id": 4728327,
+      "titre": "Professeur(e) 1er degré - Anglais F/H - HO-CHI MINH-VILLE - VIETNAM",
+      "etab": "",
+      "ville": "Hồ Chí Minh",
+      "pays": "Vietnam",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur d’anglais F/H",
+      "date": "09/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4728327-professeure-1er-degre-anglais-fh-ho-chi-minh-ville-vietnam-ho-chi-minh"
+    },
+    {
+      "id": 4728325,
+      "titre": "Professeur(e) 2nd degré - Arts plastiques - F/H - HO-CHI MINH-VILLE - VIETNAM",
+      "etab": "",
+      "ville": "Hồ Chí Minh",
+      "pays": "Vietnam",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur d’arts plastiques F/H",
+      "date": "09/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4728325-professeure-2nd-degre-arts-plastiques-fh-ho-chi-minh-ville-vietnam-ho-chi-minh"
+    },
+    {
+      "id": 4728323,
+      "titre": "Professeur(e) des écoles F/H - HO-CHI MINH-VILLE - VIETNAM",
+      "etab": "",
+      "ville": "Hồ Chí Minh",
+      "pays": "Vietnam",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur des écoles F/H",
+      "date": "09/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4728323-professeure-des-ecoles-fh-ho-chi-minh-ville-vietnam-ho-chi-minh"
+    },
+    {
+      "id": 4728179,
+      "titre": "Professeur Documentaliste F/H",
+      "etab": "",
+      "ville": "Bangui",
+      "pays": "",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur documentaliste F/H",
+      "date": "08/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4728179-professeur-documentaliste-fh-bangui"
+    },
+    {
+      "id": 4728165,
+      "titre": "Professeur de sciences économiques et sociales (SES) (F/H) – OTTAWA, CANADA",
+      "etab": "",
+      "ville": "Ottawa",
+      "pays": "Canada",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur de lettres classiques F/H",
+      "date": "08/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4728165-professeur-de-sciences-economiques-et-sociales-ses-fh-ottawa-canada-k1g-4a7-ottawa"
+    },
+    {
+      "id": 4727633,
+      "titre": "POSTES SUSCEPTIBLES D'ETRE VACANTS - PROFESSEUR.E DU SECOND DEGRÉ",
+      "etab": "",
+      "ville": "Calgary",
+      "pays": "",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur du second degré F/H",
+      "date": "08/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4727633-postes-susceptibles-detre-vacants-professeur-e-du-second-degre-t2t-6g2-calgary"
+    },
+    {
+      "id": 4727551,
+      "titre": "Professeur de sciences économiques et sociales (SES) (F/H) – OTTAWA, CANADA",
+      "etab": "",
+      "ville": "Ottawa",
+      "pays": "Canada",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur Sciences économiques et sociales F/H",
+      "date": "08/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4727551-professeur-de-sciences-economiques-et-sociales-ses-fh-ottawa-canada-k1g-4a7-ottawa"
+    },
+    {
+      "id": 4727493,
+      "titre": "Professeur de sciences de la vie et de la Terre (SVT) (F/H) – OTTAWA, CANADA",
+      "etab": "",
+      "ville": "Ottawa",
+      "pays": "Canada",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur de sciences de la vie et de la terre F/H",
+      "date": "08/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4727493-professeur-de-sciences-de-la-vie-et-de-la-terre-svt-fh-ottawa-canada-k1g-4a7-ottawa"
+    },
+    {
+      "id": 4727427,
+      "titre": "Assistant d'Éducation du primaire 5h/semaine - F/H - BUDAPEST - HONGRIE",
+      "etab": "",
+      "ville": "Budapest",
+      "pays": "Hongrie",
+      "contrat": "Contrat temporaire",
+      "discipline": "Assistant d'éducation F/H",
+      "date": "08/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4727427-assistant-deducation-du-primaire-5hsemaine-fh-budapest-hongrie-1029-budapest"
+    },
+    {
+      "id": 4727283,
+      "titre": "PROFESSEUR D'ARTS PLASTIQUES (F/H) - KANKAN - GUINEE",
+      "etab": "",
+      "ville": "Kankan",
+      "pays": "Guinée",
+      "contrat": "CDD terme fixe",
+      "discipline": "Professeur d’arts plastiques F/H",
+      "date": "08/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4727283-professeur-darts-plastiques-fh-kankan-guinee-kankan"
+    },
+    {
+      "id": 4727249,
+      "titre": "PROFESSEUR DE SCIENCES ECONOMIQUES ET SOCIALES",
+      "etab": "",
+      "ville": "Kankan",
+      "pays": "",
+      "contrat": "CDD terme fixe",
+      "discipline": "Professeur Sciences économiques et sociales F/H",
+      "date": "08/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4727249-professeur-de-sciences-economiques-et-sociales-kankan"
+    },
+    {
+      "id": 4727185,
+      "titre": "Référent(e) mathématiques F/H - NEW YORK - USA",
+      "etab": "",
+      "ville": "New York",
+      "pays": "",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur de mathématiques F/H",
+      "date": "08/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4727185-referente-mathematiques-fh-new-york-usa-10021-new-york"
+    },
+    {
+      "id": 4727157,
+      "titre": "PROFESSEUR D'ESPAGNOL (F/H) - KANKAN - GUINEE",
+      "etab": "",
+      "ville": "Kankan",
+      "pays": "Guinée",
+      "contrat": "CDD terme fixe",
+      "discipline": "Professeur d’espagnol F/H",
+      "date": "08/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4727157-professeur-despagnol-fh-kankan-guinee-kankan"
+    },
+    {
+      "id": 4726945,
+      "titre": "PROFESSEUR D'EPS (F/H) - KANKAN - GUINEE",
+      "etab": "",
+      "ville": "Kankan",
+      "pays": "Guinée",
+      "contrat": "CDD terme fixe",
+      "discipline": "Professeur d'éducation physique et sportive F/H",
+      "date": "08/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4726945-professeur-deps-fh-kankan-guinee-kankan"
+    },
+    {
+      "id": 4726695,
+      "titre": "SCHOOL BURSAR - FINANCE, OPERATIONS & HR",
+      "etab": "",
+      "ville": "England",
+      "pays": "",
+      "contrat": "Contrat permanent",
+      "discipline": "Directeur Administratif et Financier F/H",
+      "date": "08/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4726695-school-bursar-finance-operations-hr-greater-london"
+    },
+    {
+      "id": 4726303,
+      "titre": "Professeur du Second Degré - Mathématiques F/H",
+      "etab": "",
+      "ville": "Sharm El-Sheikh",
+      "pays": "",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur de mathématiques F/H",
+      "date": "08/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4726303-professeur-du-second-degre-mathematiques-fh-sharm-el-sheikh"
+    },
+    {
+      "id": 4726247,
+      "titre": "Enseignnat(e) Titulaire de classe élémentaire",
+      "etab": "",
+      "ville": "Tamarin",
+      "pays": "",
+      "contrat": "CDD terme fixe",
+      "discipline": "Professeur des écoles F/H",
+      "date": "08/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4726247-enseignnate-titulaire-de-classe-elementaire-tamarin"
+    },
     {
       "id": 4726113,
       "titre": "Enseignant(e) référent(e) ERSEH",
@@ -15,14 +202,14 @@
     },
     {
       "id": 4725969,
-      "titre": "Candidatures spontanées – Enseignant(e)s tous niveaux (Maternelle à Terminale) e",
+      "titre": "POSTES SUSCEPTIBLES D'ETRE VACANTS - PROFESSEUR.E DES ECOLES",
       "etab": "",
       "ville": "Calgary",
-      "pays": "Émirats Arabes Unis",
+      "pays": "",
       "contrat": "Contrat permanent",
       "discipline": "Professeur des écoles F/H",
       "date": "07/12/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4725969-candidatures-spontanees-enseignantes-tous-niveaux-maternelle-a-terminale-e-t2t-6g2-calgary"
+      "url": "https://talents.aefe.fr/fr/annonce/4725969-postes-susceptibles-detre-vacants-professeur-e-des-ecoles-t2t-6g2-calgary"
     },
     {
       "id": 4725565,
@@ -729,28 +916,6 @@
       "url": "https://talents.aefe.fr/fr/annonce/4718249-professeur-de-lycee-economie-et-gestion-stmg-fh-moka-ile-maurice-moka"
     },
     {
-      "id": 4717381,
-      "titre": "Professeur du Second Degré - Lettres - Stagiaire",
-      "etab": "",
-      "ville": "Kinshasa",
-      "pays": "",
-      "contrat": "Contrat temporaire",
-      "discipline": "Professeur du second degré F/H",
-      "date": "02/12/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4717381-professeur-du-second-degre-lettres-stagiaire-kinshasa"
-    },
-    {
-      "id": 4717375,
-      "titre": "Professeur du Second Degré - Histoire-géographie - Stagiaire",
-      "etab": "",
-      "ville": "Kinshasa",
-      "pays": "",
-      "contrat": "Contrat temporaire",
-      "discipline": "Professeur du second degré F/H",
-      "date": "02/12/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4717375-professeur-du-second-degre-histoire-geographie-stagiaire-kinshasa"
-    },
-    {
       "id": 4717373,
       "titre": "Professeur(e) Français et Latin - EGD - Lycée Gustave Flaubert – Marsa - TUNISIE",
       "etab": "",
@@ -958,28 +1123,6 @@
       "discipline": "Professeur des écoles F/H",
       "date": "30/11/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4714855-professeur-des-ecoles-fh-princeton-etats-unis-08540-princeton"
-    },
-    {
-      "id": 4714187,
-      "titre": "Professeur du Second Degré d'Anglais F/H - Stagiaire - KINSHASA - RDC",
-      "etab": "",
-      "ville": "Kinshasa",
-      "pays": "",
-      "contrat": "Contrat temporaire",
-      "discipline": "Professeur du second degré F/H",
-      "date": "30/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4714187-professeur-du-second-degre-danglais-fh-stagiaire-kinshasa-rdc-kinshasa"
-    },
-    {
-      "id": 4714171,
-      "titre": "Enseignant maternelle F/H - ABIDJAN - COTE D'IVOIRE",
-      "etab": "",
-      "ville": "Abidjan",
-      "pays": "Côte d'Ivoire",
-      "contrat": "CDD terme fixe",
-      "discipline": "Professeur des écoles F/H",
-      "date": "30/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4714171-enseignant-maternelle-fh-abidjan-cote-divoire-abidjan"
     },
     {
       "id": 4713261,
@@ -2446,14 +2589,14 @@
     },
     {
       "id": 4688745,
-      "titre": "Professeur d'histoire et de géographie en anglais - F/H - MUNICH - ALLEMAGNE",
+      "titre": "Professeur/e histoire-géographie en anglais&d'anglais - F/H - MUNICH - ALLEMAGNE",
       "etab": "",
       "ville": "München",
       "pays": "Allemagne",
       "contrat": "Contrat temporaire",
       "discipline": "Professeur du second degré F/H",
       "date": "11/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4688745-professeur-dhistoire-et-de-geographie-en-anglais-fh-munich-allemagne-81373-munchen"
+      "url": "https://talents.aefe.fr/fr/annonce/4688745-professeure-histoire-geographie-en-anglaisdanglais-fh-munich-allemagne-81373-munchen"
     },
     {
       "id": 4688701,
@@ -3391,17 +3534,6 @@
       "url": "https://talents.aefe.fr/fr/annonce/4648639-professeur-de-sciences-de-la-vie-et-de-la-terre-fh-santiago-chili-7630599-santiago"
     },
     {
-      "id": 4642761,
-      "titre": "Assistant/secretaire (H/F) du comité de gestion du LGM - ADDIS-ABEBA - ETHIOPIE",
-      "etab": "",
-      "ville": "Addis-Abeba",
-      "pays": "Éthiopie",
-      "contrat": "Contrat temporaire",
-      "discipline": "Secrétaire / assistant F/H",
-      "date": "12/10/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4642761-assistantsecretaire-hf-du-comite-de-gestion-du-lgm-addis-abeba-ethiopie-addis-abeba"
-    },
-    {
       "id": 4642261,
       "titre": "Professeur du Second Degré EPS - F/H - DUBAI - EMIRATS ARABES UNIS",
       "etab": "",
@@ -3457,17 +3589,6 @@
       "url": "https://talents.aefe.fr/fr/annonce/4640391-responsable-pedagogique-directeur-des-etudes-fh-kankan-guinee-kankan"
     },
     {
-      "id": 4640367,
-      "titre": "Professeur des écoles (F/H) - CONAKRY - GUINEE",
-      "etab": "",
-      "ville": "Conakry",
-      "pays": "Guinée",
-      "contrat": "Contrat temporaire",
-      "discipline": "Professeur des écoles F/H",
-      "date": "09/10/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4640367-professeur-des-ecoles-fh-conakry-guinee-conakry"
-    },
-    {
       "id": 4630975,
       "titre": "Professeur des écoles - F/H - TUNIS - TUNISIE",
       "etab": "",
@@ -3480,14 +3601,14 @@
     },
     {
       "id": 4630041,
-      "titre": "Assistant de gestion budgétaire - IRF ZECO à mi-temps - F/H - MUNICH - ALLEMAGNE",
+      "titre": "Assistant de gestion budgétaire - IRF ZECO temps plein- F/H - MUNICH - ALLEMAGNE",
       "etab": "",
       "ville": "München",
       "pays": "Allemagne",
       "contrat": "Contrat temporaire",
       "discipline": "Secrétaire / assistant F/H",
       "date": "30/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4630041-assistant-de-gestion-budgetaire-irf-zeco-a-mi-temps-fh-munich-allemagne-81373-munchen"
+      "url": "https://talents.aefe.fr/fr/annonce/4630041-assistant-de-gestion-budgetaire-irf-zeco-temps-plein-fh-munich-allemagne-81373-munchen"
     },
     {
       "id": 4623465,
@@ -3620,6 +3741,17 @@
       "discipline": "Professeur d’anglais F/H",
       "date": "21/10/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4196309-professeur-danglais-en-maternelle-et-elementaire-fh-casablanca-maroc-casablanca"
+    },
+    {
+      "id": 4179993,
+      "titre": "Professeur du Second Degré - Mathématiques F/H - LOS ANGELES - ETATS UNIS",
+      "etab": "",
+      "ville": "Burbank",
+      "pays": "États-Unis",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur de mathématiques F/H",
+      "date": "08/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4179993-professeur-du-second-degre-mathematiques-fh-los-angeles-etats-unis-91506-burbank"
     },
     {
       "id": 4140109,
