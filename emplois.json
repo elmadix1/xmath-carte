@@ -1,7 +1,84 @@
 {
-  "updated": "2026-12-09 18:44",
-  "total": 370,
+  "updated": "2026-12-10 20:35",
+  "total": 373,
   "offers": [
+    {
+      "id": 4731649,
+      "titre": "Coordinateur(trice) Chef(fe) de département d'EPS F/H - NEW YORK - USA",
+      "etab": "",
+      "ville": "New York",
+      "pays": "",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur d'éducation physique et sportive F/H",
+      "date": "10/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4731649-coordinateurtrice-cheffe-de-departement-deps-fh-new-york-usa-10021-new-york"
+    },
+    {
+      "id": 4730759,
+      "titre": "Professeur du Second Degré d'histoire géographie F/H",
+      "etab": "",
+      "ville": "Ariana",
+      "pays": "",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur d'histoire géographie F/H",
+      "date": "10/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4730759-professeur-du-second-degre-dhistoire-geographie-fh-2094-ariana"
+    },
+    {
+      "id": 4730635,
+      "titre": "Professeur documentaliste",
+      "etab": "",
+      "ville": "Sfax",
+      "pays": "",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur documentaliste F/H",
+      "date": "10/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4730635-professeur-documentaliste-sfax"
+    },
+    {
+      "id": 4730293,
+      "titre": "Professeur d'anglais F/H - PORT-VILA, VANUATU - Début du contrat : 01/08/2027",
+      "etab": "",
+      "ville": "Port-Vila",
+      "pays": "Vanuatu",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur des écoles F/H",
+      "date": "10/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4730293-professeur-danglais-fh-port-vila-vanuatu-debut-du-contrat-01082027-port-vila"
+    },
+    {
+      "id": 4730291,
+      "titre": "PORT-VILA, VANUATU - Lycée Français International- Début du contrat : 01/08/27",
+      "etab": "",
+      "ville": "Port-Vila",
+      "pays": "Vanuatu",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur des écoles F/H",
+      "date": "09/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4730291-port-vila-vanuatu-lycee-francais-international-debut-du-contrat-010827-port-vila"
+    },
+    {
+      "id": 4730289,
+      "titre": "PORT-VILA, VANUATU - Lycée Français International- Début du contrat : 01/08/27",
+      "etab": "",
+      "ville": "Port-Vila",
+      "pays": "Vanuatu",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur des écoles F/H",
+      "date": "09/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4730289-port-vila-vanuatu-lycee-francais-international-debut-du-contrat-010827-port-vila"
+    },
+    {
+      "id": 4730287,
+      "titre": "PORT-VILA, VANUATU -Lycée Français International-Début du contrat : 01/08/2027",
+      "etab": "",
+      "ville": "Port-Vila",
+      "pays": "Vanuatu",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur d'histoire géographie F/H",
+      "date": "09/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4730287-port-vila-vanuatu-lycee-francais-international-debut-du-contrat-01082027-port-vila"
+    },
     {
       "id": 4729757,
       "titre": "MAURITANIE - EGD - LFTM - Professeur du Second Degré d'histoire géographie F/H",
@@ -26,14 +103,14 @@
     },
     {
       "id": 4729107,
-      "titre": "Professeur de lettres-histoire-géographie, cycle 3 F/G",
+      "titre": "Professeur de lettres-histoire-géographie, cycle 3 F/G - Almaty - KAZAKHSTAN",
       "etab": "",
       "ville": "Almaty",
-      "pays": "",
+      "pays": "Kazakhstan",
       "contrat": "Contrat temporaire",
       "discipline": "Professeur d'histoire géographie F/H",
       "date": "09/12/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4729107-professeur-de-lettres-histoire-geographie-cycle-3-fg-almaty"
+      "url": "https://talents.aefe.fr/fr/annonce/4729107-professeur-de-lettres-histoire-geographie-cycle-3-fg-almaty-kazakhstan-almaty"
     },
     {
       "id": 4729101,
@@ -48,25 +125,25 @@
     },
     {
       "id": 4729093,
-      "titre": "Professeur de mathématiques-sciences, cycle 3",
+      "titre": "Professeur de mathématiques-sciences, cycle 3 - Almaty - KAZAKHSTAN",
       "etab": "",
       "ville": "Almaty",
-      "pays": "",
+      "pays": "Kazakhstan",
       "contrat": "Contrat temporaire",
       "discipline": "Professeur de mathématiques F/H",
       "date": "09/12/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4729093-professeur-de-mathematiques-sciences-cycle-3-almaty"
+      "url": "https://talents.aefe.fr/fr/annonce/4729093-professeur-de-mathematiques-sciences-cycle-3-almaty-kazakhstan-almaty"
     },
     {
       "id": 4729081,
-      "titre": "Professeur des écoles F/H - Elémentaire (cycle 2)",
+      "titre": "Professeur des écoles F/H - Elémentaire (cycle 2) - Almaty - KAZAKHSTAN",
       "etab": "",
       "ville": "Almaty",
-      "pays": "",
+      "pays": "Kazakhstan",
       "contrat": "Contrat temporaire",
       "discipline": "Professeur des écoles F/H",
       "date": "09/12/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4729081-professeur-des-ecoles-fh-elementaire-cycle-2-almaty"
+      "url": "https://talents.aefe.fr/fr/annonce/4729081-professeur-des-ecoles-fh-elementaire-cycle-2-almaty-kazakhstan-almaty"
     },
     {
       "id": 4728987,
@@ -81,14 +158,14 @@
     },
     {
       "id": 4728965,
-      "titre": "Professeur des écoles F/H - Grande section et coordination du cycle 1",
+      "titre": "Professeur des écoles F/H - GS et coordination cycle 1 - Almaty - KAZAKHSTAN",
       "etab": "",
       "ville": "Almaty",
-      "pays": "",
+      "pays": "Kazakhstan",
       "contrat": "Contrat temporaire",
       "discipline": "Professeur des écoles F/H",
       "date": "09/12/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4728965-professeur-des-ecoles-fh-grande-section-et-coordination-du-cycle-1-almaty"
+      "url": "https://talents.aefe.fr/fr/annonce/4728965-professeur-des-ecoles-fh-gs-et-coordination-cycle-1-almaty-kazakhstan-almaty"
     },
     {
       "id": 4728931,
@@ -769,7 +846,7 @@
       "pays": "",
       "contrat": "CDD terme fixe",
       "discipline": "Professeur d’anglais F/H",
-      "date": "03/12/2026",
+      "date": "",
       "url": "https://talents.aefe.fr/fr/annonce/4720727-poste-susceptible-detre-vacant-professeure-danglais-singapore"
     },
     {
@@ -1147,28 +1224,6 @@
       "url": "https://talents.aefe.fr/fr/annonce/4718249-professeur-de-lycee-economie-et-gestion-stmg-fh-moka-ile-maurice-moka"
     },
     {
-      "id": 4717381,
-      "titre": "Professeur du Second Degré - Lettres - Stagiaire",
-      "etab": "",
-      "ville": "Kinshasa",
-      "pays": "",
-      "contrat": "Contrat temporaire",
-      "discipline": "Professeur du second degré F/H",
-      "date": "09/12/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4717381-professeur-du-second-degre-lettres-stagiaire-kinshasa"
-    },
-    {
-      "id": 4717375,
-      "titre": "Professeur du Second Degré - Histoire-géographie - Stagiaire",
-      "etab": "",
-      "ville": "Kinshasa",
-      "pays": "",
-      "contrat": "Contrat temporaire",
-      "discipline": "Professeur du second degré F/H",
-      "date": "09/12/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4717375-professeur-du-second-degre-histoire-geographie-stagiaire-kinshasa"
-    },
-    {
       "id": 4717373,
       "titre": "Professeur(e) Français et Latin - EGD - Lycée Gustave Flaubert – Marsa - TUNISIE",
       "etab": "",
@@ -1376,17 +1431,6 @@
       "discipline": "Professeur des écoles F/H",
       "date": "30/11/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4714855-professeur-des-ecoles-fh-princeton-etats-unis-08540-princeton"
-    },
-    {
-      "id": 4714187,
-      "titre": "Professeur du Second Degré d'Anglais F/H - Stagiaire - KINSHASA - RDC",
-      "etab": "",
-      "ville": "Kinshasa",
-      "pays": "",
-      "contrat": "Contrat temporaire",
-      "discipline": "Professeur du second degré F/H",
-      "date": "09/12/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4714187-professeur-du-second-degre-danglais-fh-stagiaire-kinshasa-rdc-kinshasa"
     },
     {
       "id": 4713066,
@@ -2223,17 +2267,6 @@
       "discipline": "Secrétaire / assistant F/H",
       "date": "23/11/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4705755-assistant-de-direction-ecole-primaire-fh-abidjan-cote-divoire-bp-157-abidjan"
-    },
-    {
-      "id": 4704311,
-      "titre": "Professeur des écoles remplaçant F/H - SHARJAH - EMIRATS ARABES UNIS",
-      "etab": "",
-      "ville": "Sharjah",
-      "pays": "Émirats Arabes Unis",
-      "contrat": "Contrat temporaire",
-      "discipline": "Professeur des écoles F/H",
-      "date": "23/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4704311-professeur-des-ecoles-remplacant-fh-sharjah-emirats-arabes-unis-sharjah"
     },
     {
       "id": 4704047,
@@ -3673,7 +3706,7 @@
       "pays": "Japon",
       "contrat": "Contrat temporaire",
       "discipline": "Professeur d’anglais F/H",
-      "date": "19/10/2026",
+      "date": "10/12/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4651901-professeur-danglais-primaire-et-secondaire-fh-kyoto-japon-kyoto"
     },
     {
