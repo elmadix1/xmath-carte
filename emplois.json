@@ -1,7 +1,95 @@
 {
-  "updated": "2026-12-10 20:35",
-  "total": 373,
+  "updated": "2026-12-11 21:44",
+  "total": 375,
   "offers": [
+    {
+      "id": 4734039,
+      "titre": "Directeur du secondaire (6e - Tle)",
+      "etab": "",
+      "ville": "Cambridge",
+      "pays": "",
+      "contrat": "CDD terme fixe",
+      "discipline": "Proviseur adjoint F/H",
+      "date": "11/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4734039-directeur-du-secondaire-6e-tle-02140-cambridge"
+    },
+    {
+      "id": 4733947,
+      "titre": "Professeur de Philosophie F/H - NEW YORK - ETATS UNIS",
+      "etab": "",
+      "ville": "Mamaroneck",
+      "pays": "États-Unis",
+      "contrat": "CDD terme fixe",
+      "discipline": "Professeur de philosophie F/H",
+      "date": "11/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4733947-professeur-de-philosophie-fh-new-york-etats-unis-mamaroneck"
+    },
+    {
+      "id": 4733943,
+      "titre": "POSTE DE DAF (directeur administratif financier) EN CONTRAT LOCAL LFLP AEFE",
+      "etab": "",
+      "ville": "Lagos",
+      "pays": "",
+      "contrat": "Contrat permanent",
+      "discipline": "Directeur Administratif et Financier F/H",
+      "date": "11/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4733943-poste-de-daf-directeur-administratif-financier-en-contrat-local-lflp-aefe-106104-lagos"
+    },
+    {
+      "id": 4733915,
+      "titre": "Technicien(ne) informatique F/H",
+      "etab": "",
+      "ville": "Dakar",
+      "pays": "",
+      "contrat": "Contrat temporaire",
+      "discipline": "Chargé du service numérique F/H",
+      "date": "11/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4733915-technicienne-informatique-fh-dakar"
+    },
+    {
+      "id": 4733811,
+      "titre": "Professeur du Second Degré - Education Physique et Sportive F/H",
+      "etab": "",
+      "ville": "Milano",
+      "pays": "",
+      "contrat": "CDD sans terme fixe",
+      "discipline": "Professeur d'éducation physique et sportive F/H",
+      "date": "11/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4733811-professeur-du-second-degre-education-physique-et-sportive-fh-20148-milano"
+    },
+    {
+      "id": 4733217,
+      "titre": "Chef / Cheffe d’établissement",
+      "etab": "",
+      "ville": "Sousse",
+      "pays": "",
+      "contrat": "CDD terme fixe",
+      "discipline": "Proviseur F/H",
+      "date": "11/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4733217-chef-cheffe-d-etablissement-4023-sousse"
+    },
+    {
+      "id": 4732819,
+      "titre": "Professeur des écoles F/H - CASABLANCA - MAROC",
+      "etab": "",
+      "ville": "Casablanca",
+      "pays": "Maroc",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur des écoles F/H",
+      "date": "11/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4732819-professeur-des-ecoles-fh-casablanca-maroc-casablanca"
+    },
+    {
+      "id": 4732107,
+      "titre": "Professeur des écoles (F/H) - TIRANA - ALBANIE",
+      "etab": "",
+      "ville": "Lundër 1",
+      "pays": "Albanie",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur des écoles F/H",
+      "date": "10/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4732107-professeur-des-ecoles-fh-tirana-albanie-lunder-1"
+    },
     {
       "id": 4731649,
       "titre": "Coordinateur(trice) Chef(fe) de département d'EPS F/H - NEW YORK - USA",
@@ -111,17 +199,6 @@
       "discipline": "Professeur d'histoire géographie F/H",
       "date": "09/12/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4729107-professeur-de-lettres-histoire-geographie-cycle-3-fg-almaty-kazakhstan-almaty"
-    },
-    {
-      "id": 4729101,
-      "titre": "Lycée Descartes - Rabat - Conseiller Principal d'Éducation F/H",
-      "etab": "",
-      "ville": "Rabat",
-      "pays": "",
-      "contrat": "Contrat temporaire",
-      "discipline": "Conseiller principal d'éducation F/H",
-      "date": "09/12/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4729101-lycee-descartes-rabat-conseiller-principal-deducation-fh-rabat"
     },
     {
       "id": 4729093,
@@ -846,7 +923,7 @@
       "pays": "",
       "contrat": "CDD terme fixe",
       "discipline": "Professeur d’anglais F/H",
-      "date": "",
+      "date": "03/12/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4720727-poste-susceptible-detre-vacant-professeure-danglais-singapore"
     },
     {
@@ -1541,17 +1618,6 @@
       "discipline": "Professeur des écoles F/H",
       "date": "28/11/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4712692-professeur-des-ecoles-fh-vina-del-mar-chili-vina-del-mar"
-    },
-    {
-      "id": 4711918,
-      "titre": "Gestionnaire administratif et financier H/F - RABAT - MAROC",
-      "etab": "",
-      "ville": "Rabat",
-      "pays": "Maroc",
-      "contrat": "Contrat temporaire",
-      "discipline": "Gestionnaire matériel F/H",
-      "date": "27/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4711918-gestionnaire-administratif-et-financier-hf-rabat-maroc-rabat"
     },
     {
       "id": 4711370,
@@ -2643,17 +2709,6 @@
       "url": "https://talents.aefe.fr/fr/annonce/4695869-docente-de-espanol-para-escuela-primaria-fh-buenos-aires-argentine-c1428-bag"
     },
     {
-      "id": 4695867,
-      "titre": "Infirmier Scolaire F/H - LAGOS - NIGERIA",
-      "etab": "",
-      "ville": "Lagos",
-      "pays": "Nigéria",
-      "contrat": "Contrat temporaire",
-      "discipline": "Infirmier scolaire F/H",
-      "date": "16/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4695867-infirmier-scolaire-fh-lagos-nigeria-106104-lagos"
-    },
-    {
       "id": 4695857,
       "titre": "Docente de español para nivel inicial - F/H - BUENOS AIRES - ARGENTINE",
       "etab": "",
@@ -3094,17 +3149,6 @@
       "url": "https://talents.aefe.fr/fr/annonce/4681695-professeur-des-ecoles-primaire-fh-englewood-etats-unis-07631-englewood"
     },
     {
-      "id": 4681291,
-      "titre": "Directeur d’école primaire H/F – Dès le 01/01/2027 – CASABLANCA - MAROC",
-      "etab": "",
-      "ville": "Casablanca",
-      "pays": "Maroc",
-      "contrat": "Contrat permanent",
-      "discipline": "Directeur du primaire F/H",
-      "date": "05/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4681291-directeur-d-ecole-primaire-hf-des-le-01012027-casablanca-maroc-casablanca"
-    },
-    {
       "id": 4680729,
       "titre": "Professeur de Sciences Numériques et Technologie F/H - SANTA TECLA - EL SALVADOR",
       "etab": "",
@@ -3202,17 +3246,6 @@
       "discipline": "Professeur de mathématiques F/H",
       "date": "04/11/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4678755-enseignants-titulaires-professeur-de-mathematiques-fh-new-york-usa-10021-new-york"
-    },
-    {
-      "id": 4678525,
-      "titre": "URGENT Professeur en HGGSP et en SES - NEW DELHI - INDE",
-      "etab": "",
-      "ville": "New Delhi",
-      "pays": "Inde",
-      "contrat": "Contrat temporaire",
-      "discipline": "Professeur du second degré F/H",
-      "date": "04/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4678525-urgent-professeur-en-hggsp-et-en-ses-new-delhi-inde-110011-new-delhi"
     },
     {
       "id": 4677763,
@@ -3796,17 +3829,6 @@
       "discipline": "Professeur de sciences de la vie et de la terre F/H",
       "date": "15/10/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4648639-professeur-de-sciences-de-la-vie-et-de-la-terre-fh-santiago-chili-7630599-santiago"
-    },
-    {
-      "id": 4642261,
-      "titre": "Professeur du Second Degré EPS - F/H - DUBAI - EMIRATS ARABES UNIS",
-      "etab": "",
-      "ville": "Dubai",
-      "pays": "Émirats Arabes Unis",
-      "contrat": "Contrat permanent",
-      "discipline": "Professeur d'éducation physique et sportive F/H",
-      "date": "12/10/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4642261-professeur-du-second-degre-eps-fh-dubai-emirats-arabes-unis-dubai"
     },
     {
       "id": 4640489,
