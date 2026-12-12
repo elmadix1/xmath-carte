@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11 21:44",
+  "updated": "2026-12-12 20:25",
   "total": 216,
   "source": "MLF Monde",
   "offers": [
@@ -788,20 +788,6 @@
       "url": "https://recrutement.mlfmonde.org/3841_offre-emploi-cpe-faisant-de-fonction-de-proviseur-adjointproviseur-adjoint.html"
     },
     {
-      "id": 3919,
-      "titre": "Professeur certifié ou agrégé de lettres modernes ou de philosophie",
-      "etab": "",
-      "ville": "Ashgabat",
-      "pays": "Turkménistan",
-      "contrat": "",
-      "discipline": "",
-      "date": "13/11/2026",
-      "date_limite": "15/12/2026",
-      "date_prise": "01/09/2027",
-      "source": "MLF",
-      "url": "https://recrutement.mlfmonde.org/3919_offre-emploi-professeur-certifie-ou-agrege-de-lettres-modernes-ou-de-philosophie.html"
-    },
-    {
       "id": 3844,
       "titre": "Conseiller(ère) pédagogique (susceptible d'être vacant)",
       "etab": "",
@@ -1150,6 +1136,20 @@
       "date_prise": "01/09/2027",
       "source": "MLF",
       "url": "https://recrutement.mlfmonde.org/3794_offre-emploi-proviseur-poste-susceptible-detre-vacant.html"
+    },
+    {
+      "id": 3919,
+      "titre": "Professeur certifié ou agrégé de lettres modernes ou de philosophie",
+      "etab": "",
+      "ville": "Ashgabat",
+      "pays": "Turkménistan",
+      "contrat": "",
+      "discipline": "",
+      "date": "13/11/2026",
+      "date_limite": "15/01/2027",
+      "date_prise": "01/09/2027",
+      "source": "MLF",
+      "url": "https://recrutement.mlfmonde.org/3919_offre-emploi-professeur-certifie-ou-agrege-de-lettres-modernes-ou-de-philosophie.html"
     },
     {
       "id": 3937,

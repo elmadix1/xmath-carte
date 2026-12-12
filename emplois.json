@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11 21:44",
-  "total": 375,
+  "updated": "2026-12-12 20:25",
+  "total": 377,
   "offers": [
     {
       "id": 4734039,
@@ -43,7 +43,7 @@
       "pays": "",
       "contrat": "Contrat temporaire",
       "discipline": "Chargé du service numérique F/H",
-      "date": "11/12/2026",
+      "date": "",
       "url": "https://talents.aefe.fr/fr/annonce/4733915-technicienne-informatique-fh-dakar"
     },
     {
@@ -3728,7 +3728,7 @@
       "pays": "Sénégal",
       "contrat": "Contrat temporaire",
       "discipline": "professeur de lettres modernes F/H",
-      "date": "19/10/2026",
+      "date": "12/12/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4653489-professeur-du-second-degre-lettres-modernes-fh-saly-senegal-saly"
     },
     {
@@ -3906,6 +3906,28 @@
       "discipline": "Directeur Administratif et Financier F/H",
       "date": "23/11/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4623465-directeur-des-operations-fh-dusseldorf-allemagne-40237-dusseldorf"
+    },
+    {
+      "id": 4617389,
+      "titre": "Professeur du Second Degré d'histoire géographie F/H - SALY - SENEGAL",
+      "etab": "",
+      "ville": "Saly",
+      "pays": "Sénégal",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur d'histoire géographie F/H",
+      "date": "12/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4617389-professeur-du-second-degre-dhistoire-geographie-fh-saly-senegal-saly"
+    },
+    {
+      "id": 4617361,
+      "titre": "Professeur du Second Degré ANGLAIS F/H - SALY - SENEGAL",
+      "etab": "",
+      "ville": "Saly",
+      "pays": "Sénégal",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur du second degré F/H",
+      "date": "12/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4617361-professeur-du-second-degre-anglais-fh-saly-senegal-saly"
     },
     {
       "id": 4602435,
