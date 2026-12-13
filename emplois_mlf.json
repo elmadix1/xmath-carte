@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12 20:25",
-  "total": 216,
+  "updated": "2026-12-13 19:46",
+  "total": 217,
   "source": "MLF Monde",
   "offers": [
     {
@@ -299,7 +299,7 @@
     },
     {
       "id": 3830,
-      "titre": "1)\tDirectreur(trice) - Lycée international Balzac (Susceptible d'être vacant)",
+      "titre": "Directreur(trice) - Lycée international Balzac (Susceptible d'être vacant)",
       "etab": "",
       "ville": "Le Caire",
       "pays": "Égypte",
@@ -309,7 +309,7 @@
       "date_limite": "15/11/2026",
       "date_prise": "01/09/2027",
       "source": "MLF",
-      "url": "https://recrutement.mlfmonde.org/3830_offre-emploi-1-directreurtrice-lycee-international-balzac-susceptible-detre-vacant.html"
+      "url": "https://recrutement.mlfmonde.org/3830_offre-emploi-directreurtrice-lycee-international-balzac-susceptible-detre-vacant.html"
     },
     {
       "id": 3743,
@@ -2032,6 +2032,20 @@
       "date_prise": "01/09/2027",
       "source": "MLF",
       "url": "https://recrutement.mlfmonde.org/3809_offre-emploi-proviseure-au-lycee-francais-victor-hugo-de-djerba.html"
+    },
+    {
+      "id": 3975,
+      "titre": "DIRECTRICE MATERNELLE -  LYCEE INTERNATIONAL BALZAC",
+      "etab": "",
+      "ville": "Le Caire",
+      "pays": "Égypte",
+      "contrat": "",
+      "discipline": "",
+      "date": "13/12/2026",
+      "date_limite": "30/01/2027",
+      "date_prise": "01/09/2027",
+      "source": "MLF",
+      "url": "https://recrutement.mlfmonde.org/3975_offre-emploi-directrice-maternelle-lycee-international-balzac.html"
     },
     {
       "id": 3888,

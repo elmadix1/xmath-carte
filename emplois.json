@@ -1,7 +1,62 @@
 {
-  "updated": "2026-12-12 20:25",
-  "total": 377,
+  "updated": "2026-12-13 19:46",
+  "total": 380,
   "offers": [
+    {
+      "id": 4734325,
+      "titre": "Directeur de Maternelle F/H - Lycée international Balzac - Le Caire - Egypte",
+      "etab": "",
+      "ville": "Cairo",
+      "pays": "Égypte",
+      "contrat": "Contrat temporaire",
+      "discipline": "Directeur du primaire F/H",
+      "date": "13/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4734325-directeur-de-maternelle-fh-lycee-international-balzac-le-caire-egypte-cairo"
+    },
+    {
+      "id": 4734323,
+      "titre": "CPE F/F de Proviseur adjoint - Lycée international Balzac - Le Caire - Egypte",
+      "etab": "",
+      "ville": "Cairo",
+      "pays": "Égypte",
+      "contrat": "Contrat temporaire",
+      "discipline": "Proviseur adjoint F/H",
+      "date": "13/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4734323-cpe-ff-de-proviseur-adjoint-lycee-international-balzac-le-caire-egypte-cairo"
+    },
+    {
+      "id": 4734319,
+      "titre": "Professeur des écoles - F/H - LE CAIRE - EGYPTE",
+      "etab": "",
+      "ville": "Cairo",
+      "pays": "Égypte",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur des écoles F/H",
+      "date": "13/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4734319-professeur-des-ecoles-fh-le-caire-egypte-cairo"
+    },
+    {
+      "id": 4734317,
+      "titre": "Professeur du 2d Degré - Mathématiques F/H - lycée international Balzac du Caire",
+      "etab": "",
+      "ville": "Cairo",
+      "pays": "",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur de mathématiques F/H",
+      "date": "13/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4734317-professeur-du-2d-degre-mathematiques-fh-lycee-international-balzac-du-caire-cairo"
+    },
+    {
+      "id": 4734315,
+      "titre": "Professeur de SVT - F/H - LYCEE BALZAC - LE CAIRE - EGYPTE",
+      "etab": "",
+      "ville": "Cairo",
+      "pays": "Égypte",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur de sciences de la vie et de la terre F/H",
+      "date": "13/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4734315-professeur-de-svt-fh-lycee-balzac-le-caire-egypte-cairo"
+    },
     {
       "id": 4734039,
       "titre": "Directeur du secondaire (6e - Tle)",
@@ -43,7 +98,7 @@
       "pays": "",
       "contrat": "Contrat temporaire",
       "discipline": "Chargé du service numérique F/H",
-      "date": "",
+      "date": "11/12/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4733915-technicienne-informatique-fh-dakar"
     },
     {
@@ -3255,7 +3310,7 @@
       "pays": "",
       "contrat": "Contrat permanent",
       "discipline": "Professeur d'éducation physique et sportive F/H",
-      "date": "04/11/2026",
+      "date": "13/12/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4677763-professeur-du-second-degre-education-physique-et-sportive-fh-brazzaville-rdc-brazzaville"
     },
     {
@@ -4007,17 +4062,6 @@
       "url": "https://talents.aefe.fr/fr/annonce/4434919-professeur-du-second-degre-mathematiquessnt-fh-tirana-albanie-lunder-1"
     },
     {
-      "id": 4396003,
-      "titre": "Professeur Documentaliste - F/H - RIO DE JANEIRO - BRESIL",
-      "etab": "",
-      "ville": "Rio de Janeiro",
-      "pays": "Brésil",
-      "contrat": "Contrat permanent",
-      "discipline": "Professeur documentaliste F/H",
-      "date": "14/10/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4396003-professeur-documentaliste-fh-rio-de-janeiro-bresil-rio-de-janeiro"
-    },
-    {
       "id": 4331631,
       "titre": "Professeurs de Lettres modernes - F/H - ADDIS-ABEBA - ETHIOPIE",
       "etab": "",
@@ -4060,17 +4104,6 @@
       "discipline": "Professeur de mathématiques F/H",
       "date": "08/12/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4179993-professeur-du-second-degre-mathematiques-fh-los-angeles-etats-unis-91506-burbank"
-    },
-    {
-      "id": 4140109,
-      "titre": "Professeur de SVT - F/H - LYCEE BALZAC - LE CAIRE - EGYPTE",
-      "etab": "",
-      "ville": "Cairo",
-      "pays": "Égypte",
-      "contrat": "Contrat temporaire",
-      "discipline": "Professeur de sciences de la vie et de la terre F/H",
-      "date": "25/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4140109-professeur-de-svt-fh-lycee-balzac-le-caire-egypte-cairo"
     },
     {
       "id": 4083445,
