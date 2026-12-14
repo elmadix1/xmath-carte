@@ -1,7 +1,216 @@
 {
-  "updated": "2026-12-13 19:46",
-  "total": 380,
+  "updated": "2026-12-14 21:59",
+  "total": 393,
   "offers": [
+    {
+      "id": 4736095,
+      "titre": "Professeur d'Anglais (F/H) - MEDELLIN - COLOMBIE",
+      "etab": "",
+      "ville": "Envigado",
+      "pays": "Colombie",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur du second degré F/H",
+      "date": "14/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4736095-professeur-danglais-fh-medellin-colombie-055427-envigado"
+    },
+    {
+      "id": 4736087,
+      "titre": "Professeur du Sciences Physiques (F/H) - MEDELLIN - COLOMBIE",
+      "etab": "",
+      "ville": "Envigado",
+      "pays": "Colombie",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur du second degré F/H",
+      "date": "14/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4736087-professeur-du-sciences-physiques-fh-medellin-colombie-055427-envigado"
+    },
+    {
+      "id": 4735573,
+      "titre": "Professeur de technologie - F/H - TUNIS - TUNISIE",
+      "etab": "",
+      "ville": "Tunis",
+      "pays": "Tunisie",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur de technologie F/H",
+      "date": "14/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4735573-professeur-de-technologie-fh-tunis-tunisie-2037-tunis"
+    },
+    {
+      "id": 4735567,
+      "titre": "PROFESSEUR D'HISTOIRE ET GEOGRAPHIE - TUNIS - TUNISIE",
+      "etab": "",
+      "ville": "Tunis",
+      "pays": "Tunisie",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur d'histoire géographie F/H",
+      "date": "14/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4735567-professeur-dhistoire-et-geographie-tunis-tunisie-2037-tunis"
+    },
+    {
+      "id": 4735527,
+      "titre": "Professeur de Mathématiques - F/H - TUNIS - TUNISIE",
+      "etab": "",
+      "ville": "Tunis",
+      "pays": "Tunisie",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur de mathématiques F/H",
+      "date": "14/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4735527-professeur-de-mathematiques-fh-tunis-tunisie-2037-tunis"
+    },
+    {
+      "id": 4735505,
+      "titre": "Professeur du Second Degré de TSciences de l'ingénieur - F/H - TUNIS - TUNISIE",
+      "etab": "",
+      "ville": "Tunis",
+      "pays": "Tunisie",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur du second degré F/H",
+      "date": "14/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4735505-professeur-du-second-degre-de-tsciences-de-lingenieur-fh-tunis-tunisie-1053-tunis"
+    },
+    {
+      "id": 4735441,
+      "titre": "Professeur du Second Degré - Mathématiques F/H",
+      "etab": "",
+      "ville": "Salmiya",
+      "pays": "",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur de mathématiques F/H",
+      "date": "14/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4735441-professeur-du-second-degre-mathematiques-fh-salmiya"
+    },
+    {
+      "id": 4735385,
+      "titre": "Professeur du Second Degré - Physique Chimie F/H",
+      "etab": "",
+      "ville": "Salmiya",
+      "pays": "",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur de physique chimie F/H",
+      "date": "14/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4735385-professeur-du-second-degre-physique-chimie-fh-salmiya"
+    },
+    {
+      "id": 4735313,
+      "titre": "Professeur des écoles F/H",
+      "etab": "",
+      "ville": "Salmiya",
+      "pays": "",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur des écoles F/H",
+      "date": "14/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4735313-professeur-des-ecoles-fh-salmiya"
+    },
+    {
+      "id": 4735163,
+      "titre": "CHARGÉ.E DE MISSION ZONE EUROPE IBERIQUE - Remplacement",
+      "etab": "",
+      "ville": "Madrid",
+      "pays": "",
+      "contrat": "CDD sans terme fixe",
+      "discipline": "Chargé de communication F/H",
+      "date": "14/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4735163-charge-e-de-mission-zone-europe-iberique-remplacement-28001-madrid"
+    },
+    {
+      "id": 4734725,
+      "titre": "Professeur documentaliste - F/H - TUNIS - TUNISIE",
+      "etab": "",
+      "ville": "Tunis",
+      "pays": "Tunisie",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur documentaliste F/H",
+      "date": "14/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4734725-professeur-documentaliste-fh-tunis-tunisie-2037-tunis"
+    },
+    {
+      "id": 4734381,
+      "titre": "PROFESSEUR D'EPS_VIETNAM_HANOI_lycée Alexandre Yersin_suceptible d'être vacant",
+      "etab": "",
+      "ville": "Hà Nội",
+      "pays": "Vietnam",
+      "contrat": "CDD sans terme fixe",
+      "discipline": "Professeur d'éducation physique et sportive F/H",
+      "date": "14/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4734381-professeur-deps-vietnam-hanoi-lycee-alexandre-yersin-suceptible-detre-vacant-100000-ha-noi"
+    },
+    {
+      "id": 4734379,
+      "titre": "ASEM_VIETNAM_HANOI_lycée Alexandre Yersin/susceptible d'être vacant",
+      "etab": "",
+      "ville": "Hà Nội",
+      "pays": "Vietnam",
+      "contrat": "CDD sans terme fixe",
+      "discipline": "Aide maternelle F/H",
+      "date": "14/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4734379-asem-vietnam-hanoi-lycee-alexandre-yersinsusceptible-detre-vacant-100000-ha-noi"
+    },
+    {
+      "id": 4734377,
+      "titre": "PROFESSEUR D'ANGLAIS SIA LITTERATURE- VIETNAM_ HANOI_lycée Alexandre Yersin",
+      "etab": "",
+      "ville": "Hà Nội",
+      "pays": "Vietnam",
+      "contrat": "CDD sans terme fixe",
+      "discipline": "Professeur d’anglais américain F/H",
+      "date": "14/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4734377-professeur-danglais-sia-litterature-vietnam-hanoi-lycee-alexandre-yersin-100000-ha-noi"
+    },
+    {
+      "id": 4734375,
+      "titre": "PROFESSEUR D'ALLEMAND_VIETNAM_HANOI_lycée Alexandre Yersin",
+      "etab": "",
+      "ville": "Hà Nội",
+      "pays": "Vietnam",
+      "contrat": "CDD sans terme fixe",
+      "discipline": "Professeur d’allemand F/H",
+      "date": "14/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4734375-professeur-dallemand-vietnam-hanoi-lycee-alexandre-yersin-100000-ha-noi"
+    },
+    {
+      "id": 4734373,
+      "titre": "PROFESSEUR DOCUMENTALISTE_VIETNAM_HANOI_lycée Alexandre Yersin",
+      "etab": "",
+      "ville": "Hà Nội",
+      "pays": "Vietnam",
+      "contrat": "CDD sans terme fixe",
+      "discipline": "Professeur documentaliste F/H",
+      "date": "14/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4734373-professeur-documentaliste-vietnam-hanoi-lycee-alexandre-yersin-100000-ha-noi"
+    },
+    {
+      "id": 4734371,
+      "titre": "PROFESSEUR DES ECOLES_VIETNAM_HANOI_lycée Alexandre Yersin",
+      "etab": "",
+      "ville": "Hà Nội",
+      "pays": "Vietnam",
+      "contrat": "CDD sans terme fixe",
+      "discipline": "Professeur des écoles F/H",
+      "date": "14/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4734371-professeur-des-ecoles-vietnam-hanoi-lycee-alexandre-yersin-100000-ha-noi"
+    },
+    {
+      "id": 4734369,
+      "titre": "AED ASSISTANT D'EDUCATION_VIETNAM-HANOI-lycée Alexandre Yersin",
+      "etab": "",
+      "ville": "Hà Nội",
+      "pays": "Vietnam",
+      "contrat": "CDD sans terme fixe",
+      "discipline": "Assistant d'éducation F/H",
+      "date": "14/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4734369-aed-assistant-deducation-vietnam-hanoi-lycee-alexandre-yersin-100000-ha-noi"
+    },
+    {
+      "id": 4734365,
+      "titre": "Chef d'établissement",
+      "etab": "",
+      "ville": "Seoul",
+      "pays": "",
+      "contrat": "Contrat temporaire",
+      "discipline": "Proviseur F/H",
+      "date": "14/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4734365-chef-detablissement-seoul"
+    },
     {
       "id": 4734325,
       "titre": "Directeur de Maternelle F/H - Lycée international Balzac - Le Caire - Egypte",
@@ -147,14 +356,14 @@
     },
     {
       "id": 4731649,
-      "titre": "Coordinateur(trice) Chef(fe) de département d'EPS F/H - NEW YORK - USA",
+      "titre": "Coordinateur(trice) du département d'EPS F/H - NEW YORK - USA",
       "etab": "",
       "ville": "New York",
       "pays": "",
       "contrat": "Contrat permanent",
       "discipline": "Professeur d'éducation physique et sportive F/H",
       "date": "10/12/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4731649-coordinateurtrice-cheffe-de-departement-deps-fh-new-york-usa-10021-new-york"
+      "url": "https://talents.aefe.fr/fr/annonce/4731649-coordinateurtrice-du-departement-deps-fh-new-york-usa-10021-new-york"
     },
     {
       "id": 4730759,
@@ -751,17 +960,6 @@
       "url": "https://talents.aefe.fr/fr/annonce/4723603-professeure-dhistoire-geographie-college-6e-5e-4e-78727-austin"
     },
     {
-      "id": 4722553,
-      "titre": "Professeur de la langue ARABE (H/F) 2026/2027 au lycée Descartes -Rabat-Maroc",
-      "etab": "",
-      "ville": "Rabat",
-      "pays": "Maroc",
-      "contrat": "Contrat temporaire",
-      "discipline": "Professeur d’arabe F/H",
-      "date": "04/12/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4722553-professeur-de-la-langue-arabe-hf-20262027-au-lycee-descartes-rabat-maroc-rabat"
-    },
-    {
       "id": 4721445,
       "titre": "Professeur de Lettres Modernes ou Classiques",
       "etab": "",
@@ -1354,6 +1552,17 @@
       "discipline": "Professeur du second degré F/H",
       "date": "02/12/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4718249-professeur-de-lycee-economie-et-gestion-stmg-fh-moka-ile-maurice-moka"
+    },
+    {
+      "id": 4717375,
+      "titre": "Professeur du Second Degré - Histoire-géographie - Stagiaire",
+      "etab": "",
+      "ville": "Kinshasa",
+      "pays": "",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur du second degré F/H",
+      "date": "14/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4717375-professeur-du-second-degre-histoire-geographie-stagiaire-kinshasa"
     },
     {
       "id": 4717373,
@@ -3831,61 +4040,6 @@
       "url": "https://talents.aefe.fr/fr/annonce/4649063-professeur-des-ecoles-fh-lima-perou-15039-santiago-de-surco"
     },
     {
-      "id": 4648901,
-      "titre": "Professeur du Second Degré Espagnol F/H - SANTIAGO - CHILI",
-      "etab": "",
-      "ville": "Santiago",
-      "pays": "Chili",
-      "contrat": "Contrat permanent",
-      "discipline": "Professeur d’espagnol F/H",
-      "date": "15/10/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4648901-professeur-du-second-degre-espagnol-fh-santiago-chili-7630599-santiago"
-    },
-    {
-      "id": 4648849,
-      "titre": "Professeur des écoles F/H - CUSCO - PEROU",
-      "etab": "",
-      "ville": "Cusco",
-      "pays": "Pérou",
-      "contrat": "CDD sans terme fixe",
-      "discipline": "Professeur des écoles F/H",
-      "date": "15/10/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4648849-professeur-des-ecoles-fh-cusco-perou-08003-cusco"
-    },
-    {
-      "id": 4648801,
-      "titre": "Professeur du Second Degré Mathématiques F/H - SANTIAGO - CHILI",
-      "etab": "",
-      "ville": "Santiago",
-      "pays": "Chili",
-      "contrat": "Contrat temporaire",
-      "discipline": "Professeur de mathématiques F/H",
-      "date": "15/10/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4648801-professeur-du-second-degre-mathematiques-fh-santiago-chili-7630599-santiago"
-    },
-    {
-      "id": 4648779,
-      "titre": "Professeur de Sciences Économique et Sociales F/H - SANTIAGO - CHILI",
-      "etab": "",
-      "ville": "Santiago",
-      "pays": "Chili",
-      "contrat": "Contrat permanent",
-      "discipline": "Professeur d'histoire géographie F/H",
-      "date": "15/10/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4648779-professeur-de-sciences-economique-et-sociales-fh-santiago-chili-7630599-santiago"
-    },
-    {
-      "id": 4648639,
-      "titre": "Professeur de Sciences de la Vie et de la Terre F/H - SANTIAGO - CHILI",
-      "etab": "",
-      "ville": "Santiago",
-      "pays": "Chili",
-      "contrat": "Contrat temporaire",
-      "discipline": "Professeur de sciences de la vie et de la terre F/H",
-      "date": "15/10/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4648639-professeur-de-sciences-de-la-vie-et-de-la-terre-fh-santiago-chili-7630599-santiago"
-    },
-    {
       "id": 4640489,
       "titre": "Professeur de mathématiques F/H - KANKAN - GUINEE",
       "etab": "",
@@ -3928,17 +4082,6 @@
       "discipline": "Responsable pédagogique",
       "date": "01/11/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4640391-responsable-pedagogique-directeur-des-etudes-fh-kankan-guinee-kankan"
-    },
-    {
-      "id": 4630975,
-      "titre": "Professeur des écoles - F/H - TUNIS - TUNISIE",
-      "etab": "",
-      "ville": "Tunis",
-      "pays": "Tunisie",
-      "contrat": "Contrat permanent",
-      "discipline": "Professeur des écoles F/H",
-      "date": "19/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4630975-professeur-des-ecoles-fh-tunis-tunisie-1053-tunis"
     },
     {
       "id": 4630041,
