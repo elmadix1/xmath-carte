@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-16 15:49",
-  "total": 405,
+  "updated": "2026-12-16 23:24",
+  "total": 404,
   "offers": [
+    {
+      "id": 4740289,
+      "titre": "Directeur Exécutif",
+      "etab": "",
+      "ville": "Seoul",
+      "pays": "",
+      "contrat": "Contrat permanent",
+      "discipline": "Directeur Administratif et Financier F/H",
+      "date": "16/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4740289-directeur-executif-seoul"
+    },
     {
       "id": 4739631,
       "titre": "Professeur d'Anglais (F/H) - MEDELLIN - COLOMBIE",
@@ -1939,17 +1950,6 @@
       "url": "https://talents.aefe.fr/fr/annonce/4715035-professeur-du-second-degre-de-mathematiques-fh-los-angeles-etats-unis-90034-los-angeles"
     },
     {
-      "id": 4714977,
-      "titre": "Enseignant d'Histoire et de Lettres modernes au collège H/F - SAN DIEGO - USA",
-      "etab": "",
-      "ville": "San Diego",
-      "pays": "",
-      "contrat": "CDD terme fixe",
-      "discipline": "Professeur d'histoire géographie F/H",
-      "date": "30/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4714977-enseignant-dhistoire-et-de-lettres-modernes-au-college-hf-san-diego-usa-92037-san-diego"
-    },
-    {
       "id": 4714867,
       "titre": "Professeur d’éducation physique et sportive F/H - OTTAWA - CANADA",
       "etab": "",
@@ -3279,17 +3279,6 @@
       "discipline": "Professeur des écoles F/H",
       "date": "16/11/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4694531-professeur-des-ecoles-fh-bissau-guinee-bissau-bissau"
-    },
-    {
-      "id": 4694331,
-      "titre": "Gestionnaire du personnel et de la paie confirmé F/H - LVH - MARRAKECH -MAROC",
-      "etab": "",
-      "ville": "Marrakesh",
-      "pays": "Maroc",
-      "contrat": "Contrat permanent",
-      "discipline": "Assistant ressources humaines F/H",
-      "date": "16/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4694331-gestionnaire-du-personnel-et-de-la-paie-confirme-fh-lvh-marrakech-maroc-marrakesh"
     },
     {
       "id": 4693739,
