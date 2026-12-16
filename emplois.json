@@ -1,7 +1,117 @@
 {
-  "updated": "2026-12-16 00:58",
-  "total": 396,
+  "updated": "2026-12-16 15:49",
+  "total": 405,
   "offers": [
+    {
+      "id": 4739631,
+      "titre": "Professeur d'Anglais (F/H) - MEDELLIN - COLOMBIE",
+      "etab": "",
+      "ville": "Envigado",
+      "pays": "Colombie",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur des écoles F/H",
+      "date": "16/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4739631-professeur-danglais-fh-medellin-colombie-055427-envigado"
+    },
+    {
+      "id": 4739409,
+      "titre": "Professeur 1er degré: Motricité et EPS",
+      "etab": "",
+      "ville": "Alexandria Governorate",
+      "pays": "",
+      "contrat": "CDD terme fixe",
+      "discipline": "Professeur d'éducation physique et sportive F/H",
+      "date": "16/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4739409-professeur-1er-degre-motricite-et-eps-bab-shar"
+    },
+    {
+      "id": 4739293,
+      "titre": "Assistant d'Éducation - F/H - VILLE - PAYS",
+      "etab": "",
+      "ville": "Alexandria Governorate",
+      "pays": "",
+      "contrat": "CDD sans terme fixe",
+      "discipline": "Aide maternelle F/H",
+      "date": "16/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4739293-assistant-deducation-fh-ville-pays-bab-shar"
+    },
+    {
+      "id": 4739283,
+      "titre": "Professeur des écoles F/H élémentaire",
+      "etab": "",
+      "ville": "Alexandria Governorate",
+      "pays": "",
+      "contrat": "CDD terme fixe",
+      "discipline": "Professeur des écoles F/H",
+      "date": "16/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4739283-professeur-des-ecoles-fh-elementaire-bab-shar"
+    },
+    {
+      "id": 4739275,
+      "titre": "Professeur des écoles F/H maternelle",
+      "etab": "",
+      "ville": "Alexandria Governorate",
+      "pays": "",
+      "contrat": "CDD terme fixe",
+      "discipline": "Professeur des écoles F/H",
+      "date": "16/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4739275-professeur-des-ecoles-fh-maternelle-bab-shar"
+    },
+    {
+      "id": 4739265,
+      "titre": "Professeur des écoles F/H titulaire MEN français - DAKAR - SÉNÉGAL",
+      "etab": "",
+      "ville": "Dakar",
+      "pays": "Sénégal",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur des écoles F/H",
+      "date": "16/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4739265-professeur-des-ecoles-fh-titulaire-men-francais-dakar-senegal-dakar"
+    },
+    {
+      "id": 4739253,
+      "titre": "Professeur des écoles F/H titulaire MEN fr CAPEI - DAKAR - SÉNÉGAL",
+      "etab": "",
+      "ville": "Dakar",
+      "pays": "Sénégal",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur des écoles F/H",
+      "date": "16/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4739253-professeur-des-ecoles-fh-titulaire-men-fr-capei-dakar-senegal-dakar"
+    },
+    {
+      "id": 4739125,
+      "titre": "Professeur d'anglais au Primaire | Primary English Teacher - Part time - CDD",
+      "etab": "",
+      "ville": "England",
+      "pays": "",
+      "contrat": "CDD terme fixe",
+      "discipline": "Professeur d’anglais F/H",
+      "date": "16/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4739125-professeur-danglais-au-primaire-primary-english-teacher-part-time-cdd-greater-london"
+    },
+    {
+      "id": 4739121,
+      "titre": "PROFESSEUR D'ANGLAIS_VIETNAM_HANOI_lycée Alexandre Yersin_susc. d'être vacant",
+      "etab": "",
+      "ville": "Hà Nội",
+      "pays": "Vietnam",
+      "contrat": "CDD sans terme fixe",
+      "discipline": "Professeur d’anglais F/H",
+      "date": "16/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4739121-professeur-danglais-vietnam-hanoi-lycee-alexandre-yersin-susc-detre-vacant-100000-ha-noi"
+    },
+    {
+      "id": 4738693,
+      "titre": "Infirmier Scolaire F/H",
+      "etab": "",
+      "ville": "Bamako",
+      "pays": "",
+      "contrat": "Contrat temporaire",
+      "discipline": "Infirmier scolaire F/H",
+      "date": "16/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4738693-infirmier-scolaire-fh-bamako"
+    },
     {
       "id": 4738581,
       "titre": "Professeur(e) des Ecoles",
@@ -3257,17 +3367,6 @@
       "discipline": "Professeur de mathématiques F/H",
       "date": "15/12/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4689123-professeur-du-second-degre-mathematiques-fh-kinshasa-rdc-kinshasa"
-    },
-    {
-      "id": 4689053,
-      "titre": "Professeur du Second Degré Allemand F/H - HANOI - VIETNAM",
-      "etab": "",
-      "ville": "Hà Nội",
-      "pays": "Vietnam",
-      "contrat": "CDD terme fixe",
-      "discipline": "Professeur du second degré F/H",
-      "date": "12/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4689053-professeur-du-second-degre-allemand-fh-hanoi-vietnam-100000-ha-noi"
     },
     {
       "id": 4688745,
