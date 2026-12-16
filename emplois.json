@@ -1,7 +1,117 @@
 {
-  "updated": "2026-12-14 21:59",
-  "total": 393,
+  "updated": "2026-12-16 00:58",
+  "total": 396,
   "offers": [
+    {
+      "id": 4738581,
+      "titre": "Professeur(e) des Ecoles",
+      "etab": "",
+      "ville": "San Francisco",
+      "pays": "",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur des écoles F/H",
+      "date": "15/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4738581-professeure-des-ecoles-94102-san-francisco"
+    },
+    {
+      "id": 4738381,
+      "titre": "Le GSJC recherche un(e) Directeur(rice) du Primaire",
+      "etab": "",
+      "ville": "Rabat",
+      "pays": "",
+      "contrat": "Contrat permanent",
+      "discipline": "Directeur du primaire F/H",
+      "date": "15/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4738381-le-gsjc-recherche-une-directeurrice-du-primaire-rabat"
+    },
+    {
+      "id": 4738331,
+      "titre": "Professeur de mathématiques - F/H - Lycée Léon l'Africain - CASABLANCA - MAROC",
+      "etab": "",
+      "ville": "Casablanca",
+      "pays": "Maroc",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur de mathématiques F/H",
+      "date": "15/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4738331-professeur-de-mathematiques-fh-lycee-leon-lafricain-casablanca-maroc-20250-casablanca"
+    },
+    {
+      "id": 4738319,
+      "titre": "Professeur de Philosophie - pour le lycée Léon l'Africain de Casablanca",
+      "etab": "",
+      "ville": "Casablanca",
+      "pays": "",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur de philosophie F/H",
+      "date": "15/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4738319-professeur-de-philosophie-pour-le-lycee-leon-lafricain-de-casablanca-casablanca"
+    },
+    {
+      "id": 4738313,
+      "titre": "Professeur de mathématiques - F/H - CASABLANCA - MAROC",
+      "etab": "",
+      "ville": "Casablanca",
+      "pays": "Maroc",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur de mathématiques F/H",
+      "date": "15/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4738313-professeur-de-mathematiques-fh-casablanca-maroc-casablanca"
+    },
+    {
+      "id": 4737073,
+      "titre": "Professeur de Lettres Modernes – Poste susceptible d’être vacant",
+      "etab": "",
+      "ville": "Rabat",
+      "pays": "",
+      "contrat": "Contrat permanent",
+      "discipline": "professeur de lettres modernes F/H",
+      "date": "15/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4737073-professeur-de-lettres-modernes-poste-susceptible-d-etre-vacant-rabat"
+    },
+    {
+      "id": 4736951,
+      "titre": "Directeur du primaire F/H",
+      "etab": "",
+      "ville": "Sharm El-Sheikh",
+      "pays": "",
+      "contrat": "Contrat temporaire",
+      "discipline": "Directeur du primaire F/H",
+      "date": "15/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4736951-directeur-du-primaire-fh-sharm-el-sheikh"
+    },
+    {
+      "id": 4736833,
+      "titre": "Science Laboratory Cleaning and Support Assistant - Part Time Fixed Term Contrat",
+      "etab": "",
+      "ville": "England",
+      "pays": "",
+      "contrat": "CDD terme fixe",
+      "discipline": "Aide de laboratoire F/H",
+      "date": "15/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4736833-science-laboratory-cleaning-and-support-assistant-part-time-fixed-term-contrat-greater-london"
+    },
+    {
+      "id": 4736483,
+      "titre": "Professeur du Second Degré d'histoire géographie F/H",
+      "etab": "",
+      "ville": "Salmiya",
+      "pays": "",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur d'histoire géographie F/H",
+      "date": "15/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4736483-professeur-du-second-degre-dhistoire-geographie-fh-salmiya"
+    },
+    {
+      "id": 4736391,
+      "titre": "Professeur de lettres classiques – Français et latin (F/H) – OTTAWA, CANADA",
+      "etab": "",
+      "ville": "Ottawa",
+      "pays": "Canada",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur de lettres classiques F/H",
+      "date": "15/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4736391-professeur-de-lettres-classiques-francais-et-latin-fh-ottawa-canada-k1g-4a7-ottawa"
+    },
     {
       "id": 4736095,
       "titre": "Professeur d'Anglais (F/H) - MEDELLIN - COLOMBIE",
@@ -110,7 +220,7 @@
       "contrat": "CDD sans terme fixe",
       "discipline": "Chargé de communication F/H",
       "date": "14/12/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4735163-charge-e-de-mission-zone-europe-iberique-remplacement-28001-madrid"
+      "url": "https://talents.aefe.fr/fr/annonce/4735163-charge-e-de-mission-zone-europe-iberique-remplacement-28005-madrid"
     },
     {
       "id": 4734725,
@@ -191,14 +301,14 @@
     },
     {
       "id": 4734369,
-      "titre": "AED ASSISTANT D'EDUCATION_VIETNAM-HANOI-lycée Alexandre Yersin",
+      "titre": "AED_VIETNAM-HANOI-lycée Alexandre Yersin_susceptible d'être vacant",
       "etab": "",
       "ville": "Hà Nội",
       "pays": "Vietnam",
       "contrat": "CDD sans terme fixe",
       "discipline": "Assistant d'éducation F/H",
       "date": "14/12/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4734369-aed-assistant-deducation-vietnam-hanoi-lycee-alexandre-yersin-100000-ha-noi"
+      "url": "https://talents.aefe.fr/fr/annonce/4734369-aed-vietnam-hanoi-lycee-alexandre-yersin-susceptible-detre-vacant-100000-ha-noi"
     },
     {
       "id": 4734365,
@@ -716,17 +826,6 @@
       "discipline": "Professeur du second degré F/H",
       "date": "08/12/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4727633-postes-susceptibles-detre-vacants-professeur-e-du-second-degre-t2t-6g2-calgary"
-    },
-    {
-      "id": 4727551,
-      "titre": "Professeur de sciences économiques et sociales (SES) (F/H) – OTTAWA, CANADA",
-      "etab": "",
-      "ville": "Ottawa",
-      "pays": "Canada",
-      "contrat": "Contrat permanent",
-      "discipline": "Professeur Sciences économiques et sociales F/H",
-      "date": "08/12/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4727551-professeur-de-sciences-economiques-et-sociales-ses-fh-ottawa-canada-k1g-4a7-ottawa"
     },
     {
       "id": 4727493,
@@ -1552,17 +1651,6 @@
       "discipline": "Professeur du second degré F/H",
       "date": "02/12/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4718249-professeur-de-lycee-economie-et-gestion-stmg-fh-moka-ile-maurice-moka"
-    },
-    {
-      "id": 4717375,
-      "titre": "Professeur du Second Degré - Histoire-géographie - Stagiaire",
-      "etab": "",
-      "ville": "Kinshasa",
-      "pays": "",
-      "contrat": "Contrat temporaire",
-      "discipline": "Professeur du second degré F/H",
-      "date": "14/12/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4717375-professeur-du-second-degre-histoire-geographie-stagiaire-kinshasa"
     },
     {
       "id": 4717373,
@@ -2826,7 +2914,7 @@
       "pays": "Kazakhstan",
       "contrat": "Contrat temporaire",
       "discipline": "Professeur du second degré F/H",
-      "date": "18/11/2026",
+      "date": "15/12/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4698407-professeur-du-second-degre-hf-astana-kazakhstan-astana"
     },
     {
@@ -3158,6 +3246,17 @@
       "discipline": "Conseiller principal d'éducation F/H",
       "date": "12/11/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4690465-cpeconseiller-dorientation-psychologue-fh-bamako-mali-bamako"
+    },
+    {
+      "id": 4689123,
+      "titre": "Professeur du Second Degré - Mathématiques F/H - KINSHASA - RDC",
+      "etab": "",
+      "ville": "Kinshasa",
+      "pays": "",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur de mathématiques F/H",
+      "date": "15/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4689123-professeur-du-second-degre-mathematiques-fh-kinshasa-rdc-kinshasa"
     },
     {
       "id": 4689053,
@@ -3512,17 +3611,6 @@
       "url": "https://talents.aefe.fr/fr/annonce/4678755-enseignants-titulaires-professeur-de-mathematiques-fh-new-york-usa-10021-new-york"
     },
     {
-      "id": 4677763,
-      "titre": "Professeur du Second Degré Education Physique et Sportive F/H - BRAZZAVILLE -RDC",
-      "etab": "",
-      "ville": "Brazzaville",
-      "pays": "",
-      "contrat": "Contrat permanent",
-      "discipline": "Professeur d'éducation physique et sportive F/H",
-      "date": "13/12/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4677763-professeur-du-second-degre-education-physique-et-sportive-fh-brazzaville-rdc-brazzaville"
-    },
-    {
       "id": 4675891,
       "titre": "Professeur du Second Degré EPS F/H - ADDIS ABEBA - ETHIOPIE",
       "etab": "",
@@ -3820,17 +3908,6 @@
       "url": "https://talents.aefe.fr/fr/annonce/4664761-professeur-du-second-degre-mathematiques-fh-casablanca-maroc-casablanca"
     },
     {
-      "id": 4663015,
-      "titre": "Professeur de langue et littérature anglaise (H/F) - CDD - VAUBAN - LUXEMBOURG",
-      "etab": "",
-      "ville": "Luxembourg",
-      "pays": "Luxembourg",
-      "contrat": "Contrat temporaire",
-      "discipline": "Professeur d’anglais britannique F/H",
-      "date": "26/10/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4663015-professeur-de-langue-et-litterature-anglaise-hf-cdd-vauban-luxembourg-luxembourg"
-    },
-    {
       "id": 4662323,
       "titre": "Professeur de lettres au second degré - F/H - MUNICH - ALLEMAGNE",
       "etab": "",
@@ -3952,17 +4029,6 @@
       "url": "https://talents.aefe.fr/fr/annonce/4653825-professeur-des-ecoles-fh-houston-texas-etats-unis-77055-houston"
     },
     {
-      "id": 4653815,
-      "titre": "Professeur Certifié/Agrégé - Mathématiques - F/H - HOUSTON - TEXAS - ETATS UNIS",
-      "etab": "",
-      "ville": "Houston",
-      "pays": "États-Unis",
-      "contrat": "Contrat temporaire",
-      "discipline": "Professeur de mathématiques F/H",
-      "date": "19/10/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4653815-professeur-certifieagrege-mathematiques-fh-houston-texas-etats-unis-77055-houston"
-    },
-    {
       "id": 4653633,
       "titre": "Conseiller Principal d'Éducation (F/H) - Rentrée 2027 - NEW YORK - ETATS-UNIS",
       "etab": "",
@@ -4005,39 +4071,6 @@
       "discipline": "Professeur d’anglais F/H",
       "date": "10/12/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4651901-professeur-danglais-primaire-et-secondaire-fh-kyoto-japon-kyoto"
-    },
-    {
-      "id": 4650761,
-      "titre": "Professeur de Sciences Physiques et Chimie - F/H - LISBONNE - PORTUGAL",
-      "etab": "",
-      "ville": "Lisboa",
-      "pays": "Portugal",
-      "contrat": "Contrat permanent",
-      "discipline": "Professeur de physique chimie F/H",
-      "date": "16/10/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4650761-professeur-de-sciences-physiques-et-chimie-fh-lisbonne-portugal-1350-164-lisboa"
-    },
-    {
-      "id": 4649065,
-      "titre": "Professeur des écoles - F/H - ADELAIDE - AUSTRALIE",
-      "etab": "",
-      "ville": "Highgate",
-      "pays": "Australie",
-      "contrat": "Contrat temporaire",
-      "discipline": "Professeur des écoles F/H",
-      "date": "15/10/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4649065-professeur-des-ecoles-fh-adelaide-australie-5063-highgate"
-    },
-    {
-      "id": 4649063,
-      "titre": "Professeur des écoles F/H - LIMA - PEROU",
-      "etab": "",
-      "ville": "Santiago de Surco",
-      "pays": "Pérou",
-      "contrat": "Contrat temporaire",
-      "discipline": "Professeur des écoles F/H",
-      "date": "15/10/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4649063-professeur-des-ecoles-fh-lima-perou-15039-santiago-de-surco"
     },
     {
       "id": 4640489,
@@ -4300,7 +4333,7 @@
       "pays": "Allemagne",
       "contrat": "Contrat temporaire",
       "discipline": "Professeur des écoles F/H",
-      "date": "21/10/2026",
+      "date": "15/12/2026",
       "url": "https://talents.aefe.fr/fr/annonce/3799657-assistant-maternel-personnel-parlant-allemand-fh-munich-allemagne-81539-munchen"
     },
     {
@@ -4311,7 +4344,7 @@
       "pays": "Allemagne",
       "contrat": "Contrat temporaire",
       "discipline": "Professeur des écoles F/H",
-      "date": "21/10/2026",
+      "date": "15/12/2026",
       "url": "https://talents.aefe.fr/fr/annonce/3799639-educateurerzieher-personnel-parlant-allemand-fh-munich-allemagne-81539-munchen"
     },
     {

@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-14 22:00",
-  "total": 217,
+  "updated": "2026-12-16 00:58",
+  "total": 222,
   "source": "MLF Monde",
   "offers": [
     {
@@ -480,20 +480,6 @@
       "url": "https://recrutement.mlfmonde.org/3829_offre-emploi-personnel-de-direction-proviseure-le-caire-susceptible-detre-vacant.html"
     },
     {
-      "id": 3905,
-      "titre": "POSTE de SVT SUSCEPTIBLE D'ETRE VACANT",
-      "etab": "",
-      "ville": "Djeddah",
-      "pays": "Arabie Saoudite",
-      "contrat": "",
-      "discipline": "",
-      "date": "30/10/2026",
-      "date_limite": "30/11/2026",
-      "date_prise": "31/08/2027",
-      "source": "MLF",
-      "url": "https://recrutement.mlfmonde.org/3905_offre-emploi-poste-de-svt-susceptible-detre-vacant.html"
-    },
-    {
       "id": 3907,
       "titre": "poste Professeur d'arabe SUSCEPTIBLE D'ETRE VACANT",
       "etab": "",
@@ -506,20 +492,6 @@
       "date_prise": "31/08/2027",
       "source": "MLF",
       "url": "https://recrutement.mlfmonde.org/3907_offre-emploi-poste-professeur-darabe-susceptible-detre-vacant.html"
-    },
-    {
-      "id": 3908,
-      "titre": "POSTE DE PHILOSOPHIE SUSCEPTIBLE D'ETRE VACANT",
-      "etab": "",
-      "ville": "Djeddah",
-      "pays": "Arabie Saoudite",
-      "contrat": "",
-      "discipline": "",
-      "date": "30/10/2026",
-      "date_limite": "30/11/2026",
-      "date_prise": "31/08/2027",
-      "source": "MLF",
-      "url": "https://recrutement.mlfmonde.org/3908_offre-emploi-poste-de-philosophie-susceptible-detre-vacant.html"
     },
     {
       "id": 3909,
@@ -606,20 +578,6 @@
       "url": "https://recrutement.mlfmonde.org/3892_offre-emploi-professeur-des-ecoles-maternelle.html"
     },
     {
-      "id": 3893,
-      "titre": "Professeur d'histoire Géographie EMC",
-      "etab": "",
-      "ville": "Djeddah",
-      "pays": "Arabie Saoudite",
-      "contrat": "",
-      "discipline": "",
-      "date": "29/10/2026",
-      "date_limite": "01/12/2026",
-      "date_prise": "31/08/2027",
-      "source": "MLF",
-      "url": "https://recrutement.mlfmonde.org/3893_offre-emploi-professeur-dhistoire-geographie-emc.html"
-    },
-    {
       "id": 3894,
       "titre": "Professeur de SES",
       "etab": "",
@@ -674,20 +632,6 @@
       "date_prise": "31/08/2027",
       "source": "MLF",
       "url": "https://recrutement.mlfmonde.org/3897_offre-emploi-poste-vacant-eps.html"
-    },
-    {
-      "id": 3898,
-      "titre": "POSTE VACANT LETTRES MODERNES",
-      "etab": "",
-      "ville": "Djeddah",
-      "pays": "Arabie Saoudite",
-      "contrat": "",
-      "discipline": "",
-      "date": "29/10/2026",
-      "date_limite": "01/12/2026",
-      "date_prise": "30/08/2027",
-      "source": "MLF",
-      "url": "https://recrutement.mlfmonde.org/3898_offre-emploi-poste-vacant-lettres-modernes.html"
     },
     {
       "id": 3899,
@@ -858,6 +802,62 @@
       "url": "https://recrutement.mlfmonde.org/3945_offre-emploi-professeur-des-ecoles.html"
     },
     {
+      "id": 3893,
+      "titre": "Professeur d'histoire Géographie EMC",
+      "etab": "",
+      "ville": "Djeddah",
+      "pays": "Arabie Saoudite",
+      "contrat": "",
+      "discipline": "",
+      "date": "29/10/2026",
+      "date_limite": "22/12/2026",
+      "date_prise": "31/08/2027",
+      "source": "MLF",
+      "url": "https://recrutement.mlfmonde.org/3893_offre-emploi-professeur-dhistoire-geographie-emc.html"
+    },
+    {
+      "id": 3898,
+      "titre": "POSTE VACANT LETTRES MODERNES",
+      "etab": "",
+      "ville": "Djeddah",
+      "pays": "Arabie Saoudite",
+      "contrat": "",
+      "discipline": "",
+      "date": "29/10/2026",
+      "date_limite": "22/12/2026",
+      "date_prise": "30/08/2027",
+      "source": "MLF",
+      "url": "https://recrutement.mlfmonde.org/3898_offre-emploi-poste-vacant-lettres-modernes.html"
+    },
+    {
+      "id": 3905,
+      "titre": "POSTE de SVT SUSCEPTIBLE D'ETRE VACANT",
+      "etab": "",
+      "ville": "Djeddah",
+      "pays": "Arabie Saoudite",
+      "contrat": "",
+      "discipline": "",
+      "date": "30/10/2026",
+      "date_limite": "22/12/2026",
+      "date_prise": "31/08/2027",
+      "source": "MLF",
+      "url": "https://recrutement.mlfmonde.org/3905_offre-emploi-poste-de-svt-susceptible-detre-vacant.html"
+    },
+    {
+      "id": 3908,
+      "titre": "POSTE DE PHILOSOPHIE SUSCEPTIBLE D'ETRE VACANT",
+      "etab": "",
+      "ville": "Djeddah",
+      "pays": "Arabie Saoudite",
+      "contrat": "",
+      "discipline": "",
+      "date": "30/10/2026",
+      "date_limite": "22/12/2026",
+      "date_prise": "31/08/2027",
+      "source": "MLF",
+      "url": "https://recrutement.mlfmonde.org/3908_offre-emploi-poste-de-philosophie-susceptible-detre-vacant.html"
+    },
+    {
       "id": 3797,
       "titre": "Professeur.e de français/HG pour collège et lycée",
       "etab": "",
@@ -984,6 +984,20 @@
       "url": "https://recrutement.mlfmonde.org/3851_offre-emploi-professeur-certifie-ou-agrege-dhistoire-et-geographie-susceptible-detre-vacant.html"
     },
     {
+      "id": 3974,
+      "titre": "Directeur du secondaire (6e - Tle)",
+      "etab": "",
+      "ville": "Boston",
+      "pays": "États-Unis",
+      "contrat": "",
+      "discipline": "",
+      "date": "11/12/2026",
+      "date_limite": "04/01/2027",
+      "date_prise": "01/07/2027",
+      "source": "MLF",
+      "url": "https://recrutement.mlfmonde.org/3974_offre-emploi-directeur-du-secondaire-6e-tle.html"
+    },
+    {
       "id": 3834,
       "titre": "Professeur(e) d'anglais - Poste susceptible d'être vacant",
       "etab": "",
@@ -1080,6 +1094,20 @@
       "date_prise": "01/09/2027",
       "source": "MLF",
       "url": "https://recrutement.mlfmonde.org/3840_offre-emploi-conseillerere-pedagogique-1er-degre.html"
+    },
+    {
+      "id": 3973,
+      "titre": "Professeur(e) de Science de la Vie et de la Terre (SVT) au collège et lycée",
+      "etab": "",
+      "ville": "San Francisco",
+      "pays": "États-Unis",
+      "contrat": "",
+      "discipline": "",
+      "date": "09/12/2026",
+      "date_limite": "08/01/2027",
+      "date_prise": "18/08/2027",
+      "source": "MLF",
+      "url": "https://recrutement.mlfmonde.org/3973_offre-emploi-professeure-de-science-de-la-vie-et-de-la-terre-svt-au-college-et-lycee.html"
     },
     {
       "id": 3764,
@@ -2048,6 +2076,20 @@
       "url": "https://recrutement.mlfmonde.org/3975_offre-emploi-directrice-maternelle-lycee-international-balzac.html"
     },
     {
+      "id": 3972,
+      "titre": "Professeur d'arabe",
+      "etab": "",
+      "ville": "Casablanca",
+      "pays": "Maroc",
+      "contrat": "",
+      "discipline": "",
+      "date": "09/12/2026",
+      "date_limite": "30/01/2027",
+      "date_prise": "01/09/2027",
+      "source": "MLF",
+      "url": "https://recrutement.mlfmonde.org/3972_offre-emploi-professeur-darabe.html"
+    },
+    {
       "id": 3888,
       "titre": "Proviseur.e - au Lycée Français International Elite de Beyrouth",
       "etab": "",
@@ -2228,6 +2270,20 @@
       "date_prise": "01/09/2027",
       "source": "MLF",
       "url": "https://recrutement.mlfmonde.org/3936_offre-emploi-professeur-e-certifie-e-en-mathematiques.html"
+    },
+    {
+      "id": 3970,
+      "titre": "Professeur de lettres",
+      "etab": "",
+      "ville": "Lubumbashi",
+      "pays": "République Démocratique du Congo",
+      "contrat": "",
+      "discipline": "",
+      "date": "04/12/2026",
+      "date_limite": "12/02/2027",
+      "date_prise": "01/09/2027",
+      "source": "MLF",
+      "url": "https://recrutement.mlfmonde.org/3970_offre-emploi-professeur-de-lettres.html"
     },
     {
       "id": 3860,
@@ -2452,6 +2508,20 @@
       "date_prise": "01/09/2027",
       "source": "MLF",
       "url": "https://recrutement.mlfmonde.org/3884_offre-emploi-directeurrice-decole-au-lycee-francais-international-moliere-saragosse.html"
+    },
+    {
+      "id": 3976,
+      "titre": "Professeur du Second Degré H/F - ASTANA - KAZAKHSTAN",
+      "etab": "",
+      "ville": "Nour-Soultan",
+      "pays": "Kazakhstan",
+      "contrat": "",
+      "discipline": "",
+      "date": "15/12/2026",
+      "date_limite": "28/02/2027",
+      "date_prise": "01/08/2026",
+      "source": "MLF",
+      "url": "https://recrutement.mlfmonde.org/3976_offre-emploi-professeur-du-second-degre-hf-astana-kazakhstan.html"
     },
     {
       "id": 3916,
