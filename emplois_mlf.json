@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17 11:29",
-  "total": 223,
+  "updated": "2026-12-17 20:58",
+  "total": 224,
   "source": "MLF Monde",
   "offers": [
     {
@@ -86,6 +86,20 @@
       "date_prise": "02/10/2026",
       "source": "MLF",
       "url": "https://recrutement.mlfmonde.org/3790_offre-emploi-professeures-des-ecoles.html"
+    },
+    {
+      "id": 3762,
+      "titre": "Remplacement en CDD – Classe de CM1/CM2",
+      "etab": "",
+      "ville": "El Jadida",
+      "pays": "Maroc",
+      "contrat": "",
+      "discipline": "",
+      "date": "11/09/2026",
+      "date_limite": "31/10/2026",
+      "date_prise": "02/11/2026",
+      "source": "MLF",
+      "url": "https://recrutement.mlfmonde.org/3762_offre-emploi-remplacement-en-cdd-classe-de-cm1cm2.html"
     },
     {
       "id": 3745,
@@ -2468,6 +2482,20 @@
       "url": "https://recrutement.mlfmonde.org/3873_offre-emploi-professeur-des-ecoles.html"
     },
     {
+      "id": 3984,
+      "titre": "Professeur(e) des écoles",
+      "etab": "",
+      "ville": "El Jadida",
+      "pays": "Maroc",
+      "contrat": "",
+      "discipline": "",
+      "date": "17/12/2026",
+      "date_limite": "15/02/2027",
+      "date_prise": "01/09/2027",
+      "source": "MLF",
+      "url": "https://recrutement.mlfmonde.org/3984_offre-emploi-professeure-des-ecoles.html"
+    },
+    {
       "id": 3933,
       "titre": "Comptable",
       "etab": "",
@@ -2942,20 +2970,6 @@
       "date_prise": "01/09/2027",
       "source": "MLF",
       "url": "https://recrutement.mlfmonde.org/3910_offre-emploi-professeur-de-ses.html"
-    },
-    {
-      "id": 3762,
-      "titre": "Remplacement en CDD – Classe de CM1/CM2",
-      "etab": "",
-      "ville": "El Jadida",
-      "pays": "Maroc",
-      "contrat": "",
-      "discipline": "",
-      "date": "11/09/2026",
-      "date_limite": "23/04/2027",
-      "date_prise": "02/11/2026",
-      "source": "MLF",
-      "url": "https://recrutement.mlfmonde.org/3762_offre-emploi-remplacement-en-cdd-classe-de-cm1cm2.html"
     },
     {
       "id": 3852,

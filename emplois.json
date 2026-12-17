@@ -1,7 +1,95 @@
 {
-  "updated": "2026-12-17 11:29",
-  "total": 406,
+  "updated": "2026-12-17 20:58",
+  "total": 414,
   "offers": [
+    {
+      "id": 4742223,
+      "titre": "Professeur du Second Degré - Mathématiques F/H - Susceptible d'être vacant",
+      "etab": "",
+      "ville": "Villanueva de la Cañada",
+      "pays": "",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur de mathématiques F/H",
+      "date": "17/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4742223-professeur-du-second-degre-mathematiques-fh-susceptible-detre-vacant-28691-villanueva-de-la-canada"
+    },
+    {
+      "id": 4741859,
+      "titre": "Un Professeur d’histoire-géographie pour la SIB (H/F) - VAUBAN - LUXEMBOURG",
+      "etab": "",
+      "ville": "Luxembourg",
+      "pays": "Luxembourg",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur d'histoire géographie F/H",
+      "date": "17/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4741859-un-professeur-d-histoire-geographie-pour-la-sib-hf-vauban-luxembourg-luxembourg"
+    },
+    {
+      "id": 4741665,
+      "titre": "Professeur du Second Degré d'histoire géographie F/H - Susceptible d'être vacant",
+      "etab": "",
+      "ville": "Villanueva de la Cañada",
+      "pays": "",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur d'histoire géographie F/H",
+      "date": "17/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4741665-professeur-du-second-degre-dhistoire-geographie-fh-susceptible-detre-vacant-28691-villanueva-de-la-canada"
+    },
+    {
+      "id": 4741579,
+      "titre": "Professeur des écoles F/H - Cycle 2 - Rentrée 2027",
+      "etab": "",
+      "ville": "Luang Prabang",
+      "pays": "",
+      "contrat": "CDD terme fixe",
+      "discipline": "Professeur des écoles F/H",
+      "date": "17/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4741579-professeur-des-ecoles-fh-cycle-2-rentree-2027-luang-prabang"
+    },
+    {
+      "id": 4741557,
+      "titre": "Directeur d'école faisant fonction de chef d'établissement (susceptible vacant)",
+      "etab": "",
+      "ville": "Luang Prabang",
+      "pays": "",
+      "contrat": "CDD terme fixe",
+      "discipline": "Directeur du primaire F/H",
+      "date": "17/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4741557-directeur-decole-faisant-fonction-de-chef-detablissement-susceptible-vacant-luang-prabang"
+    },
+    {
+      "id": 4741533,
+      "titre": "Directeur d'école F/H, faisant fonction de chef d'établissement",
+      "etab": "",
+      "ville": "Luang Prabang",
+      "pays": "",
+      "contrat": "Contrat temporaire",
+      "discipline": "Directeur du primaire F/H",
+      "date": "17/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4741533-directeur-decole-fh-faisant-fonction-de-chef-detablissement-luang-prabang"
+    },
+    {
+      "id": 4741275,
+      "titre": "Professeur du Second Degré - Sciences de la Vie et de la Terre F/H",
+      "etab": "",
+      "ville": "Sarajevo",
+      "pays": "",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur de sciences de la vie et de la terre F/H",
+      "date": "17/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4741275-professeur-du-second-degre-sciences-de-la-vie-et-de-la-terre-fh-71000-sarajevo"
+    },
+    {
+      "id": 4741245,
+      "titre": "Professeur du Second Degré d'histoire géographie F/H",
+      "etab": "",
+      "ville": "Envigado",
+      "pays": "",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur d'histoire géographie F/H",
+      "date": "17/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4741245-professeur-du-second-degre-dhistoire-geographie-fh-055427-envigado"
+    },
     {
       "id": 4741035,
       "titre": "Enseignant spécialisé primaire (H/F) - CDI - VAUBAN - LUXEMBOURG",
@@ -1609,17 +1697,6 @@
       "url": "https://talents.aefe.fr/fr/annonce/4720499-poste-susceptible-detre-vacant-professeure-des-ecoles-anglophone-singapore"
     },
     {
-      "id": 4720479,
-      "titre": "Assistant d'Éducation - F/H - Barcelone - Espagne",
-      "etab": "",
-      "ville": "Barcelona",
-      "pays": "Espagne",
-      "contrat": "Contrat permanent",
-      "discipline": "Assistant d'éducation F/H",
-      "date": "03/12/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4720479-assistant-deducation-fh-barcelone-espagne-08034-barcelona"
-    },
-    {
       "id": 4720477,
       "titre": "[POSTE SUSCEPTIBLE D'ÊTRE VACANT] Professeur(e) des écoles francophone",
       "etab": "",
@@ -2102,17 +2179,6 @@
       "discipline": "Professeur de mathématiques F/H",
       "date": "29/11/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4712918-professeur-de-mathematiques-fh-lycee-leon-lafricain-rabat-maroc-rabat"
-    },
-    {
-      "id": 4712692,
-      "titre": "Professeur des écoles F/H - VIÑA DEL MAR - CHILI",
-      "etab": "",
-      "ville": "Viña del Mar",
-      "pays": "Chili",
-      "contrat": "Contrat permanent",
-      "discipline": "Professeur des écoles F/H",
-      "date": "28/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4712692-professeur-des-ecoles-fh-vina-del-mar-chili-vina-del-mar"
     },
     {
       "id": 4711370,
@@ -3325,6 +3391,17 @@
       "url": "https://talents.aefe.fr/fr/annonce/4693549-professeur-des-ecoles-fh-saly-senegal-saly"
     },
     {
+      "id": 4692599,
+      "titre": "Professeur des écoles F/H - AREQUIPA - PEROU",
+      "etab": "",
+      "ville": "Tiabaya",
+      "pays": "Pérou",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur des écoles F/H",
+      "date": "17/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4692599-professeur-des-ecoles-fh-arequipa-perou-tiabaya"
+    },
+    {
       "id": 4692253,
       "titre": "Professeur d’Histoire Géographie-EMC - F/H - MILAN - ITALIE",
       "etab": "",
@@ -3871,7 +3948,7 @@
       "pays": "",
       "contrat": "Contrat temporaire",
       "discipline": "professeur de lettres modernes F/H",
-      "date": "",
+      "date": "01/11/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4672867-professeur-du-second-degre-lettres-modernes-fh-busaiteen-bahrain-busaiteen"
     },
     {
@@ -3882,7 +3959,7 @@
       "pays": "Maroc",
       "contrat": "Contrat permanent",
       "discipline": "Assistant d'éducation F/H",
-      "date": "",
+      "date": "29/10/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4669469-assistant-deducation-fh-casablanca-maroc-casablanca"
     },
     {
@@ -4016,6 +4093,17 @@
       "discipline": "Professeur de mathématiques F/H",
       "date": "27/10/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4664761-professeur-du-second-degre-mathematiques-fh-casablanca-maroc-casablanca"
+    },
+    {
+      "id": 4663015,
+      "titre": "Professeur de langue et littérature anglaise (H/F) - CDD - VAUBAN - LUXEMBOURG",
+      "etab": "",
+      "ville": "Luxembourg",
+      "pays": "Luxembourg",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur d’anglais britannique F/H",
+      "date": "17/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4663015-professeur-de-langue-et-litterature-anglaise-hf-cdd-vauban-luxembourg-luxembourg"
     },
     {
       "id": 4662323,
