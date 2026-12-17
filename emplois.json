@@ -1,7 +1,51 @@
 {
-  "updated": "2026-12-16 23:24",
-  "total": 404,
+  "updated": "2026-12-17 11:29",
+  "total": 406,
   "offers": [
+    {
+      "id": 4741035,
+      "titre": "Enseignant spécialisé primaire (H/F) - CDI - VAUBAN - LUXEMBOURG",
+      "etab": "",
+      "ville": "Luxembourg",
+      "pays": "Luxembourg",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur des écoles F/H",
+      "date": "17/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4741035-enseignant-specialise-primaire-hf-cdi-vauban-luxembourg-luxembourg"
+    },
+    {
+      "id": 4740921,
+      "titre": "Enseignant Lettres (H/F) - CDI - VAUBAN - LUXEMBOURG",
+      "etab": "",
+      "ville": "Luxembourg",
+      "pays": "Luxembourg",
+      "contrat": "Contrat permanent",
+      "discipline": "professeur de lettres modernes F/H",
+      "date": "17/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4740921-enseignant-lettres-hf-cdi-vauban-luxembourg-luxembourg"
+    },
+    {
+      "id": 4740689,
+      "titre": "Enseignant Mathématiques (H/F) - CDD 1 an - VAUBAN - LUXEMBOURG",
+      "etab": "",
+      "ville": "Luxembourg",
+      "pays": "Luxembourg",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur de mathématiques F/H",
+      "date": "17/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4740689-enseignant-mathematiques-hf-cdd-1-an-vauban-luxembourg-luxembourg"
+    },
+    {
+      "id": 4740321,
+      "titre": "Professeur du Second Degré - Mathématiques F/H - LFA (ALEXANDRIE-EGYPTE)",
+      "etab": "",
+      "ville": "Alexandria",
+      "pays": "Égypte",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur de mathématiques F/H",
+      "date": "17/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4740321-professeur-du-second-degre-mathematiques-fh-lfa-alexandrie-egypte-alexandria"
+    },
     {
       "id": 4740289,
       "titre": "Directeur Exécutif",
@@ -1620,17 +1664,6 @@
       "url": "https://talents.aefe.fr/fr/annonce/4720405-poste-susceptible-detre-vacant-conseillerere-principale-deducation-cpe-singapore"
     },
     {
-      "id": 4720391,
-      "titre": "Professeur du Second Degré - ANGLAIS - ALEXANDRIE - ÉGYPTE",
-      "etab": "",
-      "ville": "Alexandria",
-      "pays": "Égypte",
-      "contrat": "Contrat temporaire",
-      "discipline": "Professeur d’anglais F/H",
-      "date": "03/12/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4720391-professeur-du-second-degre-anglais-alexandrie-egypte-alexandria"
-    },
-    {
       "id": 4720125,
       "titre": "[POSTE CONFIRMÉ] Professeur(e) documentaliste",
       "etab": "",
@@ -2907,17 +2940,6 @@
       "url": "https://talents.aefe.fr/fr/annonce/4701311-referent-dinternat-fh-moka-ile-maurice-moka"
     },
     {
-      "id": 4701309,
-      "titre": "Professeur du Second Degré de Mathématiques F/H - ALEXANDRIE - EGYPTE",
-      "etab": "",
-      "ville": "Alexandria",
-      "pays": "Égypte",
-      "contrat": "Contrat temporaire",
-      "discipline": "Professeur de mathématiques F/H",
-      "date": "20/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4701309-professeur-du-second-degre-de-mathematiques-fh-alexandrie-egypte-alexandria"
-    },
-    {
       "id": 4701305,
       "titre": "Professeur Documentaliste F/H - LA PAZ - BOLIVIE",
       "etab": "",
@@ -3849,7 +3871,7 @@
       "pays": "",
       "contrat": "Contrat temporaire",
       "discipline": "professeur de lettres modernes F/H",
-      "date": "01/11/2026",
+      "date": "",
       "url": "https://talents.aefe.fr/fr/annonce/4672867-professeur-du-second-degre-lettres-modernes-fh-busaiteen-bahrain-busaiteen"
     },
     {
@@ -3860,7 +3882,7 @@
       "pays": "Maroc",
       "contrat": "Contrat permanent",
       "discipline": "Assistant d'éducation F/H",
-      "date": "29/10/2026",
+      "date": "",
       "url": "https://talents.aefe.fr/fr/annonce/4669469-assistant-deducation-fh-casablanca-maroc-casablanca"
     },
     {
