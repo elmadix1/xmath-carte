@@ -1,7 +1,139 @@
 {
-  "updated": "2026-12-17 20:58",
-  "total": 414,
+  "updated": "2026-12-18 10:59",
+  "total": 427,
   "offers": [
+    {
+      "id": 4742815,
+      "titre": "Portugal - Lisbonne - CDD - 100% - Professeur du Second Degré allemand",
+      "etab": "",
+      "ville": "Lisboa",
+      "pays": "Portugal",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur du second degré F/H",
+      "date": "18/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4742815-portugal-lisbonne-cdd-100-professeur-du-second-degre-allemand-1070-103-lisboa"
+    },
+    {
+      "id": 4742793,
+      "titre": "Professeur d'EPS F/H - Poste susceptible d'être vacant",
+      "etab": "",
+      "ville": "Villanueva de la Cañada",
+      "pays": "",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur d'éducation physique et sportive F/H",
+      "date": "18/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4742793-professeur-deps-fh-poste-susceptible-detre-vacant-28691-villanueva-de-la-canada"
+    },
+    {
+      "id": 4742627,
+      "titre": "RENTREE 27/28 - Susceptible d'être vacant - PE - F/H - Kuala Lumpur, MALAISIE",
+      "etab": "",
+      "ville": "Kuala Lumpur",
+      "pays": "Malaisie",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur des écoles F/H",
+      "date": "18/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4742627-rentree-2728-susceptible-detre-vacant-pe-fh-kuala-lumpur-malaisie-kuala-lumpur"
+    },
+    {
+      "id": 4742331,
+      "titre": "RENTREE 27/28 - Susceptible d'être vacant - HG SI - F/H - Kuala Lumpur, MALAISIE",
+      "etab": "",
+      "ville": "Kuala Lumpur",
+      "pays": "Malaisie",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur d'histoire géographie F/H",
+      "date": "18/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4742331-rentree-2728-susceptible-detre-vacant-hg-si-fh-kuala-lumpur-malaisie-kuala-lumpur"
+    },
+    {
+      "id": 4742329,
+      "titre": "RENTREE 27/28 - Susceptible d'être vacant - Anglais - F/H - KL, MALAISIE",
+      "etab": "",
+      "ville": "Kuala Lumpur",
+      "pays": "Malaisie",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur du second degré F/H",
+      "date": "18/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4742329-rentree-2728-susceptible-detre-vacant-anglais-fh-kl-malaisie-kuala-lumpur"
+    },
+    {
+      "id": 4742325,
+      "titre": "RENTREE 27/28 - Professeur d'Espagnol - F/H - Kuala Lumpur, MALAISIE",
+      "etab": "",
+      "ville": "Kuala Lumpur",
+      "pays": "Malaisie",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur du second degré F/H",
+      "date": "18/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4742325-rentree-2728-professeur-despagnol-fh-kuala-lumpur-malaisie-kuala-lumpur"
+    },
+    {
+      "id": 4742321,
+      "titre": "RENTREE 27/28 - Susceptible d'être vacant - EPS - F/H - Kuala Lumpur, MALAISIE",
+      "etab": "",
+      "ville": "Kuala Lumpur",
+      "pays": "Malaisie",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur d'éducation physique et sportive F/H",
+      "date": "18/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4742321-rentree-2728-susceptible-detre-vacant-eps-fh-kuala-lumpur-malaisie-kuala-lumpur"
+    },
+    {
+      "id": 4742319,
+      "titre": "RENTREE 27/28 - Professeur de Physique-Chimie - F/H - Kuala Lumpur, MALAISIE",
+      "etab": "",
+      "ville": "Kuala Lumpur",
+      "pays": "Malaisie",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur de physique chimie F/H",
+      "date": "18/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4742319-rentree-2728-professeur-de-physique-chimie-fh-kuala-lumpur-malaisie-kuala-lumpur"
+    },
+    {
+      "id": 4742317,
+      "titre": "RENTREE 27/28 - Professeur des ecoles - F/H - Kuala Lumpur, MALAISIE",
+      "etab": "",
+      "ville": "Kuala Lumpur",
+      "pays": "Malaisie",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur des écoles F/H",
+      "date": "18/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4742317-rentree-2728-professeur-des-ecoles-fh-kuala-lumpur-malaisie-kuala-lumpur"
+    },
+    {
+      "id": 4742315,
+      "titre": "RENTREE 27/28 - Professeur de SVT - F/H - Kuala Lumpur, MALAISIE",
+      "etab": "",
+      "ville": "Kuala Lumpur",
+      "pays": "Malaisie",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur de sciences de la vie et de la terre F/H",
+      "date": "18/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4742315-rentree-2728-professeur-de-svt-fh-kuala-lumpur-malaisie-kuala-lumpur"
+    },
+    {
+      "id": 4742313,
+      "titre": "RENTREE 27/28 - Susceptible d'être vacant - MATHS - F/H - Kuala Lumpur, MALAISIE",
+      "etab": "",
+      "ville": "Kuala Lumpur",
+      "pays": "Malaisie",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur du second degré F/H",
+      "date": "18/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4742313-rentree-2728-susceptible-detre-vacant-maths-fh-kuala-lumpur-malaisie-kuala-lumpur"
+    },
+    {
+      "id": 4742263,
+      "titre": "Professeur du Second Degré - Lettres Modernes F/H",
+      "etab": "",
+      "ville": "Santa Cruz de la Sierra",
+      "pays": "",
+      "contrat": "Contrat permanent",
+      "discipline": "professeur de lettres modernes F/H",
+      "date": "17/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4742263-professeur-du-second-degre-lettres-modernes-fh-santa-cruz-de-la-sierra"
+    },
     {
       "id": 4742223,
       "titre": "Professeur du Second Degré - Mathématiques F/H - Susceptible d'être vacant",
@@ -268,14 +400,14 @@
     },
     {
       "id": 4738381,
-      "titre": "Le GSJC recherche un(e) Directeur(rice) du Primaire",
+      "titre": "Un(e) Directeur(rice) du Primaire",
       "etab": "",
       "ville": "Rabat",
       "pays": "",
       "contrat": "Contrat permanent",
       "discipline": "Directeur du primaire F/H",
       "date": "15/12/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4738381-le-gsjc-recherche-une-directeurrice-du-primaire-rabat"
+      "url": "https://talents.aefe.fr/fr/annonce/4738381-une-directeurrice-du-primaire-rabat"
     },
     {
       "id": 4738331,
@@ -4392,17 +4524,6 @@
       "url": "https://talents.aefe.fr/fr/annonce/4584639-referent-du-pole-ebep-fh-lycee-guebre-mariam-addis-abeba-ethiopie-addis-abeba"
     },
     {
-      "id": 4526903,
-      "titre": "Professeur de Sciences Numériques et Technologie F/H - TEGUCIGALPA - HONDURAS",
-      "etab": "",
-      "ville": "Tegucigalpa",
-      "pays": "Honduras",
-      "contrat": "Contrat permanent",
-      "discipline": "Professeur de Sciences Numériques et Technologie F/H",
-      "date": "04/12/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4526903-professeur-de-sciences-numeriques-et-technologie-fh-tegucigalpa-honduras-tegucigalpa"
-    },
-    {
       "id": 4515063,
       "titre": "Professeur des écoles - F/H - RIO DE JANEIRO - BRESIL",
       "etab": "",
@@ -4434,6 +4555,17 @@
       "discipline": "Professeur de mathématiques F/H",
       "date": "04/12/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4434919-professeur-du-second-degre-mathematiquessnt-fh-tirana-albanie-lunder-1"
+    },
+    {
+      "id": 4417605,
+      "titre": "Poste vacant de professeur de SVT - F/H - TEGUCIGALPA - HONDURAS",
+      "etab": "",
+      "ville": "Tegucigalpa",
+      "pays": "Honduras",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur de sciences de la vie et de la terre F/H",
+      "date": "17/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4417605-poste-vacant-de-professeur-de-svt-fh-tegucigalpa-honduras-tegucigalpa"
     },
     {
       "id": 4331631,
@@ -4544,6 +4676,17 @@
       "discipline": "Professeur des écoles F/H",
       "date": "15/12/2026",
       "url": "https://talents.aefe.fr/fr/annonce/3799639-educateurerzieher-personnel-parlant-allemand-fh-munich-allemagne-81539-munchen"
+    },
+    {
+      "id": 3413127,
+      "titre": "Poste vacant professeur d'histoire-géographie et français (F/H) - HONDURAS",
+      "etab": "",
+      "ville": "Tegucigalpa",
+      "pays": "Honduras",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur d'histoire géographie F/H",
+      "date": "17/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/3413127-poste-vacant-professeur-dhistoire-geographie-et-francais-fh-honduras-tegucigalpa"
     },
     {
       "id": 3344499,
