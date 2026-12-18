@@ -1,7 +1,150 @@
 {
-  "updated": "2026-12-18 10:59",
-  "total": 427,
+  "updated": "2026-12-18 21:00",
+  "total": 434,
   "offers": [
+    {
+      "id": 4744555,
+      "titre": "Professeur en élémentaire (H/F) - SEATTLE (SHORELINE) - ETATS-UNIS",
+      "etab": "",
+      "ville": "Shoreline",
+      "pays": "États-Unis",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur des écoles F/H",
+      "date": "18/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4744555-professeur-en-elementaire-hf-seattle-shoreline-etats-unis-98155-shoreline"
+    },
+    {
+      "id": 4744487,
+      "titre": "Professeur du Second Degré - Mathématiques F/H",
+      "etab": "",
+      "ville": "San Francisco",
+      "pays": "",
+      "contrat": "CDD terme fixe",
+      "discipline": "Professeur de mathématiques F/H",
+      "date": "18/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4744487-professeur-du-second-degre-mathematiques-fh-94122-san-francisco"
+    },
+    {
+      "id": 4744485,
+      "titre": "Professeur du Second Degré - Lettres Modernes F/H",
+      "etab": "",
+      "ville": "San Francisco",
+      "pays": "",
+      "contrat": "CDD terme fixe",
+      "discipline": "professeur de lettres modernes F/H",
+      "date": "18/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4744485-professeur-du-second-degre-lettres-modernes-fh-94122-san-francisco"
+    },
+    {
+      "id": 4744477,
+      "titre": "Professeur Documentaliste F/H",
+      "etab": "",
+      "ville": "San Francisco",
+      "pays": "",
+      "contrat": "CDD terme fixe",
+      "discipline": "Professeur documentaliste F/H",
+      "date": "18/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4744477-professeur-documentaliste-fh-94122-san-francisco"
+    },
+    {
+      "id": 4744459,
+      "titre": "Professeur(e) de lettres",
+      "etab": "",
+      "ville": "Praia",
+      "pays": "",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur du second degré F/H",
+      "date": "18/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4744459-professeure-de-lettres-praia"
+    },
+    {
+      "id": 4744445,
+      "titre": "Professeur des écoles - F/H - LOS ANGELES - ETATS UNIS",
+      "etab": "",
+      "ville": "Los Angeles",
+      "pays": "États-Unis",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur des écoles F/H",
+      "date": "18/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4744445-professeur-des-ecoles-fh-los-angeles-etats-unis-90034-los-angeles"
+    },
+    {
+      "id": 4744421,
+      "titre": "Professeur du Second Degré d'histoire géographie F/H",
+      "etab": "",
+      "ville": "Santa Cruz de la Sierra",
+      "pays": "",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur d'histoire géographie F/H",
+      "date": "18/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4744421-professeur-du-second-degre-dhistoire-geographie-fh-santa-cruz-de-la-sierra"
+    },
+    {
+      "id": 4744289,
+      "titre": "Professeur d'Espagnol F/H - NEW YORK - ETATS UNIS",
+      "etab": "",
+      "ville": "Mamaroneck",
+      "pays": "États-Unis",
+      "contrat": "CDD terme fixe",
+      "discipline": "Professeur d’espagnol F/H",
+      "date": "18/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4744289-professeur-despagnol-fh-new-york-etats-unis-mamaroneck"
+    },
+    {
+      "id": 4744277,
+      "titre": "Professeur de Physique-Chimie F/H - NEW YORK - ETATS UNIS",
+      "etab": "",
+      "ville": "Mamaroneck",
+      "pays": "États-Unis",
+      "contrat": "CDD terme fixe",
+      "discipline": "Professeur de physique chimie F/H",
+      "date": "18/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4744277-professeur-de-physique-chimie-fh-new-york-etats-unis-mamaroneck"
+    },
+    {
+      "id": 4744145,
+      "titre": "Professeur de Mathématiques F/H remplaçant - RIGA - LETTONIE",
+      "etab": "",
+      "ville": "Rīga",
+      "pays": "Lettonie",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur de mathématiques F/H",
+      "date": "18/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4744145-professeur-de-mathematiques-fh-remplacant-riga-lettonie-1013-riga"
+    },
+    {
+      "id": 4743705,
+      "titre": "Primary School Teachers | International Stream | September 2027",
+      "etab": "",
+      "ville": "England",
+      "pays": "",
+      "contrat": "CDD terme fixe",
+      "discipline": "Professeur des écoles F/H",
+      "date": "18/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4743705-primary-school-teachers-international-stream-september-2027-greater-london"
+    },
+    {
+      "id": 4743385,
+      "titre": "Enseignant Référent numérique (H/F) - VAUBAN - LUXEMBOURG",
+      "etab": "",
+      "ville": "Luxembourg",
+      "pays": "Luxembourg",
+      "contrat": "Contrat permanent",
+      "discipline": "Chargé du service numérique F/H",
+      "date": "18/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4743385-enseignant-referent-numerique-hf-vauban-luxembourg-luxembourg"
+    },
+    {
+      "id": 4743365,
+      "titre": "Professeur des écoles F/H",
+      "etab": "",
+      "ville": "Tegucigalpa",
+      "pays": "",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur des écoles F/H",
+      "date": "18/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4743365-professeur-des-ecoles-fh-tegucigalpa"
+    },
     {
       "id": 4742815,
       "titre": "Portugal - Lisbonne - CDD - 100% - Professeur du Second Degré allemand",
@@ -793,17 +936,6 @@
       "discipline": "Directeur Administratif et Financier F/H",
       "date": "11/12/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4733943-poste-de-daf-directeur-administratif-financier-en-contrat-local-lflp-aefe-106104-lagos"
-    },
-    {
-      "id": 4733915,
-      "titre": "Technicien(ne) informatique F/H",
-      "etab": "",
-      "ville": "Dakar",
-      "pays": "",
-      "contrat": "Contrat temporaire",
-      "discipline": "Chargé du service numérique F/H",
-      "date": "11/12/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4733915-technicienne-informatique-fh-dakar"
     },
     {
       "id": 4733811,
@@ -2368,17 +2500,6 @@
       "url": "https://talents.aefe.fr/fr/annonce/4710693-professeur-des-ecoles-fh-ottawa-canada-k1g-4a7-ottawa"
     },
     {
-      "id": 4710425,
-      "titre": "Conseiller principal d’éducation F/H - NICOSIE - CHYPRE",
-      "etab": "",
-      "ville": "Αγλαντζιά",
-      "pays": "Chypre",
-      "contrat": "Contrat permanent",
-      "discipline": "Conseiller principal d'éducation F/H",
-      "date": "26/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4710425-conseiller-principal-d-education-fh-nicosie-chypre-2121-%CE%B1%CE%B3%CE%BB%CE%B1%CE%BD%CF%84%CE%B6%CE%B9%CE%B1"
-    },
-    {
       "id": 4710423,
       "titre": "Professeur d'Allemand F/H - DUBAI - EMIRATS ARABES UNIS",
       "etab": "",
@@ -2610,17 +2731,6 @@
       "url": "https://talents.aefe.fr/fr/annonce/4710247-professeur-des-ecoles-fh-tunis-tunisie-1053-tunis"
     },
     {
-      "id": 4710185,
-      "titre": "Responsable Marketing & Communication F/H - NICOSIE - CHYPRE",
-      "etab": "",
-      "ville": "Αγλαντζιά",
-      "pays": "Chypre",
-      "contrat": "Contrat permanent",
-      "discipline": "Chargé de communication F/H",
-      "date": "26/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4710185-responsable-marketing-communication-fh-nicosie-chypre-2121-%CE%B1%CE%B3%CE%BB%CE%B1%CE%BD%CF%84%CE%B6%CE%B9%CE%B1"
-    },
-    {
       "id": 4710127,
       "titre": "Agent spécialisé des écoles maternelles ASEM F/H - AGLANTSIA - CHYPRE",
       "etab": "",
@@ -2633,14 +2743,14 @@
     },
     {
       "id": 4710087,
-      "titre": "Professeur des écoles F/H - NICOSIE - CHYPRE",
+      "titre": "Professeur des écoles F/H - LIMASSOL - CHYPRE",
       "etab": "",
       "ville": "Limassol",
       "pays": "Chypre",
       "contrat": "Contrat permanent",
       "discipline": "Professeur des écoles F/H",
       "date": "26/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4710087-professeur-des-ecoles-fh-nicosie-chypre-limassol"
+      "url": "https://talents.aefe.fr/fr/annonce/4710087-professeur-des-ecoles-fh-limassol-chypre-limassol"
     },
     {
       "id": 4710029,
@@ -4239,14 +4349,14 @@
     },
     {
       "id": 4662323,
-      "titre": "Professeur de lettres au second degré - F/H - MUNICH - ALLEMAGNE",
+      "titre": "Remplacement / Professeur de lettres au second degré - F/H - MUNICH - ALLEMAGNE",
       "etab": "",
       "ville": "München",
       "pays": "Allemagne",
       "contrat": "Contrat temporaire",
       "discipline": "Professeur du second degré F/H",
-      "date": "26/10/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4662323-professeur-de-lettres-au-second-degre-fh-munich-allemagne-81373-munchen"
+      "date": "18/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4662323-remplacement-professeur-de-lettres-au-second-degre-fh-munich-allemagne-81373-munchen"
     },
     {
       "id": 4659267,
@@ -4359,28 +4469,6 @@
       "url": "https://talents.aefe.fr/fr/annonce/4653825-professeur-des-ecoles-fh-houston-texas-etats-unis-77055-houston"
     },
     {
-      "id": 4653633,
-      "titre": "Conseiller Principal d'Éducation (F/H) - Rentrée 2027 - NEW YORK - ETATS-UNIS",
-      "etab": "",
-      "ville": "New York",
-      "pays": "États-Unis",
-      "contrat": "Contrat permanent",
-      "discipline": "Conseiller principal d'éducation F/H",
-      "date": "19/10/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4653633-conseiller-principal-deducation-fh-rentree-2027-new-york-etats-unis-10017-new-york"
-    },
-    {
-      "id": 4653589,
-      "titre": "Professeur de physique chimie - F/H - SFAX - TUNISIE",
-      "etab": "",
-      "ville": "Sfax",
-      "pays": "Tunisie",
-      "contrat": "Contrat temporaire",
-      "discipline": "Professeur de physique chimie F/H",
-      "date": "19/10/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4653589-professeur-de-physique-chimie-fh-sfax-tunisie-sfax"
-    },
-    {
       "id": 4653489,
       "titre": "Professeur du Second Degré - Lettres Modernes (F/H) - SALY - SENEGAL",
       "etab": "",
@@ -4445,17 +4533,6 @@
       "discipline": "Responsable pédagogique",
       "date": "01/11/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4640391-responsable-pedagogique-directeur-des-etudes-fh-kankan-guinee-kankan"
-    },
-    {
-      "id": 4630041,
-      "titre": "Assistant de gestion budgétaire - IRF ZECO temps plein- F/H - MUNICH - ALLEMAGNE",
-      "etab": "",
-      "ville": "München",
-      "pays": "Allemagne",
-      "contrat": "Contrat temporaire",
-      "discipline": "Secrétaire / assistant F/H",
-      "date": "30/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4630041-assistant-de-gestion-budgetaire-irf-zeco-temps-plein-fh-munich-allemagne-81373-munchen"
     },
     {
       "id": 4623465,
