@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18 21:00",
+  "updated": "2026-12-19 10:32",
   "total": 224,
   "source": "MLF Monde",
   "offers": [
@@ -998,6 +998,20 @@
       "url": "https://recrutement.mlfmonde.org/3851_offre-emploi-professeur-certifie-ou-agrege-dhistoire-et-geographie-susceptible-detre-vacant.html"
     },
     {
+      "id": 3973,
+      "titre": "Professeur(e) de Science de la Vie et de la Terre (SVT) au collège et lycée",
+      "etab": "",
+      "ville": "San Francisco",
+      "pays": "États-Unis",
+      "contrat": "",
+      "discipline": "",
+      "date": "09/12/2026",
+      "date_limite": "01/01/2027",
+      "date_prise": "18/08/2027",
+      "source": "MLF",
+      "url": "https://recrutement.mlfmonde.org/3973_offre-emploi-professeure-de-science-de-la-vie-et-de-la-terre-svt-au-college-et-lycee.html"
+    },
+    {
       "id": 3974,
       "titre": "Directeur du secondaire (6e - Tle)",
       "etab": "",
@@ -1108,20 +1122,6 @@
       "date_prise": "01/09/2027",
       "source": "MLF",
       "url": "https://recrutement.mlfmonde.org/3840_offre-emploi-conseillerere-pedagogique-1er-degre.html"
-    },
-    {
-      "id": 3973,
-      "titre": "Professeur(e) de Science de la Vie et de la Terre (SVT) au collège et lycée",
-      "etab": "",
-      "ville": "San Francisco",
-      "pays": "États-Unis",
-      "contrat": "",
-      "discipline": "",
-      "date": "09/12/2026",
-      "date_limite": "08/01/2027",
-      "date_prise": "18/08/2027",
-      "source": "MLF",
-      "url": "https://recrutement.mlfmonde.org/3973_offre-emploi-professeure-de-science-de-la-vie-et-de-la-terre-svt-au-college-et-lycee.html"
     },
     {
       "id": 3764,

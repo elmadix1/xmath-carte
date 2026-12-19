@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-18 21:00",
-  "total": 434,
+  "updated": "2026-12-19 10:32",
+  "total": 430,
   "offers": [
+    {
+      "id": 4744581,
+      "titre": "Professeur du 2e degré Sciences Physique Chimie (F/H) - CALGARY - CANADA",
+      "etab": "",
+      "ville": "Calgary",
+      "pays": "Canada",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur de physique chimie F/H",
+      "date": "18/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4744581-professeur-du-2e-degre-sciences-physique-chimie-fh-calgary-canada-t2t-6g2-calgary"
+    },
     {
       "id": 4744555,
       "titre": "Professeur en élémentaire (H/F) - SEATTLE (SHORELINE) - ETATS-UNIS",
@@ -3281,17 +3292,6 @@
       "url": "https://talents.aefe.fr/fr/annonce/4701219-professeur-des-ecoles-fh-chicago-etats-unis-60640-chicago"
     },
     {
-      "id": 4701161,
-      "titre": "Professeur du Second Degré - Physique Chimie F/H - LOS ANGELES - USA",
-      "etab": "",
-      "ville": "Los Angeles",
-      "pays": "",
-      "contrat": "Contrat temporaire",
-      "discipline": "Professeur de physique chimie F/H",
-      "date": "19/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4701161-professeur-du-second-degre-physique-chimie-fh-los-angeles-usa-90034-los-angeles"
-    },
-    {
       "id": 4700441,
       "titre": "Primary english teacher -Enseignant anglais primaire F/H - AMSTERDAM - PAYS-BAS",
       "etab": "",
@@ -4423,50 +4423,6 @@
       "discipline": "Professeur de mathématiques F/H",
       "date": "13/11/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4654145-professeur-de-lycee-mathematiques-nsi-fh-moka-ile-maurice-moka"
-    },
-    {
-      "id": 4653887,
-      "titre": "Professeur du Second Degré Mathématiques F/H - HOUMT SOUK - TUNISIE",
-      "etab": "",
-      "ville": "Houmt Souk",
-      "pays": "Tunisie",
-      "contrat": "Contrat temporaire",
-      "discipline": "Professeur de mathématiques F/H",
-      "date": "20/10/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4653887-professeur-du-second-degre-mathematiques-fh-houmt-souk-tunisie-4180-houmt-souk"
-    },
-    {
-      "id": 4653831,
-      "titre": "Professeur de Lettres Modernes (Susceptible d’être vacant) F/H - HOUSTON - USA",
-      "etab": "",
-      "ville": "Houston",
-      "pays": "",
-      "contrat": "Contrat temporaire",
-      "discipline": "professeur de lettres modernes F/H",
-      "date": "19/10/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4653831-professeur-de-lettres-modernes-susceptible-d-etre-vacant-fh-houston-usa-77055-houston"
-    },
-    {
-      "id": 4653829,
-      "titre": "Professeur du Second Degré Histoire-Géographie (F/H) - HOUSTON - ÉTATS-UNIS",
-      "etab": "",
-      "ville": "Houston",
-      "pays": "États-Unis",
-      "contrat": "Contrat temporaire",
-      "discipline": "Professeur d'histoire géographie F/H",
-      "date": "19/10/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4653829-professeur-du-second-degre-histoire-geographie-fh-houston-etats-unis-77055-houston"
-    },
-    {
-      "id": 4653825,
-      "titre": "Professeur des écoles - F/H - HOUSTON - TEXAS - ETATS UNIS",
-      "etab": "",
-      "ville": "Houston",
-      "pays": "États-Unis",
-      "contrat": "Contrat temporaire",
-      "discipline": "Professeur des écoles F/H",
-      "date": "19/10/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4653825-professeur-des-ecoles-fh-houston-texas-etats-unis-77055-houston"
     },
     {
       "id": 4653489,
