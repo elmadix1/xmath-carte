@@ -1,7 +1,29 @@
 {
-  "updated": "2026-12-20 10:37",
-  "total": 425,
+  "updated": "2026-12-20 20:29",
+  "total": 427,
   "offers": [
+    {
+      "id": 4744945,
+      "titre": "Directeur du primaire F/H",
+      "etab": "",
+      "ville": "Nouakchott",
+      "pays": "",
+      "contrat": "",
+      "discipline": "",
+      "date": "20/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4744945-directeur-du-primaire-fh-nouakchott"
+    },
+    {
+      "id": 4744885,
+      "titre": "Professeur-2d Degré - Physique Chimie F/H - Lycée inernational Balzac - Le Caire",
+      "etab": "",
+      "ville": "Cairo",
+      "pays": "",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur de physique chimie F/H",
+      "date": "20/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4744885-professeur-2d-degre-physique-chimie-fh-lycee-inernational-balzac-le-caire-cairo"
+    },
     {
       "id": 4744581,
       "titre": "Professeur du 2e degré Sciences Physique Chimie (F/H) - CALGARY - CANADA",
