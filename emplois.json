@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-20 20:29",
-  "total": 427,
+  "updated": "2026-12-21 12:37",
+  "total": 424,
   "offers": [
+    {
+      "id": 4745231,
+      "titre": "Professeur du Second Degré - Philosophie F/H - Tunis - TUNISIE",
+      "etab": "",
+      "ville": "Tunis",
+      "pays": "Tunisie",
+      "contrat": "CDD sans terme fixe",
+      "discipline": "Professeur de philosophie F/H",
+      "date": "21/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4745231-professeur-du-second-degre-philosophie-fh-tunis-tunisie-1002-tunis"
+    },
     {
       "id": 4744945,
       "titre": "Directeur du primaire F/H",
@@ -375,17 +386,6 @@
       "discipline": "Directeur du primaire F/H",
       "date": "17/12/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4741533-directeur-decole-fh-faisant-fonction-de-chef-detablissement-luang-prabang"
-    },
-    {
-      "id": 4741275,
-      "titre": "Professeur du Second Degré - Sciences de la Vie et de la Terre F/H",
-      "etab": "",
-      "ville": "Sarajevo",
-      "pays": "",
-      "contrat": "Contrat temporaire",
-      "discipline": "Professeur de sciences de la vie et de la terre F/H",
-      "date": "17/12/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4741275-professeur-du-second-degre-sciences-de-la-vie-et-de-la-terre-fh-71000-sarajevo"
     },
     {
       "id": 4741245,
@@ -1741,17 +1741,6 @@
       "url": "https://talents.aefe.fr/fr/annonce/4721307-professeur-despagnol-primaire-fh-asuncion"
     },
     {
-      "id": 4720907,
-      "titre": "Professeur du Second Degré - SVT F/H - MADRID - ESPAGNE",
-      "etab": "",
-      "ville": "Madrid",
-      "pays": "Espagne",
-      "contrat": "Contrat temporaire",
-      "discipline": "Professeur de sciences de la vie et de la terre F/H",
-      "date": "03/12/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4720907-professeur-du-second-degre-svt-fh-madrid-espagne-28043-madrid"
-    },
-    {
       "id": 4720801,
       "titre": "[POSTE CONFIRMÉ] Enseignant(e) référent(e) GAIN",
       "etab": "",
@@ -2047,17 +2036,6 @@
       "discipline": "Professeur documentaliste F/H",
       "date": "03/12/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4720125-poste-confirme-professeure-documentaliste-singapore"
-    },
-    {
-      "id": 4720027,
-      "titre": "Professeur du Second Degré - Sciences Physiques et Chimie F/H - MADRID - ESPAGNE",
-      "etab": "",
-      "ville": "Madrid",
-      "pays": "Espagne",
-      "contrat": "Contrat temporaire",
-      "discipline": "Professeur de physique chimie F/H",
-      "date": "03/12/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4720027-professeur-du-second-degre-sciences-physiques-et-chimie-fh-madrid-espagne-28043-madrid"
     },
     {
       "id": 4719445,
@@ -3708,17 +3686,6 @@
       "discipline": "Conseiller principal d'éducation F/H",
       "date": "12/11/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4690465-cpeconseiller-dorientation-psychologue-fh-bamako-mali-bamako"
-    },
-    {
-      "id": 4689123,
-      "titre": "Professeur du Second Degré - Mathématiques F/H - KINSHASA - RDC",
-      "etab": "",
-      "ville": "Kinshasa",
-      "pays": "",
-      "contrat": "Contrat temporaire",
-      "discipline": "Professeur de mathématiques F/H",
-      "date": "15/12/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4689123-professeur-du-second-degre-mathematiques-fh-kinshasa-rdc-kinshasa"
     },
     {
       "id": 4688745,
