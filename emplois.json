@@ -1,7 +1,51 @@
 {
-  "updated": "2026-12-22 12:26",
-  "total": 422,
+  "updated": "2026-12-22 21:54",
+  "total": 423,
   "offers": [
+    {
+      "id": 4748307,
+      "titre": "Professeur des écoles F/H - ZAKIA - MEXIQUE pour le 11 Janvier 2027",
+      "etab": "",
+      "ville": "Zakia",
+      "pays": "Mexique",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur des écoles F/H",
+      "date": "22/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4748307-professeur-des-ecoles-fh-zakia-mexique-pour-le-11-janvier-2027-76269-zakia"
+    },
+    {
+      "id": 4748071,
+      "titre": "Professeur des écoles anglophone -Rentrée scolaire 2027-2028",
+      "etab": "",
+      "ville": "Rabat",
+      "pays": "",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur d’anglais F/H",
+      "date": "22/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4748071-professeur-des-ecoles-anglophone-rentree-scolaire-2027-2028-rabat"
+    },
+    {
+      "id": 4748019,
+      "titre": "Professeur des écoles F/H- Rentrée scolaire 2027-2028",
+      "etab": "",
+      "ville": "Rabat",
+      "pays": "",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur des écoles F/H",
+      "date": "22/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4748019-professeur-des-ecoles-fh-rentree-scolaire-2027-2028-rabat"
+    },
+    {
+      "id": 4747995,
+      "titre": "Professeur(e) de Mathématiques F/H – Rentrée scolaire 2027-2028",
+      "etab": "",
+      "ville": "Rabat",
+      "pays": "",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur de mathématiques F/H",
+      "date": "22/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4747995-professeure-de-mathematiques-fh-rentree-scolaire-2027-2028-rabat"
+    },
     {
       "id": 4746253,
       "titre": "Conseiller d'orientation (H/F) - CDI 40h - VAUBAN - LUXEMBOURG",
@@ -631,14 +675,14 @@
     },
     {
       "id": 4737073,
-      "titre": "Professeur de Lettres Modernes – Poste susceptible d’être vacant",
+      "titre": "Professeur de Lettres Modernes – Rentrée scolaire 2027-2028",
       "etab": "",
       "ville": "Rabat",
       "pays": "",
       "contrat": "Contrat permanent",
       "discipline": "professeur de lettres modernes F/H",
       "date": "15/12/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4737073-professeur-de-lettres-modernes-poste-susceptible-d-etre-vacant-rabat"
+      "url": "https://talents.aefe.fr/fr/annonce/4737073-professeur-de-lettres-modernes-rentree-scolaire-2027-2028-rabat"
     },
     {
       "id": 4736951,
@@ -1453,17 +1497,6 @@
       "discipline": "Professeur d’espagnol F/H",
       "date": "08/12/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4727157-professeur-despagnol-fh-kankan-guinee-kankan"
-    },
-    {
-      "id": 4726945,
-      "titre": "PROFESSEUR D'EPS (F/H) - KANKAN - GUINEE",
-      "etab": "",
-      "ville": "Kankan",
-      "pays": "Guinée",
-      "contrat": "CDD terme fixe",
-      "discipline": "Professeur d'éducation physique et sportive F/H",
-      "date": "08/12/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4726945-professeur-deps-fh-kankan-guinee-kankan"
     },
     {
       "id": 4726695,
@@ -2676,17 +2709,6 @@
       "url": "https://talents.aefe.fr/fr/annonce/4710355-responsable-pole-inclusion-fh-dubai-emirats-arabes-unis-dubai"
     },
     {
-      "id": 4710313,
-      "titre": "Professeur des écoles F/H - RABAT - MAROC",
-      "etab": "",
-      "ville": "Rabat",
-      "pays": "Maroc",
-      "contrat": "Contrat permanent",
-      "discipline": "Professeur des écoles F/H",
-      "date": "26/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4710313-professeur-des-ecoles-fh-rabat-maroc-rabat"
-    },
-    {
       "id": 4710309,
       "titre": "Professeur des écoles F/H - TUNIS - TUNISIE",
       "etab": "",
@@ -2828,17 +2850,6 @@
       "discipline": "Proviseur adjoint F/H",
       "date": "25/11/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4709239-proviseur-adjoint-fh-a-compter-de-janvier-2027-bamako-mali-bamako"
-    },
-    {
-      "id": 4708973,
-      "titre": "Professeur du Second Degré de Mathématiques F/H - ZAKIA - MEXIQUE",
-      "etab": "",
-      "ville": "Zakia",
-      "pays": "Mexique",
-      "contrat": "Contrat permanent",
-      "discipline": "Professeur de mathématiques F/H",
-      "date": "25/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4708973-professeur-du-second-degre-de-mathematiques-fh-zakia-mexique-76269-zakia"
     },
     {
       "id": 4708729,
@@ -4432,7 +4443,7 @@
       "pays": "Guinée",
       "contrat": "Contrat temporaire",
       "discipline": "Directeur Administratif et Financier F/H",
-      "date": "01/11/2026",
+      "date": "22/12/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4640423-responsable-administratif-et-financier-fh-kankan-guinee-kankan"
     },
     {
@@ -4443,7 +4454,7 @@
       "pays": "Guinée",
       "contrat": "Contrat temporaire",
       "discipline": "Responsable pédagogique",
-      "date": "01/11/2026",
+      "date": "22/12/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4640391-responsable-pedagogique-directeur-des-etudes-fh-kankan-guinee-kankan"
     },
     {
