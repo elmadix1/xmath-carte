@@ -1,7 +1,62 @@
 {
-  "updated": "2026-12-22 21:54",
-  "total": 423,
+  "updated": "2026-12-23 12:03",
+  "total": 427,
   "offers": [
+    {
+      "id": 4749047,
+      "titre": "Professeur des écoles F/H - CASABLANCA - MAROC",
+      "etab": "",
+      "ville": "Casablanca",
+      "pays": "Maroc",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur des écoles F/H",
+      "date": "23/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4749047-professeur-des-ecoles-fh-casablanca-maroc-casablanca"
+    },
+    {
+      "id": 4748385,
+      "titre": "Proviseur adjoint 2027-2028 - F/H - HOUSTON - TEXAS - ETATS-UNIS",
+      "etab": "",
+      "ville": "Houston",
+      "pays": "États-Unis",
+      "contrat": "Contrat permanent",
+      "discipline": "Proviseur adjoint F/H",
+      "date": "22/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4748385-proviseur-adjoint-2027-2028-fh-houston-texas-etats-unis-77084-houston"
+    },
+    {
+      "id": 4748383,
+      "titre": "Professeur des écoles - F/H - HOUSTON - TEXAS - ETATS UNIS",
+      "etab": "",
+      "ville": "Houston",
+      "pays": "États-Unis",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur des écoles F/H",
+      "date": "22/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4748383-professeur-des-ecoles-fh-houston-texas-etats-unis-77084-houston"
+    },
+    {
+      "id": 4748379,
+      "titre": "Professeur du Second Degré - Mathématiques - F/H - HOUSTON - TEXAS - ETATS UNIS",
+      "etab": "",
+      "ville": "Houston",
+      "pays": "États-Unis",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur de mathématiques F/H",
+      "date": "22/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4748379-professeur-du-second-degre-mathematiques-fh-houston-texas-etats-unis-77084-houston"
+    },
+    {
+      "id": 4748375,
+      "titre": "Professeur - Lettres Modernes - F/H - HOUSTON - TEXAS - ETATS UNIS 2027-2028",
+      "etab": "",
+      "ville": "Houston",
+      "pays": "États-Unis",
+      "contrat": "Contrat permanent",
+      "discipline": "professeur de lettres modernes F/H",
+      "date": "22/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4748375-professeur-lettres-modernes-fh-houston-texas-etats-unis-2027-2028-77084-houston"
+    },
     {
       "id": 4748307,
       "titre": "Professeur des écoles F/H - ZAKIA - MEXIQUE pour le 11 Janvier 2027",
@@ -1233,17 +1288,6 @@
       "discipline": "Professeur d'histoire géographie F/H",
       "date": "09/12/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4728931-professeur-du-second-degre-dhistoire-geographie-francais-fh-08810-sant-pere-de-ribes"
-    },
-    {
-      "id": 4728813,
-      "titre": "Infirmier Scolaire F/H",
-      "etab": "",
-      "ville": "Dakar",
-      "pays": "",
-      "contrat": "Contrat permanent",
-      "discipline": "Infirmier scolaire F/H",
-      "date": "09/12/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4728813-infirmier-scolaire-fh-dakar"
     },
     {
       "id": 4728415,
