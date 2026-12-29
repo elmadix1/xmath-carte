@@ -1,7 +1,40 @@
 {
-  "updated": "2026-12-29 00:56",
-  "total": 427,
+  "updated": "2026-12-29 13:20",
+  "total": 429,
   "offers": [
+    {
+      "id": 4752833,
+      "titre": "RECRUTEMENT URGENT - Professeur(e) des écoles classe de CP/CE1",
+      "etab": "",
+      "ville": "Podgorica",
+      "pays": "",
+      "contrat": "CDD sans terme fixe",
+      "discipline": "Professeur des écoles F/H",
+      "date": "29/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4752833-recrutement-urgent-professeure-des-ecoles-classe-de-cpce1-podgorica"
+    },
+    {
+      "id": 4752779,
+      "titre": "Professeur de mathématiques - F/H - KRONG SIEM REAP - CAMBODGE",
+      "etab": "",
+      "ville": "Krong Siem Reap",
+      "pays": "Cambodge",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur de mathématiques F/H",
+      "date": "29/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4752779-professeur-de-mathematiques-fh-krong-siem-reap-cambodge-krong-siem-reap"
+    },
+    {
+      "id": 4752773,
+      "titre": "Professeur d'anglais - F/H - KRONG SIEM REAP - CAMBODGE",
+      "etab": "",
+      "ville": "Krong Siem Reap",
+      "pays": "Cambodge",
+      "contrat": "Contrat permanent",
+      "discipline": "Professeur d’anglais F/H",
+      "date": "29/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4752773-professeur-danglais-fh-krong-siem-reap-cambodge-krong-siem-reap"
+    },
     {
       "id": 4752435,
       "titre": "RECRUTEMENT – PROFESSEUR DES ÉCOLES – Année scolaire 2027-2028",
@@ -4610,17 +4643,6 @@
       "discipline": "professeur de lettres modernes F/H",
       "date": "09/11/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4331631-professeurs-de-lettres-modernes-fh-addis-abeba-ethiopie-addis-abeba"
-    },
-    {
-      "id": 4249035,
-      "titre": "Professeur de Lettres - F/H - PODGORICA - MONTENEGRO",
-      "etab": "",
-      "ville": "Podgorica",
-      "pays": "Monténégro",
-      "contrat": "Contrat temporaire",
-      "discipline": "Professeur du second degré F/H",
-      "date": "30/10/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4249035-professeur-de-lettres-fh-podgorica-montenegro-podgorica"
     },
     {
       "id": 4179993,
