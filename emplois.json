@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-31 12:56",
-  "total": 427,
+  "updated": "2026-12-31 22:32",
+  "total": 424,
   "offers": [
+    {
+      "id": 4756167,
+      "titre": "Proviseur(e) –(F/H) – OTTAWA, CANADA",
+      "etab": "",
+      "ville": "Ottawa",
+      "pays": "Canada",
+      "contrat": "Contrat permanent",
+      "discipline": "Proviseur F/H",
+      "date": "31/12/2026",
+      "url": "https://talents.aefe.fr/fr/annonce/4756167-proviseure-fh-ottawa-canada-k1g-4a7-ottawa"
+    },
     {
       "id": 4752833,
       "titre": "RECRUTEMENT URGENT - Professeur(e) des écoles classe de CP/CE1",
@@ -4346,50 +4357,6 @@
       "discipline": "Professeur des écoles F/H",
       "date": "02/11/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4675277-professeur-des-ecoles-fh-enseignant-titulaire-new-york-usa-10021-new-york"
-    },
-    {
-      "id": 4672931,
-      "titre": "Professeur de Musique F/H - CONCEPCION - CHILI",
-      "etab": "",
-      "ville": "Concepción",
-      "pays": "Chili",
-      "contrat": "Contrat temporaire",
-      "discipline": "Professeur d'éducation musicale F/H",
-      "date": "01/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4672931-professeur-de-musique-fh-concepcion-chili-4030000-concepcion"
-    },
-    {
-      "id": 4672917,
-      "titre": "Professeur de Mathématiques F/H - CONCEPCION - CHILI",
-      "etab": "",
-      "ville": "Concepción",
-      "pays": "Chili",
-      "contrat": "Contrat temporaire",
-      "discipline": "Professeur de mathématiques F/H",
-      "date": "01/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4672917-professeur-de-mathematiques-fh-concepcion-chili-4030000-concepcion"
-    },
-    {
-      "id": 4672913,
-      "titre": "Professeur d'Histoire Géographie F/H - CONCEPCION - CHILI",
-      "etab": "",
-      "ville": "Concepción",
-      "pays": "Chili",
-      "contrat": "Contrat temporaire",
-      "discipline": "Professeur d'histoire géographie F/H",
-      "date": "01/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4672913-professeur-dhistoire-geographie-fh-concepcion-chili-4030000-concepcion"
-    },
-    {
-      "id": 4672907,
-      "titre": "Professeur de Lettres modernes F/H - CONCEPCION - CHILI",
-      "etab": "",
-      "ville": "Concepción",
-      "pays": "Chili",
-      "contrat": "Contrat temporaire",
-      "discipline": "professeur de lettres modernes F/H",
-      "date": "01/11/2026",
-      "url": "https://talents.aefe.fr/fr/annonce/4672907-professeur-de-lettres-modernes-fh-concepcion-chili-4030000-concepcion"
     },
     {
       "id": 4663015,
