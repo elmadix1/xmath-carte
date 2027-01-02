@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-02 11:59",
-  "total": 415,
+  "updated": "2027-01-02 21:26",
+  "total": 417,
   "offers": [
     {
       "id": 4756167,
@@ -3332,7 +3332,7 @@
       "pays": "Canada",
       "contrat": "Contrat permanent",
       "discipline": "Professeur de mathématiques F/H",
-      "date": "",
+      "date": "24/11/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4705941-professeur-de-mathematiques-au-secondaire-fh-ottawa-canada-k1g-4a7-ottawa"
     },
     {
@@ -4480,6 +4480,17 @@
       "url": "https://talents.aefe.fr/fr/annonce/4417605-poste-vacant-de-professeur-de-svt-fh-tegucigalpa-honduras-tegucigalpa"
     },
     {
+      "id": 4388017,
+      "titre": "Professeur du Second Degré - Mathématiques - F/H - MANILLE - PHILIPPINES",
+      "etab": "",
+      "ville": "Parañaque",
+      "pays": "Philippines",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur de mathématiques F/H",
+      "date": "02/01/2027",
+      "url": "https://talents.aefe.fr/fr/annonce/4388017-professeur-du-second-degre-mathematiques-fh-manille-philippines-paranaque"
+    },
+    {
       "id": 4331631,
       "titre": "Professeurs de Lettres modernes - F/H - ADDIS-ABEBA - ETHIOPIE",
       "etab": "",
@@ -4489,6 +4500,17 @@
       "discipline": "professeur de lettres modernes F/H",
       "date": "09/11/2026",
       "url": "https://talents.aefe.fr/fr/annonce/4331631-professeurs-de-lettres-modernes-fh-addis-abeba-ethiopie-addis-abeba"
+    },
+    {
+      "id": 4215647,
+      "titre": "Professeur du 2nd degré - Mathématiques/NSI - F/H - MANILLE - PHILIPPINES",
+      "etab": "",
+      "ville": "Parañaque",
+      "pays": "Philippines",
+      "contrat": "Contrat temporaire",
+      "discipline": "Professeur de mathématiques F/H",
+      "date": "02/01/2027",
+      "url": "https://talents.aefe.fr/fr/annonce/4215647-professeur-du-2nd-degre-mathematiquesnsi-fh-manille-philippines-paranaque"
     },
     {
       "id": 4179993,
